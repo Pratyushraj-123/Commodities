@@ -53,6 +53,15 @@ INDEX_TICKERS = {
     "ftse": {"name": "FTSE 100", "ticker": "^FTSE", "flag": "🇬🇧"}
 }
 
+COMMODITY_FUTURES = {
+    "gold": {"ticker": "GC=F", "name": "Gold"},
+    "silver": {"ticker": "SI=F", "name": "Silver"},
+    "platinum": {"ticker": "PL=F", "name": "Platinum"},
+    "palladium": {"ticker": "PA=F", "name": "Palladium"},
+    "copper": {"ticker": "HG=F", "name": "Copper"},
+    "zinc": {"ticker": "ZNC=F", "name": "Zinc"},
+}
+
 SELECTED_ASX_COMPANIES = {
     # Column 1
     "PC2": "PC Gold", "TM1": "Terra Metals", "FRS": "Forrestania Resources",
@@ -499,6 +508,18 @@ def run_scraper():
                     prices["indexes"][idx_key]["hist"] = hist
             print(f"  {idx_info['name']}: {res['price']} ({res['change']} / {res['pct']}%)")
     
+    # Fetch live commodity futures from Yahoo Finance
+    print("Fetching commodity futures from Yahoo Finance...")
+    for m_id, info in COMMODITY_FUTURES.items():
+        res = fetch_index_price(info["ticker"])
+        if res and res.get("price") is not None:
+            p_val = round(res["price"], 4 if res["price"] < 10 else 2)
+            prices[m_id] = p_val
+            prices[f"{m_id}_change"] = res.get("change", 0.0)
+            prices[f"{m_id}_pct"] = res.get("pct", 0.0)
+            print(f"  {info['name']}: {p_val} ({res.get('change', 0.0)} / {res.get('pct', 0.0)}%)")
+
+    # Best-effort attempt to scrape Trading Economics for additional commodity data
     url = "https://tradingeconomics.com/commodities"
     req = urllib.request.Request(url, headers=headers)
     
@@ -539,80 +560,43 @@ def run_scraper():
                     except ValueError:
                         pass
                         
-            if not te_data:
-                raise Exception("Failed to parse any commodity data from Trading Economics HTML.")
-            
-            # Map metals with daily change & percentage change
-            metals_keys = [
-                ("gold", "gold"), ("silver", "silver"), ("platinum", "platinum"), ("palladium", "palladium"),
-                ("copper", "copper"), ("nickel", "nickel"), ("zinc", "zinc"), ("lithium", "lithium"),
-                ("uranium", "uranium"), ("cobalt", "cobalt"), ("rareearth", "neodymium"),
-                ("antimony", "antimony"), ("tungsten", "tungsten"), ("vanadium", "vanadium"),
-                ("niobium", "niobium"), ("titanium", "titanium"), ("fluorite", "fluorite")
-            ]
-            
-            for m_id, te_k in metals_keys:
-                if te_k in te_data:
-                    prices[m_id] = te_data[te_k]
-                    prices[f"{m_id}_change"] = te_chg.get(te_k, 0.0)
-                    prices[f"{m_id}_pct"] = te_pct.get(te_k, 0.0)
-            
-            # 2. Silver (USD/oz)
-            if "silver" in te_data:
-                prices["silver"] = te_data["silver"]
+            if te_data:
+                metals_keys = [
+                    ("gold", "gold"), ("silver", "silver"), ("platinum", "platinum"), ("palladium", "palladium"),
+                    ("copper", "copper"), ("nickel", "nickel"), ("zinc", "zinc"), ("lithium", "lithium"),
+                    ("uranium", "uranium"), ("cobalt", "cobalt"), ("rareearth", "neodymium"),
+                    ("antimony", "antimony"), ("tungsten", "tungsten"), ("vanadium", "vanadium"),
+                    ("niobium", "niobium"), ("titanium", "titanium"), ("fluorite", "fluorite")
+                ]
                 
-            # 3. Platinum (USD/oz)
-            if "platinum" in te_data:
-                prices["platinum"] = te_data["platinum"]
+                for m_id, te_k in metals_keys:
+                    if te_k in te_data:
+                        # Only update if not already sourced from Yahoo Finance futures
+                        if m_id not in COMMODITY_FUTURES:
+                            prices[m_id] = te_data[te_k]
+                            prices[f"{m_id}_change"] = te_chg.get(te_k, 0.0)
+                            prices[f"{m_id}_pct"] = te_pct.get(te_k, 0.0)
                 
-            # 4. Palladium (USD/oz)
-            if "palladium" in te_data:
-                prices["palladium"] = te_data["palladium"]
-                
-            # 5. Copper (USD/Lbs)
-            if "copper" in te_data:
-                prices["copper"] = te_data["copper"]
-                
-            # 6. Nickel (USD/t)
-            if "nickel" in te_data:
-                prices["nickel"] = te_data["nickel"]
-                
-            # 7. Zinc (USD/t)
-            if "zinc" in te_data:
-                prices["zinc"] = te_data["zinc"]
-                
-            # 8. Lithium (CNY/t)
-            if "lithium" in te_data:
-                prices["lithium"] = te_data["lithium"]
-                
-            # 9. Uranium (USD/lb)
-            if "uranium" in te_data:
-                prices["uranium"] = te_data["uranium"]
-                
-            # 10. Cobalt (USD/t)
-            if "cobalt" in te_data:
-                prices["cobalt"] = te_data["cobalt"]
-                
-            # 11. Rare Earths (Neodymium CNY/t -> NdPr scale)
-            if "neodymium" in te_data:
-                prices["rareearth"] = round((te_data["neodymium"] / 945000.0) * 245.0, 1)
-                
-            # 12. Titanium (Titanium CNY/kg)
-            if "titanium" in te_data:
-                prices["titanium"] = te_data["titanium"]
-
-            # Date format: dd MMM yyyy, HH:MM
-            prices["_last_updated"] = time.strftime("%d %b %Y, %H:%M")
-            print(f"Scrape completed successfully at {prices['_last_updated']}!")
-            save_stored_prices(prices)
-            return prices
-            
+                if "neodymium" in te_data:
+                    prices["rareearth"] = round((te_data["neodymium"] / 945000.0) * 245.0, 1)
+                if "titanium" in te_data:
+                    prices["titanium"] = te_data["titanium"]
+                print(f"Trading Economics update: successfully parsed {len(te_data)} commodities.")
+            else:
+                print("Trading Economics table unavailable; retained stored/futures commodity prices.")
     except Exception as e:
-        print(f"Error occurred during scraping: {e}")
-        # Make sure timestamp is updated so dashboard knows when it checked
-        prices["_last_updated"] = time.strftime("%d %b %Y, %H:%M") + " (Fallback)"
-        save_stored_prices(prices)
-        raise e
+        print(f"Trading Economics scrape skipped ({e}); retained stored/futures commodity prices.")
+
+    # Ensure all default commodities exist
+    for k, v in DEFAULT_PRICES.items():
+        if k not in prices or prices[k] is None:
+            prices[k] = v
+
+    # Date format: dd MMM yyyy, HH:MM
+    prices["_last_updated"] = time.strftime("%d %b %Y, %H:%M")
+    print(f"Scrape completed successfully at {prices['_last_updated']}!")
+    save_stored_prices(prices)
+    return prices
 
 if __name__ == "__main__":
     run_scraper()
