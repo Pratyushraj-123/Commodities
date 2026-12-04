@@ -1,9 +1,9 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3745.5,
-  "silver": 45.4,
-  "platinum": 1346.6,
-  "palladium": 960.5,
-  "copper": 5.62,
+  "gold": 3820.1,
+  "silver": 46.5,
+  "platinum": 1362.5,
+  "palladium": 966.5,
+  "copper": 5.68,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,17 +16,16 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "04 Dec 2026, 15:25",
+  "_last_updated": "04 Dec 2026, 22:48",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 51126.17,
-      "change": -30.7,
-      "pct": -0.06,
+      "price": 50760.79,
+      "change": -396.08,
+      "pct": -0.77,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "04 Dec, 15:25",
+      "updated": "04 Dec, 22:48",
       "hist": [
-        47850.94,
         47954.99,
         47739.32,
         47560.29,
@@ -277,16 +276,16 @@ window.LIVE_COMMODITY_PRICES = {
         50935.33,
         51257.32,
         51156.87,
-        51126.17
+        50760.79
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 24144.58,
-      "change": -628.44,
-      "pct": -2.54,
+      "price": 24186.78,
+      "change": -586.24,
+      "pct": -2.37,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "04 Dec, 15:25"
+      "updated": "04 Dec, 22:48"
     },
     "asx200": {
       "name": "ASX 200",
@@ -294,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 95.8,
       "pct": 1.06,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "04 Dec, 15:25"
+      "updated": "04 Dec, 22:48"
     },
     "asx300": {
       "name": "ASX 300",
@@ -302,15 +301,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 95.1,
       "pct": 1.06,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "04 Dec, 15:25"
+      "updated": "04 Dec, 22:48"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 11008.68,
-      "change": 82.16,
-      "pct": 0.75,
+      "price": 10976.26,
+      "change": 49.74,
+      "pct": 0.46,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "04 Dec, 15:25"
+      "updated": "04 Dec, 22:48"
     }
   },
   "watchlist": {
@@ -1561,6 +1560,13 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "04 Dec 2026"
     },
     {
+      "code": "OBM",
+      "name": "Ora Banda Mining Ltd",
+      "title": "Ora Banda Mining (ASX:OBM): What Does the Maiden Little Gem Resource Reveal?",
+      "link": "https://www.marketindex.com.au/asx/obm/announcements",
+      "date": "04 Dec 2026"
+    },
+    {
       "code": "CYL",
       "name": "Catalyst Metals",
       "title": "Catalyst Metals (ASX:CYL) Shares Could Be Undervalued Following Its 349% Run",
@@ -1572,6 +1578,13 @@ window.LIVE_COMMODITY_PRICES = {
       "name": "Barton Gold Holdings",
       "title": "What Does Barton Gold's (ASX:BGD) Maiden 8.2Moz Silver Resource at Tolmer Include?",
       "link": "https://www.marketindex.com.au/asx/bgd/announcements",
+      "date": "04 Dec 2026"
+    },
+    {
+      "code": "TNC",
+      "name": "True North Copper",
+      "title": "StockTake: True North begins low-capital PFS pathway on Cloncurry copper",
+      "link": "https://www.marketindex.com.au/asx/tnc/announcements",
       "date": "04 Dec 2026"
     },
     {
@@ -1631,6 +1644,20 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "04 Dec 2026"
     },
     {
+      "code": "PME",
+      "name": "Pro Medicus Ltd",
+      "title": "Pro Medicus (ASX:PME): ASX 50 Imaging Software Group Adds an FDA Nod for Its AI Tool",
+      "link": "https://www.marketindex.com.au/asx/pme/announcements",
+      "date": "04 Dec 2026"
+    },
+    {
+      "code": "NEU",
+      "name": "Neuren Pharmaceuticals Ltd",
+      "title": "STOXX Euro.600 Ind.Neu.Ax M.F.I (0ZRS.Z) interactive stock chart",
+      "link": "https://www.marketindex.com.au/asx/neu/announcements",
+      "date": "04 Dec 2026"
+    },
+    {
       "code": "AYA",
       "name": "ARTRYA Ltd",
       "title": "What Does Artrya's (ASX:AYA) Early US Rollout Mean for AI-Based Coronary Imaging?",
@@ -1682,21 +1709,21 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "SRL",
       "name": "Sunrise Energy Metals Ltd",
-      "title": "Sunrise Energy Metals (ASX:SRL): What\u2019s Next for Syerston After Investment Approval?",
+      "title": "Sunrise Energy Metals (ASX:SRL) Shares Look Stretched After Commodity Price Rally",
       "link": "https://www.marketindex.com.au/asx/srl/announcements",
       "date": "04 Dec 2026"
     }
   ],
-  "gold_change": -25.4,
-  "gold_pct": -0.67,
-  "silver_change": -0.99,
-  "silver_pct": -2.13,
-  "platinum_change": -6.7,
-  "platinum_pct": -0.5,
-  "palladium_change": 7.3,
-  "palladium_pct": 0.77,
-  "copper_change": -0.07,
-  "copper_pct": -1.29,
+  "gold_change": 49.2,
+  "gold_pct": 1.3,
+  "silver_change": 0.12,
+  "silver_pct": 0.25,
+  "platinum_change": 9.2,
+  "platinum_pct": 0.68,
+  "palladium_change": 13.3,
+  "palladium_pct": 1.4,
+  "copper_change": -0.02,
+  "copper_pct": -0.33,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
