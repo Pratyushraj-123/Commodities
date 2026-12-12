@@ -1,9 +1,9 @@
 {
-  "gold": 3752.3,
-  "silver": 44.16,
-  "platinum": 1301.3,
-  "palladium": 914.0,
-  "copper": 5.53,
+  "gold": 3753.4,
+  "silver": 43.88,
+  "platinum": 1290.3,
+  "palladium": 912.0,
+  "copper": 5.49,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,17 +16,16 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "11 Dec 2026, 11:11",
+  "_last_updated": "12 Dec 2026, 04:35",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 49148.59,
-      "change": -1586.61,
-      "pct": -3.13,
+      "price": 48993.9,
+      "change": -154.7,
+      "pct": -0.31,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "11 Dec, 11:11",
+      "updated": "12 Dec, 04:35",
       "hist": [
-        48704.01,
         48458.05,
         48416.56,
         48114.26,
@@ -276,40 +275,41 @@
         50420.61,
         50738.8,
         50735.17,
-        49148.59
+        49148.59,
+        48993.9
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 23334.34,
-      "change": -729.04,
-      "pct": -3.03,
+      "price": 23587.96,
+      "change": 253.62,
+      "pct": 1.09,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "11 Dec, 11:11"
+      "updated": "12 Dec, 04:35"
     },
     "asx200": {
       "name": "ASX 200",
       "price": 8874.8,
-      "change": -209.6,
-      "pct": -2.31,
+      "change": -221.7,
+      "pct": -2.44,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "11 Dec, 11:11"
+      "updated": "12 Dec, 04:35"
     },
     "asx300": {
       "name": "ASX 300",
       "price": 8777.3,
-      "change": -203.9,
-      "pct": -2.27,
+      "change": -217.8,
+      "pct": -2.42,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "11 Dec, 11:11"
+      "updated": "12 Dec, 04:35"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10752.59,
-      "change": -124.73,
-      "pct": -1.15,
+      "price": 10790.92,
+      "change": -86.38,
+      "pct": -0.79,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "11 Dec, 11:11"
+      "updated": "12 Dec, 04:35"
     }
   },
   "watchlist": {
@@ -1004,16 +1004,16 @@
       "change": 0.0,
       "pct": 0.0,
       "volume": 25756,
-      "avg_volume": 198015.77,
-      "volume_surge": -86.99,
+      "avg_volume": 190526.22,
+      "volume_surge": -86.48,
       "price_3d_start": 0.1,
       "price_3d_jump": -0.0,
       "vol_3d_trend": [
-        14780,
         371371,
-        349999
+        349999,
+        25756
       ],
-      "vol_3d_surge": 76.75,
+      "vol_3d_surge": -86.48,
       "vol_3d_sustained": false
     },
     "FML": {
@@ -1530,228 +1530,17 @@
       "vol_3d_sustained": false
     }
   },
-  "announcements": [
-    {
-      "code": "MM1",
-      "name": "Midas Minerals",
-      "title": "How Consistent Is the High-Grade Copper at Midas Minerals' (ASX:MM1) T-13 Deposit?",
-      "link": "https://www.marketindex.com.au/asx/mm1/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "SLS",
-      "name": "Solstice Minerals",
-      "title": "How Large Is the Copper-Gold System Solstice Minerals (ASX:SLS) Is Drilling at Nanadie?",
-      "link": "https://www.marketindex.com.au/asx/sls/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "MM8",
-      "name": "Medallion Metals",
-      "title": "What Are the First Lounge Lizard Diamond Holes Showing for Medallion Metals (ASX:MM8)?",
-      "link": "https://www.marketindex.com.au/asx/mm8/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "title": "What Does Major Project Status Mean for Larvotto Resources' (ASX:LRV) Hillgrove Mine?",
-      "link": "https://www.marketindex.com.au/asx/lrv/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "EQR",
-      "name": "EQ Resources Ltd",
-      "title": "EQ Resources (ASX:EQR): ASX 200 Tungsten Producer Draws Chart Watchers",
-      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "MI6",
-      "name": "Minerals 260",
-      "title": "What Do the Bullabulling Study Results Mean for Minerals 260 (ASX:MI6)?",
-      "link": "https://www.marketindex.com.au/asx/mi6/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "OBM",
-      "name": "Ora Banda Mining Ltd",
-      "title": "What Ora Banda Mining (ASX:OBM) Needs to Roughly Double Gold Output Under Its DRIVE to 300 Plan",
-      "link": "https://www.marketindex.com.au/asx/obm/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "DVP",
-      "name": "Develop Global",
-      "title": "Will Develop Global (ASX:DVP) Recover Its Pioneer Dome Investment Before the Pause?",
-      "link": "https://www.marketindex.com.au/asx/dvp/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "CYL",
-      "name": "Catalyst Metals",
-      "title": "Why Catalyst Metals (ASX:CYL) Is Building a Gold Business Around Plutonic",
-      "link": "https://www.marketindex.com.au/asx/cyl/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "MKR",
-      "name": "Manuka Resources",
-      "title": "Manuka Resources raises $5.9M for silver mine",
-      "link": "https://www.marketindex.com.au/asx/mkr/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "SGC",
-      "name": "Sinclair Gold Ltd",
-      "title": "What Does a New Partner Mean for Sinclair Gold's (ASX:SGC) Sala Project?",
-      "link": "https://www.marketindex.com.au/asx/sgc/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "SKY",
-      "name": "SKY Metals Ltd",
-      "title": "Sky Metals (ASX:SKY): ASX Listed Tin Explorer Advances Tallebung With Ausenco",
-      "link": "https://www.marketindex.com.au/asx/sky/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "USL",
-      "name": "Unico Silver Ltd",
-      "title": "When Will Unico Silver (ASX:USL) Release Its Joaquin and Cerro Leon PFS?",
-      "link": "https://www.marketindex.com.au/asx/usl/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "BM1",
-      "name": "Ballard Mining Ltd",
-      "title": "How Has Ballard Mining (ASX:BM1) Grown the Mt Ida Resource in 2026?",
-      "link": "https://www.marketindex.com.au/asx/bm1/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "LIN",
-      "name": "Lindian Resources Ltd",
-      "title": "Lindian Resources (ASX:LIN): ASX Listed Rare Earths Developer Moves Toward Production",
-      "link": "https://www.marketindex.com.au/asx/lin/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "SGQ",
-      "name": "ST George Mining",
-      "title": "St George Mining (ASX:SGQ) Signs Binding Rare Earths Offtake With Phoenix Tailings for Arax\u00e1",
-      "link": "https://www.marketindex.com.au/asx/sgq/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "NMR",
-      "name": "Native Mineral Resources",
-      "title": "Native Mineral Resources (ASX:NMR): ASX Listed Gold Producer Keeps Output Rising",
-      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "SKS",
-      "name": "SKS Technologies Group Ltd",
-      "title": "SKS Technologies Group (ASX:SKS) - Stock Analysis",
-      "link": "https://www.marketindex.com.au/asx/sks/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "MP1",
-      "name": "Megaport Ltd",
-      "title": "Megaport (ASX:MP1): How Did a Paused US Data Centre Revive AI Financing Concerns?",
-      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "4DX",
-      "name": "4DMEDICAL Ltd",
-      "title": "How Is 4DMedical (ASX:4DX) Turning Lung Imaging Into a Commercial Business?",
-      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "title": "How Pro Medicus (ASX:PME) Turned New Contracts Into Another Record Year",
-      "link": "https://www.marketindex.com.au/asx/pme/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "NEU",
-      "name": "Neuren Pharmaceuticals Ltd",
-      "title": "How Neuren Pharmaceuticals (ASX:NEU) Turned Royalties Into Its First Dividend",
-      "link": "https://www.marketindex.com.au/asx/neu/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "AYA",
-      "name": "ARTRYA Ltd",
-      "title": "What Does the Huntsville Agreement Mean for Artrya (ASX:AYA) and Its Salix Platform?",
-      "link": "https://www.marketindex.com.au/asx/aya/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "title": "Liontown Limited (LTR.AX) Stock Price, News, Quote & History",
-      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "PLS",
-      "name": "PLS Group Ltd",
-      "title": "How PLS Group (ASX:PLS) Posted Record Spodumene Output and Backed a A$1.9 Billion Expansion",
-      "link": "https://www.marketindex.com.au/asx/pls/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "AAR",
-      "name": "Astral Resources NL",
-      "title": "Astral Resources (ASX:AAR): What Could a Deep New Gold Zone Mean for Theia?",
-      "link": "https://www.marketindex.com.au/asx/aar/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "KAN",
-      "name": "Kantra Copper Ltd",
-      "title": "Why Has Kantra Copper (ASX:KAN) Moved Coburn Into Phase 2 of Its PFS?",
-      "link": "https://www.marketindex.com.au/asx/kan/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "BTR",
-      "name": "Brightstar Resources Ltd",
-      "title": "Brightstar Resources (ASX:BTR) PFS Update Lifts Sandstone Resource 78% With 10 Year Plan",
-      "link": "https://www.marketindex.com.au/asx/btr/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "MLX",
-      "name": "Metals X Ltd",
-      "title": "How Much Longer Can Renison Run for Metals X (ASX:MLX)?",
-      "link": "https://www.marketindex.com.au/asx/mlx/announcements",
-      "date": "11 Dec 2026"
-    },
-    {
-      "code": "EMR",
-      "name": "Emerald Resources NL",
-      "title": "Emerald Resources (ASX:EMR) Shares Look Fully Priced Despite A Huge Five Year Run",
-      "link": "https://www.marketindex.com.au/asx/emr/announcements",
-      "date": "11 Dec 2026"
-    }
-  ],
-  "gold_change": 6.5,
-  "gold_pct": 0.17,
-  "silver_change": -0.17,
-  "silver_pct": -0.38,
-  "platinum_change": -1.4,
-  "platinum_pct": -0.11,
-  "palladium_change": 3.0,
-  "palladium_pct": 0.33,
-  "copper_change": -0.02,
-  "copper_pct": -0.4,
+  "announcements": [],
+  "gold_change": 7.6,
+  "gold_pct": 0.2,
+  "silver_change": -0.44,
+  "silver_pct": -0.99,
+  "platinum_change": -12.4,
+  "platinum_pct": -0.95,
+  "palladium_change": 1.0,
+  "palladium_pct": 0.11,
+  "copper_change": -0.06,
+  "copper_pct": -1.13,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -1950,8 +1739,8 @@
       "code": "BMR",
       "name": "Ballymore Resources",
       "volume": 25756,
-      "avg_volume": 198015.77,
-      "volume_surge": -86.99
+      "avg_volume": 190526.22,
+      "volume_surge": -86.48
     },
     {
       "code": "BCA",
