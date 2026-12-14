@@ -93,6 +93,13 @@ SELECTED_ASX_COMPANIES = {
     "SRL": "Sunrise Energy Metals Ltd", "MEK": "Meeka Metals Ltd", "GHM": "Golden Horse Minerals Ltd"
 }
 
+WATCHLIST_B_COMPANIES = {
+    "M24": "Mamba Exploration Ltd",
+    "TCG": "Turaco Gold Ltd",
+    "GG8": "Gorilla Gold Mines Ltd",
+    "SMI": "Santana Minerals Ltd",
+}
+
 def load_stored_prices():
     prices = None
     if os.path.exists(JSON_FILE):
@@ -322,11 +329,14 @@ def fetch_single_stock_quote(code, name):
     except Exception:
         return code, None
 
-def fetch_watchlist_prices():
-    print(f"Fetching quotes for {len(SELECTED_ASX_COMPANIES)} ASX watchlist companies...")
+def fetch_watchlist_prices(companies=None, label="ASX watchlist"):
+    """Fetch quotes for a dictionary of ASX companies in parallel."""
+    if companies is None:
+        companies = SELECTED_ASX_COMPANIES
+    print(f"Fetching quotes for {len(companies)} {label} companies...")
     watchlist = {}
     with ThreadPoolExecutor(max_workers=15) as executor:
-        futures = [executor.submit(fetch_single_stock_quote, code, name) for code, name in SELECTED_ASX_COMPANIES.items()]
+        futures = [executor.submit(fetch_single_stock_quote, code, name) for code, name in companies.items()]
         for future in futures:
             try:
                 code, res = future.result(timeout=6.0)
@@ -334,8 +344,57 @@ def fetch_watchlist_prices():
                     watchlist[code] = res
             except Exception:
                 pass
-    print(f"Watchlist fetch completed: {len(watchlist)} / {len(SELECTED_ASX_COMPANIES)} stocks updated.")
+    print(f"{label} fetch completed: {len(watchlist)} / {len(companies)} stocks updated.")
     return watchlist
+
+def compile_watchlist_alerts(watchlist_data):
+    """Compile volume surges/drops, 3-day price jumps (>=13%), and 3-day volume accumulation alerts."""
+    volume_surges = []
+    volume_drops = []
+    price_jump_alerts = []
+    volume_growth_alerts = []
+
+    for code, stock in watchlist_data.items():
+        surge = stock.get("volume_surge", 0.0)
+        item_data = {
+            "code": code,
+            "name": stock.get("name"),
+            "volume": stock.get("volume"),
+            "avg_volume": stock.get("avg_volume"),
+            "volume_surge": surge
+        }
+        if surge >= 50.0:
+            volume_surges.append(item_data)
+        elif surge <= -30.0:
+            volume_drops.append(item_data)
+
+        # Check 3-Day Price Jump (>= 13%)
+        jump = stock.get("price_3d_jump", 0.0)
+        if jump >= 13.0:
+            price_jump_alerts.append({
+                "code": code,
+                "name": stock.get("name"),
+                "start_price": stock.get("price_3d_start", 0.0),
+                "current_price": stock.get("price", 0.0),
+                "jump_pct": jump
+            })
+
+        # Check 3-Day Sustained Volume Surge
+        if stock.get("vol_3d_sustained"):
+            volume_growth_alerts.append({
+                "code": code,
+                "name": stock.get("name"),
+                "vol_trend": stock.get("vol_3d_trend", []),
+                "avg_volume": stock.get("avg_volume", 0.0),
+                "surge_pct": stock.get("vol_3d_surge", 0.0)
+            })
+
+    volume_surges.sort(key=lambda x: x["volume_surge"], reverse=True)
+    volume_drops.sort(key=lambda x: x["volume_surge"])
+    price_jump_alerts.sort(key=lambda x: x["jump_pct"], reverse=True)
+    volume_growth_alerts.sort(key=lambda x: x["surge_pct"], reverse=True)
+
+    return volume_surges, volume_drops, price_jump_alerts, volume_growth_alerts
 
 def fetch_asx_announcements():
     import datetime
@@ -415,66 +474,33 @@ def run_scraper():
     
     usd_cny = fetch_usd_cny()
     
-    # Scrape 56 ASX watchlist stock quotes and announcements
+    # Scrape Watchlist A (64 ASX companies) stock quotes
     try:
-        prices["watchlist"] = fetch_watchlist_prices()
-        # Compile volume surges (>= 50%) and volume drops (<= -30%)
-        volume_surges = []
-        volume_drops = []
-        price_jump_alerts = []
-        volume_growth_alerts = []
+        prices["watchlist"] = fetch_watchlist_prices(SELECTED_ASX_COMPANIES, "Watchlist A")
+        volume_surges, volume_drops, price_jump_alerts, volume_growth_alerts = compile_watchlist_alerts(prices["watchlist"])
 
-        for code, stock in prices["watchlist"].items():
-            surge = stock.get("volume_surge", 0.0)
-            item_data = {
-                "code": code,
-                "name": stock.get("name"),
-                "volume": stock.get("volume"),
-                "avg_volume": stock.get("avg_volume"),
-                "volume_surge": surge
-            }
-            if surge >= 50.0:
-                volume_surges.append(item_data)
-            elif surge <= -30.0:
-                volume_drops.append(item_data)
-                
-            # Check 3-Day Price Jump (>= 13%)
-            jump = stock.get("price_3d_jump", 0.0)
-            if jump >= 13.0:
-                price_jump_alerts.append({
-                    "code": code,
-                    "name": stock.get("name"),
-                    "start_price": stock.get("price_3d_start", 0.0),
-                    "current_price": stock.get("price", 0.0),
-                    "jump_pct": jump
-                })
-                
-            # Check 3-Day Sustained Volume Surge
-            if stock.get("vol_3d_sustained"):
-                volume_growth_alerts.append({
-                    "code": code,
-                    "name": stock.get("name"),
-                    "vol_trend": stock.get("vol_3d_trend", []),
-                    "avg_volume": stock.get("avg_volume", 0.0),
-                    "surge_pct": stock.get("vol_3d_surge", 0.0)
-                })
-                
-        # Sort arrays
-        volume_surges.sort(key=lambda x: x["volume_surge"], reverse=True)
-        volume_drops.sort(key=lambda x: x["volume_surge"])
-        price_jump_alerts.sort(key=lambda x: x["jump_pct"], reverse=True)
-        volume_growth_alerts.sort(key=lambda x: x["surge_pct"], reverse=True)
-        
         prices["volume_surges"] = volume_surges
         prices["volume_drops"] = volume_drops
         prices["volume_alerts"] = volume_surges
         prices["price_jump_alerts"] = price_jump_alerts
         prices["volume_growth_alerts"] = volume_growth_alerts
-        
-        print(f"Compiled {len(volume_surges)} volume surges (>=50%) and {len(volume_drops)} volume drops (<=-30%).")
-        print(f"Compiled {len(price_jump_alerts)} 3-day price jumps (>=13%) and {len(volume_growth_alerts)} 3-day sustained volume surges.")
+
+        print(f"Watchlist A: {len(volume_surges)} volume surges (>=50%), {len(volume_drops)} volume drops (<=-30%).")
+        print(f"Watchlist A: {len(price_jump_alerts)} 3-day price jumps (>=13%), {len(volume_growth_alerts)} 3-day sustained volume surges.")
     except Exception as e:
-        print(f"Error updating watchlist: {e}")
+        print(f"Error updating Watchlist A: {e}")
+
+    # Scrape Watchlist B stock quotes and breakout signals
+    try:
+        prices["watchlist_b"] = fetch_watchlist_prices(WATCHLIST_B_COMPANIES, "Watchlist B")
+        _, _, price_jump_alerts_b, volume_growth_alerts_b = compile_watchlist_alerts(prices["watchlist_b"])
+
+        prices["price_jump_alerts_b"] = price_jump_alerts_b
+        prices["volume_growth_alerts_b"] = volume_growth_alerts_b
+
+        print(f"Watchlist B: {len(price_jump_alerts_b)} 3-day price jumps (>=13%), {len(volume_growth_alerts_b)} 3-day sustained volume surges.")
+    except Exception as e:
+        print(f"Error updating Watchlist B: {e}")
         
     try:
         prices["announcements"] = fetch_asx_announcements()

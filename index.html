@@ -355,28 +355,28 @@ body{background:var(--bg);color:var(--tx);font-family:var(--fn);font-size:14px;}
       <!-- ── MULTI-DAY BREAKOUT & ACCUMULATION SIGNALS (TOP BANNER) ── -->
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 14px 0 16px 0;">
         
-        <!-- Box 1: 3-Day Price Jump (18%+) -> Blue Theme -->
+        <!-- Box 1: 3-Day Price Jump (13%+) - Watchlist A -> Blue Theme -->
         <div style="border: 2px solid #1d4ed8; background: #eff6ff; border-radius: 8px; padding: 10px 12px; box-shadow: 0 4px 10px rgba(29, 78, 216, 0.08);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(29, 78, 216, 0.2);">
             <div style="display:flex; align-items:center; gap:6px;">
               <span style="font-size:14px;">🚀</span>
               <span style="font-size:11px; font-weight:800; color:#1e3a8a; letter-spacing:0.5px; font-family:var(--fn);">3-DAY PRICE JUMP (13%+)</span>
             </div>
-            <span style="font-size:9px; font-weight:700; background:#1d4ed8; color:#ffffff; padding:2px 5px; border-radius:3px; font-family:var(--mo);">PRICE BREAKOUT</span>
+            <span style="font-size:9px; font-weight:700; background:#1d4ed8; color:#ffffff; padding:2px 5px; border-radius:3px; font-family:var(--mo);">WATCHLIST A · BREAKOUT</span>
           </div>
           <div id="priceJumpContainer" style="display:flex; flex-direction:column; gap:6px; max-height:140px; overflow-y:auto;">
             <!-- Dynamically populated 3-day price jumps -->
           </div>
         </div>
 
-        <!-- Box 2: 3-Day Sustained Volume Surge (50%+) -> Dark Orange Theme -->
+        <!-- Box 2: 3-Day Sustained Volume Surge (50%+) - Watchlist A -> Dark Orange Theme -->
         <div style="border: 2px solid #c2410c; background: #fff7ed; border-radius: 8px; padding: 10px 12px; box-shadow: 0 4px 10px rgba(194, 65, 12, 0.08);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(194, 65, 12, 0.2);">
             <div style="display:flex; align-items:center; gap:6px;">
               <span style="font-size:14px;">📊</span>
               <span style="font-size:11px; font-weight:800; color:#7c2d12; letter-spacing:0.5px; font-family:var(--fn);">3-DAY VOLUME ACCUMULATION</span>
             </div>
-            <span style="font-size:9px; font-weight:700; background:#c2410c; color:#ffffff; padding:2px 5px; border-radius:3px; font-family:var(--mo);">50%+ MOMENTUM</span>
+            <span style="font-size:9px; font-weight:700; background:#c2410c; color:#ffffff; padding:2px 5px; border-radius:3px; font-family:var(--mo);">WATCHLIST A · 50%+</span>
           </div>
           <div id="volumeGrowthContainer" style="display:flex; flex-direction:column; gap:6px; max-height:140px; overflow-y:auto;">
             <!-- Dynamically populated 3-day volume growth alerts -->
@@ -450,11 +450,11 @@ body{background:var(--bg);color:var(--tx);font-family:var(--fn);font-size:14px;}
     </div>
   </div>
 
-  <!-- Full Width Company Watchlist Card -->
+  <!-- Full Width Company Watchlist A Card -->
   <div class="sidebar-card" style="margin-top: 20px;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid var(--bd);">
       <div style="display:flex; align-items:center; gap:8px;">
-        <h3 class="sidebar-title" style="margin-bottom:0; padding-bottom:0; border-bottom:none; font-size:13px; letter-spacing:1.5px;">⛏️ Company Watchlist</h3>
+        <h3 class="sidebar-title" style="margin-bottom:0; padding-bottom:0; border-bottom:none; font-size:13px; letter-spacing:1.5px;">⛏️ Company Watchlist A</h3>
         <span style="font-size:10px; color:var(--mu); font-family:var(--mo); background:var(--s2); padding:2px 6px; border-radius:3px; border:1px solid var(--bd2);">64 ASX Stocks</span>
       </div>
       <input type="text" id="watchlistSearchInp" placeholder="🔍 Search 64 companies..." onkeyup="filterWatchlist()" 
@@ -462,6 +462,53 @@ body{background:var(--bg);color:var(--tx);font-family:var(--fn);font-size:14px;}
     </div>
     <div id="watchlistContainer" class="watchlist-grid">
       <!-- Dynamically populated 64 ASX stock quotes in 3 columns -->
+    </div>
+  </div>
+
+  <!-- Full Width Company Watchlist B Card + Breakout Signals -->
+  <div class="sidebar-card" style="margin-top: 20px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--bd);">
+      <div style="display:flex; align-items:center; gap:8px;">
+        <h3 class="sidebar-title" style="margin-bottom:0; padding-bottom:0; border-bottom:none; font-size:13px; letter-spacing:1.5px;">⛏️ Company Watchlist B</h3>
+        <span style="font-size:10px; color:var(--mu); font-family:var(--mo); background:var(--s2); padding:2px 6px; border-radius:3px; border:1px solid var(--bd2);">4 ASX Stocks</span>
+      </div>
+      <input type="text" id="watchlistBSearchInp" placeholder="🔍 Search Watchlist B..." onkeyup="filterWatchlistB()" 
+             style="width:280px; padding:6px 12px; font-size:11px; border:1px solid var(--bd2); border-radius:4px; background:var(--s2); color:var(--tx); outline:none;">
+    </div>
+
+    <!-- Watchlist B Multi-Day Breakout & Accumulation Signals -->
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 14px;">
+      <!-- Box 1: 3-Day Price Jump (13%+) - Watchlist B -> Blue Theme -->
+      <div style="border: 2px solid #1d4ed8; background: #eff6ff; border-radius: 8px; padding: 10px 12px; box-shadow: 0 4px 10px rgba(29, 78, 216, 0.08);">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(29, 78, 216, 0.2);">
+          <div style="display:flex; align-items:center; gap:6px;">
+            <span style="font-size:14px;">🚀</span>
+            <span style="font-size:11px; font-weight:800; color:#1e3a8a; letter-spacing:0.5px; font-family:var(--fn);">3-DAY PRICE JUMP (13%+)</span>
+          </div>
+          <span style="font-size:9px; font-weight:700; background:#1d4ed8; color:#ffffff; padding:2px 5px; border-radius:3px; font-family:var(--mo);">WATCHLIST B · BREAKOUT</span>
+        </div>
+        <div id="priceJumpContainerB" style="display:flex; flex-direction:column; gap:6px; max-height:140px; overflow-y:auto;">
+          <!-- Dynamically populated Watchlist B 3-day price jumps -->
+        </div>
+      </div>
+
+      <!-- Box 2: 3-Day Sustained Volume Surge (50%+) - Watchlist B -> Dark Orange Theme -->
+      <div style="border: 2px solid #c2410c; background: #fff7ed; border-radius: 8px; padding: 10px 12px; box-shadow: 0 4px 10px rgba(194, 65, 12, 0.08);">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(194, 65, 12, 0.2);">
+          <div style="display:flex; align-items:center; gap:6px;">
+            <span style="font-size:14px;">📊</span>
+            <span style="font-size:11px; font-weight:800; color:#7c2d12; letter-spacing:0.5px; font-family:var(--fn);">3-DAY VOLUME ACCUMULATION</span>
+          </div>
+          <span style="font-size:9px; font-weight:700; background:#c2410c; color:#ffffff; padding:2px 5px; border-radius:3px; font-family:var(--mo);">WATCHLIST B · 50%+</span>
+        </div>
+        <div id="volumeGrowthContainerB" style="display:flex; flex-direction:column; gap:6px; max-height:140px; overflow-y:auto;">
+          <!-- Dynamically populated Watchlist B 3-day volume growth alerts -->
+        </div>
+      </div>
+    </div>
+
+    <div id="watchlistBContainer" class="watchlist-grid">
+      <!-- Dynamically populated Watchlist B ASX stock quotes -->
     </div>
   </div>
 </div>
@@ -1151,12 +1198,15 @@ function applyApiPrices(apiPrices) {
     renderIndexCards(window.FALLBACK_INDEX_PRICES);
   }
   
-  // Render 56 ASX Watchlist stocks if present
+  // Render Watchlist A & Watchlist B stocks
   if (apiPrices.watchlist) {
     renderWatchlistCards(apiPrices.watchlist);
   }
+  if (apiPrices.watchlist_b) {
+    renderWatchlistBCards(apiPrices.watchlist_b);
+  }
   
-  // Render 56 ASX Announcements if present
+  // Render 64 ASX Announcements if present
   if (apiPrices.announcements) {
     renderAnnouncements(apiPrices.announcements);
   }
@@ -1175,19 +1225,13 @@ function applyApiPrices(apiPrices) {
     renderVolumeDrops([]);
   }
 
-  // Render 3-Day Price Jumps if present
-  if (apiPrices.price_jump_alerts) {
-    renderPriceJumpAlerts(apiPrices.price_jump_alerts);
-  } else {
-    renderPriceJumpAlerts([]);
-  }
+  // Render 3-Day Price Jumps (Watchlist A & B)
+  renderPriceJumpAlerts(apiPrices.price_jump_alerts || [], 'priceJumpContainer');
+  renderPriceJumpAlerts(apiPrices.price_jump_alerts_b || [], 'priceJumpContainerB');
 
-  // Render 3-Day Sustained Volume Growth if present
-  if (apiPrices.volume_growth_alerts) {
-    renderVolumeGrowthAlerts(apiPrices.volume_growth_alerts);
-  } else {
-    renderVolumeGrowthAlerts([]);
-  }
+  // Render 3-Day Sustained Volume Growth (Watchlist A & B)
+  renderVolumeGrowthAlerts(apiPrices.volume_growth_alerts || [], 'volumeGrowthContainer');
+  renderVolumeGrowthAlerts(apiPrices.volume_growth_alerts_b || [], 'volumeGrowthContainerB');
   
   if (apiPrices._last_updated) {
     document.getElementById('tsEl').textContent = 'Live Prices: ' + apiPrices._last_updated;
@@ -1528,8 +1572,8 @@ function renderVolumeDrops(drops) {
   });
 }
 
-function renderPriceJumpAlerts(alerts) {
-  const container = document.getElementById('priceJumpContainer');
+function renderPriceJumpAlerts(alerts, containerId = 'priceJumpContainer') {
+  const container = document.getElementById(containerId);
   if (!container) return;
   container.innerHTML = '';
   
@@ -1577,8 +1621,8 @@ function renderPriceJumpAlerts(alerts) {
   });
 }
 
-function renderVolumeGrowthAlerts(alerts) {
-  const container = document.getElementById('volumeGrowthContainer');
+function renderVolumeGrowthAlerts(alerts, containerId = 'volumeGrowthContainer') {
+  const container = document.getElementById(containerId);
   if (!container) return;
   container.innerHTML = '';
   
@@ -1635,14 +1679,22 @@ function renderVolumeGrowthAlerts(alerts) {
   });
 }
 
-// ── 56 ASX STOCK WATCHLIST & ANNOUNCEMENTS RENDERING ──
+// ── ASX STOCK WATCHLISTS (A & B) & ANNOUNCEMENTS RENDERING ──
 window.CURRENT_WATCHLIST = null;
+window.CURRENT_WATCHLIST_B = null;
 
 function renderWatchlistCards(watchlist) {
   const container = document.getElementById('watchlistContainer');
   if (!container) return;
   window.CURRENT_WATCHLIST = watchlist;
   filterWatchlist();
+}
+
+function renderWatchlistBCards(watchlistB) {
+  const container = document.getElementById('watchlistBContainer');
+  if (!container) return;
+  window.CURRENT_WATCHLIST_B = watchlistB;
+  filterWatchlistB();
 }
 
 const WATCHLIST_ORDER = [
@@ -1656,27 +1708,29 @@ const WATCHLIST_ORDER = [
   "SRL", "MEK", "GHM"
 ];
 
-function filterWatchlist() {
-  const container = document.getElementById('watchlistContainer');
-  if (!container || !window.CURRENT_WATCHLIST) return;
-  
-  const searchVal = (document.getElementById('watchlistSearchInp')?.value || '').toLowerCase().trim();
+const WATCHLIST_B_ORDER = ["M24", "TCG", "GG8", "SMI"];
+
+function renderWatchlistGrid(watchlistData, orderList, containerId, searchInputId) {
+  const container = document.getElementById(containerId);
+  if (!container || !watchlistData) return;
+
+  const searchVal = (document.getElementById(searchInputId)?.value || '').toLowerCase().trim();
   container.innerHTML = '';
-  
+
   let count = 0;
-  
-  WATCHLIST_ORDER.forEach(code => {
-    const item = window.CURRENT_WATCHLIST[code.toUpperCase()];
+
+  orderList.forEach(code => {
+    const item = watchlistData[code.toUpperCase()];
     if (!item) return;
-    
+
     const matchSearch = !searchVal || code.toLowerCase().includes(searchVal) || (item.name && item.name.toLowerCase().includes(searchVal));
     if (!matchSearch) return;
-    
+
     count++;
     const isUp = (item.pct || 0) >= 0;
     const sign = isUp ? '▲ +' : '▼ -';
     const colorClass = isUp ? 'idx-up' : 'idx-dn';
-    
+
     const row = document.createElement('a');
     row.href = `https://www.tradingview.com/symbols/ASX-${code.toUpperCase()}/`;
     row.target = '_blank';
@@ -1685,7 +1739,7 @@ function filterWatchlist() {
 
     const chgVal = item.change || 0;
     const pctVal = item.pct || 0;
-    
+
     row.innerHTML = `
       <div class="index-info">
         <div class="index-name-container">
@@ -1702,10 +1756,18 @@ function filterWatchlist() {
     `;
     container.appendChild(row);
   });
-  
+
   if (count === 0) {
     container.innerHTML = `<div style="font-size:11px; color:var(--mu); padding:10px 0; text-align:center;">No matching companies found.</div>`;
   }
+}
+
+function filterWatchlist() {
+  renderWatchlistGrid(window.CURRENT_WATCHLIST, WATCHLIST_ORDER, 'watchlistContainer', 'watchlistSearchInp');
+}
+
+function filterWatchlistB() {
+  renderWatchlistGrid(window.CURRENT_WATCHLIST_B, WATCHLIST_B_ORDER, 'watchlistBContainer', 'watchlistBSearchInp');
 }
 
 window.CURRENT_ANNOUNCEMENTS = null;
