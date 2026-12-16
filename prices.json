@@ -1,9 +1,9 @@
 {
-  "gold": 3653.2,
-  "silver": 42.06,
-  "platinum": 1269.7,
-  "palladium": 866.5,
-  "copper": 5.31,
+  "gold": 3676.5,
+  "silver": 42.55,
+  "platinum": 1278.7,
+  "palladium": 878.0,
+  "copper": 5.34,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,17 +16,16 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "16 Dec 2026, 15:40",
+  "_last_updated": "16 Dec 2026, 22:48",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 47630.38,
-      "change": -83.13,
-      "pct": -0.17,
+      "price": 47916.42,
+      "change": 202.91,
+      "pct": 0.43,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "16 Dec, 15:40",
+      "updated": "16 Dec, 22:48",
       "hist": [
-        48114.26,
         47885.97,
         47951.85,
         48134.89,
@@ -277,40 +276,40 @@
         48993.88,
         48499.55,
         47713.51,
-        47630.38
+        47916.42
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 23210.58,
-      "change": 104.15,
-      "pct": 0.45,
+      "price": 23448.5,
+      "change": 342.07,
+      "pct": 1.48,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "16 Dec, 15:40"
+      "updated": "16 Dec, 22:48"
     },
     "asx200": {
       "name": "ASX 200",
       "price": 8721.8,
-      "change": -116.5,
-      "pct": -1.32,
+      "change": -143.9,
+      "pct": -1.62,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "16 Dec, 15:40"
+      "updated": "16 Dec, 22:48"
     },
     "asx300": {
       "name": "ASX 300",
       "price": 8632.4,
-      "change": -112.5,
-      "pct": -1.29,
+      "change": -136.7,
+      "pct": -1.56,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "16 Dec, 15:40"
+      "updated": "16 Dec, 22:48"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10497.54,
-      "change": -107.32,
-      "pct": -1.01,
+      "price": 10496.61,
+      "change": -261.09,
+      "pct": -2.43,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "16 Dec, 15:40"
+      "updated": "16 Dec, 22:48"
     }
   },
   "watchlist": {
@@ -853,16 +852,16 @@
       "change": 0.0,
       "pct": 0.0,
       "volume": 37195,
-      "avg_volume": 67510.36,
-      "volume_surge": -44.9,
+      "avg_volume": 64575.13,
+      "volume_surge": -42.4,
       "price_3d_start": 0.225,
       "price_3d_jump": 2.22,
       "vol_3d_trend": [
-        9465,
         37680,
-        37195
+        37195,
+        0
       ],
-      "vol_3d_surge": -44.9,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "CBE": {
@@ -1598,7 +1597,7 @@
     {
       "code": "MP1",
       "name": "Megaport Ltd",
-      "title": "MP1 ASX News: ASX 200 Megaport (ASX:MP1) Brings The Aryaka Deal Into View",
+      "title": "Megaport Limited (MP1.AX) stock price, news, quote and history",
       "link": "https://www.marketindex.com.au/asx/mp1/announcements",
       "date": "16 Dec 2026"
     },
@@ -1645,13 +1644,6 @@
       "date": "16 Dec 2026"
     },
     {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "title": "Liontown (ASX: LTR) share price, chart and news | Ticker",
-      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
-      "date": "16 Dec 2026"
-    },
-    {
       "code": "PLS",
       "name": "PLS Group Ltd",
       "title": "PLS Group (ASX:PLS) Produced 879,500 Tonnes At Pilgangoora In FY26",
@@ -1687,16 +1679,16 @@
       "date": "16 Dec 2026"
     }
   ],
-  "gold_change": -84.9,
-  "gold_pct": -2.27,
-  "silver_change": -1.27,
-  "silver_pct": -2.93,
-  "platinum_change": -35.4,
-  "platinum_pct": -2.71,
-  "palladium_change": -30.8,
-  "palladium_pct": -3.43,
-  "copper_change": -0.01,
-  "copper_pct": -0.12,
+  "gold_change": -61.6,
+  "gold_pct": -1.65,
+  "silver_change": -0.78,
+  "silver_pct": -1.81,
+  "platinum_change": -26.4,
+  "platinum_pct": -2.02,
+  "palladium_change": -19.3,
+  "palladium_pct": -2.15,
+  "copper_change": 0.02,
+  "copper_pct": 0.4,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -2018,18 +2010,18 @@
       "volume_surge": -45.18
     },
     {
-      "code": "BCA",
-      "name": "Black Canyon Ltd",
-      "volume": 37195,
-      "avg_volume": 67510.36,
-      "volume_surge": -44.9
-    },
-    {
       "code": "EMR",
       "name": "Emerald Resources NL",
       "volume": 1195902,
       "avg_volume": 2106231.65,
       "volume_surge": -43.22
+    },
+    {
+      "code": "BCA",
+      "name": "Black Canyon Ltd",
+      "volume": 37195,
+      "avg_volume": 64575.13,
+      "volume_surge": -42.4
     },
     {
       "code": "AAR",
