@@ -1,9 +1,9 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3698.2,
-  "silver": 43.37,
-  "platinum": 1298.6,
-  "palladium": 900.0,
-  "copper": 5.46,
+  "gold": 3688.7,
+  "silver": 43.35,
+  "platinum": 1306.6,
+  "palladium": 918.0,
+  "copper": 5.45,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,15 +16,15 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "17 Dec 2026, 08:57",
+  "_last_updated": "17 Dec 2026, 15:32",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 47916.42,
-      "change": -583.18,
-      "pct": -1.2,
+      "price": 48574.74,
+      "change": 658.32,
+      "pct": 1.37,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "17 Dec, 08:57",
+      "updated": "17 Dec, 15:32",
       "hist": [
         47885.97,
         47951.85,
@@ -276,16 +276,17 @@ window.LIVE_COMMODITY_PRICES = {
         48993.88,
         48499.55,
         47713.51,
-        47916.42
+        47916.42,
+        48574.58
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 23448.5,
-      "change": 342.07,
-      "pct": 1.48,
+      "price": 24122.89,
+      "change": 674.39,
+      "pct": 2.88,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "17 Dec, 08:57"
+      "updated": "17 Dec, 15:32"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +294,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": -141.3,
       "pct": -1.59,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "17 Dec, 08:57"
+      "updated": "17 Dec, 15:32"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,15 +302,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": -131.9,
       "pct": -1.5,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "17 Dec, 08:57"
+      "updated": "17 Dec, 15:32"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10522.87,
-      "change": 26.26,
-      "pct": 0.25,
+      "price": 10579.9,
+      "change": 83.29,
+      "pct": 0.79,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "17 Dec, 08:57"
+      "updated": "17 Dec, 15:32"
     }
   },
   "watchlist": {
@@ -1532,6 +1533,13 @@ window.LIVE_COMMODITY_PRICES = {
   },
   "announcements": [
     {
+      "code": "BNZ",
+      "name": "BENZ Mining Corp",
+      "title": "Benz Announces Balter Gold Project Acquisition",
+      "link": "https://www.marketindex.com.au/asx/bnz/announcements",
+      "date": "17 Dec 2026"
+    },
+    {
       "code": "LRV",
       "name": "Larvotto Resources",
       "title": "Larvotto Resources (ASX:LRV) Completes High-Grade Assays at Hillgrove, Eyes Resource Estimate Update",
@@ -1574,23 +1582,23 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "17 Dec 2026"
     },
     {
-      "code": "GNP",
-      "name": "Genusplus Group Ltd",
-      "title": "ASX 200's GenusPlus (ASX:GNP) Gains as the Tech Bid Spreads to Engineering",
-      "link": "https://www.marketindex.com.au/asx/gnp/announcements",
+      "code": "CYM",
+      "name": "Cyprium Metals",
+      "title": "ASX:CYM Insiders: Returns on Their Buys",
+      "link": "https://www.marketindex.com.au/asx/cym/announcements",
       "date": "17 Dec 2026"
     },
     {
-      "code": "4DX",
-      "name": "4DMEDICAL Ltd",
-      "title": "What Do 4DMedical's (ASX:4DX) Record Scan Volumes Mean for Its Respiratory Imaging Plans?",
-      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
+      "code": "SKS",
+      "name": "SKS Technologies Group Ltd",
+      "title": "SKS Technologies (ASX:SKS): What Does the AUD 100 Million Data Centre Contract Mean for Its Order Book?",
+      "link": "https://www.marketindex.com.au/asx/sks/announcements",
       "date": "17 Dec 2026"
     },
     {
       "code": "PME",
       "name": "Pro Medicus Ltd",
-      "title": "What Does Pro Medicus's (ASX:PME) A$185 Million Northwell Health Contract Involve?",
+      "title": "Pro Medicus (ASX:PME): What Does the $185 Million Northwell Health Contract Add to Its Visage 7 Book?",
       "link": "https://www.marketindex.com.au/asx/pme/announcements",
       "date": "17 Dec 2026"
     },
@@ -1616,16 +1624,16 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "17 Dec 2026"
     }
   ],
-  "gold_change": 59.4,
-  "gold_pct": 1.63,
-  "silver_change": 1.6,
-  "silver_pct": 3.84,
-  "platinum_change": 40.3,
-  "platinum_pct": 3.2,
-  "palladium_change": 33.9,
-  "palladium_pct": 3.91,
+  "gold_change": 49.9,
+  "gold_pct": 1.37,
+  "silver_change": 1.59,
+  "silver_pct": 3.8,
+  "platinum_change": 48.3,
+  "platinum_pct": 3.84,
+  "palladium_change": 51.9,
+  "palladium_pct": 5.99,
   "copper_change": 0.16,
-  "copper_pct": 3.08,
+  "copper_pct": 3.02,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
