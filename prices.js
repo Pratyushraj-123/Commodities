@@ -1,8 +1,8 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3664.3,
-  "silver": 42.77,
-  "platinum": 1314.4,
-  "palladium": 913.5,
+  "gold": 3671.2,
+  "silver": 43.03,
+  "platinum": 1320.1,
+  "palladium": 919.0,
   "copper": 5.46,
   "nickel": 15347.0,
   "zinc": 4050.0,
@@ -16,15 +16,15 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "18 Dec 2026, 16:31",
+  "_last_updated": "18 Dec 2026, 20:51",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 49759.91,
-      "change": 786.12,
-      "pct": 1.61,
+      "price": 49631.92,
+      "change": 658.13,
+      "pct": 1.34,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "18 Dec, 16:30",
+      "updated": "18 Dec, 20:51",
       "hist": [
         47951.85,
         48134.89,
@@ -277,16 +277,16 @@ window.LIVE_COMMODITY_PRICES = {
         47713.51,
         47916.42,
         48973.79,
-        49759.91
+        49633.82
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 24747.28,
-      "change": 327.11,
-      "pct": 1.34,
+      "price": 24834.21,
+      "change": 414.04,
+      "pct": 1.7,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "18 Dec, 16:30"
+      "updated": "18 Dec, 20:51"
     },
     "asx200": {
       "name": "ASX 200",
@@ -294,7 +294,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 66.5,
       "pct": 0.76,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "18 Dec, 16:30"
+      "updated": "18 Dec, 20:51"
     },
     "asx300": {
       "name": "ASX 300",
@@ -302,15 +302,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 68.5,
       "pct": 0.79,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "18 Dec, 16:30"
+      "updated": "18 Dec, 20:51"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10704.94,
-      "change": 108.69,
-      "pct": 1.03,
+      "price": 10684.84,
+      "change": 88.59,
+      "pct": 0.84,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "18 Dec, 16:30"
+      "updated": "18 Dec, 20:51"
     }
   },
   "watchlist": {
@@ -492,16 +492,16 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 0.0,
       "pct": 0.0,
       "volume": 1296114,
-      "avg_volume": 1934680.73,
-      "volume_surge": -33.01,
+      "avg_volume": 1850564.17,
+      "volume_surge": -29.96,
       "price_3d_start": 0.73,
       "price_3d_jump": -0.0,
       "vol_3d_trend": [
-        1389290,
         1437545,
-        1296114
+        1296114,
+        0
       ],
-      "vol_3d_surge": -33.01,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "TVN": {
@@ -1612,15 +1612,22 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "PME",
       "name": "Pro Medicus Ltd",
-      "title": "Pro Medicus (ASX:PME) Records Double-Digit Gains Amid S&P/ASX 200 Rebound",
+      "title": "Can Pro Medicus (ASX:PME) Justify Its Price On Earnings?",
       "link": "https://www.marketindex.com.au/asx/pme/announcements",
       "date": "18 Dec 2026"
     },
     {
-      "code": "AYA",
-      "name": "ARTRYA Ltd",
-      "title": "Artrya (ASX:AYA) Shares Advance 8%: What Should Investors Watch Next?",
-      "link": "https://www.marketindex.com.au/asx/aya/announcements",
+      "code": "NEU",
+      "name": "Neuren Pharmaceuticals Ltd",
+      "title": "Neuren Pharmaceuticals (ASX:NEU): European Milestone and Rare-Disease Patent Update",
+      "link": "https://www.marketindex.com.au/asx/neu/announcements",
+      "date": "18 Dec 2026"
+    },
+    {
+      "code": "LTR",
+      "name": "Liontown Ltd",
+      "title": "Liontown (ASX:LTR) Among Stocks Trading Higher as S&P/ASX 200 Advances",
+      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
       "date": "18 Dec 2026"
     },
     {
@@ -1659,16 +1666,16 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "18 Dec 2026"
     }
   ],
-  "gold_change": -70.3,
-  "gold_pct": -1.88,
-  "silver_change": -0.95,
-  "silver_pct": -2.17,
-  "platinum_change": -4.9,
-  "platinum_pct": -0.37,
-  "palladium_change": -10.0,
-  "palladium_pct": -1.08,
+  "gold_change": -63.4,
+  "gold_pct": -1.7,
+  "silver_change": -0.69,
+  "silver_pct": -1.58,
+  "platinum_change": 0.8,
+  "platinum_pct": 0.06,
+  "palladium_change": -4.5,
+  "palladium_pct": -0.49,
   "copper_change": -0.02,
-  "copper_pct": -0.46,
+  "copper_pct": -0.44,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -2135,13 +2142,6 @@ window.LIVE_COMMODITY_PRICES = {
       "volume": 850611,
       "avg_volume": 1382904.26,
       "volume_surge": -38.49
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "volume": 1296114,
-      "avg_volume": 1934680.73,
-      "volume_surge": -33.01
     },
     {
       "code": "BMR",
