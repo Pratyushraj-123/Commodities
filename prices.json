@@ -1,9 +1,9 @@
 {
-  "gold": 3667.5,
-  "silver": 42.66,
-  "platinum": 1292.5,
-  "palladium": 903.0,
-  "copper": 5.44,
+  "gold": 3664.3,
+  "silver": 42.77,
+  "platinum": 1314.4,
+  "palladium": 913.5,
+  "copper": 5.46,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,15 +16,15 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "18 Dec 2026, 10:06",
+  "_last_updated": "18 Dec 2026, 16:31",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 48973.79,
-      "change": 1057.39,
-      "pct": 2.21,
+      "price": 49759.91,
+      "change": 786.12,
+      "pct": 1.61,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "18 Dec, 10:06",
+      "updated": "18 Dec, 16:30",
       "hist": [
         47951.85,
         48134.89,
@@ -276,16 +276,17 @@
         48499.55,
         47713.51,
         47916.42,
-        48973.79
+        48973.79,
+        49759.91
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 24420.18,
-      "change": 971.68,
-      "pct": 4.14,
+      "price": 24747.28,
+      "change": 327.11,
+      "pct": 1.34,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "18 Dec, 10:06"
+      "updated": "18 Dec, 16:30"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,23 +294,23 @@
       "change": 66.5,
       "pct": 0.76,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "18 Dec, 10:06"
+      "updated": "18 Dec, 16:30"
     },
     "asx300": {
       "name": "ASX 300",
       "price": 8700.9,
-      "change": 63.7,
-      "pct": 0.74,
+      "change": 68.5,
+      "pct": 0.79,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "18 Dec, 10:06"
+      "updated": "18 Dec, 16:30"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10638.89,
-      "change": 42.64,
-      "pct": 0.4,
+      "price": 10704.94,
+      "change": 108.69,
+      "pct": 1.03,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "18 Dec, 10:06"
+      "updated": "18 Dec, 16:30"
     }
   },
   "watchlist": {
@@ -735,8 +736,8 @@
       "name": "Caprice Resources",
       "code": "CRS",
       "price": 0.045,
-      "change": -0.002,
-      "pct": -4.25,
+      "change": -0.001,
+      "pct": -3.19,
       "volume": 1294169,
       "avg_volume": 1258548.09,
       "volume_surge": 2.83,
@@ -1304,14 +1305,14 @@
     "POD": {
       "name": "Podium Minerals",
       "code": "POD",
-      "price": 0.017,
-      "change": -0.001,
-      "pct": -5.56,
+      "price": 0.018,
+      "change": 0.0,
+      "pct": -2.78,
       "volume": 247728,
       "avg_volume": 964055.57,
       "volume_surge": -74.3,
       "price_3d_start": 0.017,
-      "price_3d_jump": -0.0,
+      "price_3d_jump": 5.88,
       "vol_3d_trend": [
         1845445,
         302722,
@@ -1567,6 +1568,13 @@
       "date": "18 Dec 2026"
     },
     {
+      "code": "EQR",
+      "name": "EQ Resources Ltd",
+      "title": "EQ Resources Limited (EQR.AX) stock price, news, quote and history",
+      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
+      "date": "18 Dec 2026"
+    },
+    {
       "code": "MI6",
       "name": "Minerals 260",
       "title": "Minerals 260 (ASX:MI6) Underperforms Amid S&P/ASX 200 Recovery",
@@ -1583,7 +1591,7 @@
     {
       "code": "MP1",
       "name": "Megaport Ltd",
-      "title": "Megaport (ASX:MP1): ASX 200 Network Group Keeps Scalable Demand and Delivery in Focus",
+      "title": "Megaport Limited (MP1.AX) Stock Price, News, Quote & History",
       "link": "https://www.marketindex.com.au/asx/mp1/announcements",
       "date": "18 Dec 2026"
     },
@@ -1609,24 +1617,10 @@
       "date": "18 Dec 2026"
     },
     {
-      "code": "NEU",
-      "name": "Neuren Pharmaceuticals Ltd",
-      "title": "Neuren Pharmaceuticals (ASX:NEU): European Milestone and Rare-Disease Patent Update",
-      "link": "https://www.marketindex.com.au/asx/neu/announcements",
-      "date": "18 Dec 2026"
-    },
-    {
       "code": "AYA",
       "name": "ARTRYA Ltd",
       "title": "Artrya (ASX:AYA) Shares Advance 8%: What Should Investors Watch Next?",
       "link": "https://www.marketindex.com.au/asx/aya/announcements",
-      "date": "18 Dec 2026"
-    },
-    {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "title": "Liontown (ASX:LTR) Among Stocks Trading Higher as S&P/ASX 200 Advances",
-      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
       "date": "18 Dec 2026"
     },
     {
@@ -1646,7 +1640,7 @@
     {
       "code": "BTR",
       "name": "Brightstar Resources Ltd",
-      "title": "ASX 200's Brightstar Resources (ASX:BTR) Puts a Substantial Value on Its Sandstone Gold Project",
+      "title": "Brightstar Resources (ASX:BTR) Shares Look Expensive With Sales Still Thin",
       "link": "https://www.marketindex.com.au/asx/btr/announcements",
       "date": "18 Dec 2026"
     },
@@ -1665,16 +1659,16 @@
       "date": "18 Dec 2026"
     }
   ],
-  "gold_change": -67.1,
-  "gold_pct": -1.8,
-  "silver_change": -1.06,
-  "silver_pct": -2.43,
-  "platinum_change": -26.8,
-  "platinum_pct": -2.03,
-  "palladium_change": -20.5,
-  "palladium_pct": -2.22,
-  "copper_change": -0.04,
-  "copper_pct": -0.78,
+  "gold_change": -70.3,
+  "gold_pct": -1.88,
+  "silver_change": -0.95,
+  "silver_pct": -2.17,
+  "platinum_change": -4.9,
+  "platinum_pct": -0.37,
+  "palladium_change": -10.0,
+  "palladium_pct": -1.08,
+  "copper_change": -0.02,
+  "copper_pct": -0.46,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
