@@ -1,9 +1,9 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3617.5,
-  "silver": 41.63,
-  "platinum": 1321.3,
-  "palladium": 909.0,
-  "copper": 5.47,
+  "gold": 3613.1,
+  "silver": 41.62,
+  "platinum": 1310.5,
+  "palladium": 901.0,
+  "copper": 5.48,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,17 +16,16 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "22 Dec 2026, 16:15",
+  "_last_updated": "22 Dec 2026, 21:42",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 49742.48,
-      "change": -57.35,
-      "pct": -0.12,
+      "price": 49781.23,
+      "change": -18.6,
+      "pct": -0.04,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "22 Dec, 16:15",
+      "updated": "22 Dec, 21:42",
       "hist": [
-        48362.68,
         48442.41,
         48731.16,
         48710.97,
@@ -277,16 +276,16 @@ window.LIVE_COMMODITY_PRICES = {
         48973.79,
         49574.63,
         49799.83,
-        49743.9
+        49781.23
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 24637.53,
-      "change": -379.75,
-      "pct": -1.52,
+      "price": 24745.98,
+      "change": -271.3,
+      "pct": -1.08,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "22 Dec, 16:15"
+      "updated": "22 Dec, 21:42"
     },
     "asx200": {
       "name": "ASX 200",
@@ -294,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 102.3,
       "pct": 1.16,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "22 Dec, 16:15"
+      "updated": "22 Dec, 21:42"
     },
     "asx300": {
       "name": "ASX 300",
@@ -302,15 +301,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 101.0,
       "pct": 1.16,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "22 Dec, 16:15"
+      "updated": "22 Dec, 21:42"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10818.68,
-      "change": 133.88,
-      "pct": 1.25,
+      "price": 10802.32,
+      "change": 117.52,
+      "pct": 1.1,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "22 Dec, 16:15"
+      "updated": "22 Dec, 21:42"
     }
   },
   "watchlist": {
@@ -321,16 +320,16 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 0.0,
       "pct": 0.0,
       "volume": 111936,
-      "avg_volume": 157248.43,
-      "volume_surge": -28.82,
+      "avg_volume": 150100.77,
+      "volume_surge": -25.43,
       "price_3d_start": 0.665,
       "price_3d_jump": 7.52,
       "vol_3d_trend": [
-        39790,
         49924,
-        111936
+        111936,
+        0
       ],
-      "vol_3d_surge": -28.82,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "TM1": {
@@ -1309,16 +1308,16 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 0.0,
       "pct": 0.0,
       "volume": 164022,
-      "avg_volume": 1008067.67,
-      "volume_surge": -83.73,
-      "price_3d_start": 0.017,
-      "price_3d_jump": 5.88,
+      "avg_volume": 962246.41,
+      "volume_surge": -82.95,
+      "price_3d_start": 0.018,
+      "price_3d_jump": 2.86,
       "vol_3d_trend": [
-        302722,
         247728,
-        164022
+        164022,
+        0
       ],
-      "vol_3d_surge": -83.73,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "KLI": {
@@ -1533,6 +1532,13 @@ window.LIVE_COMMODITY_PRICES = {
   },
   "announcements": [
     {
+      "code": "TM1",
+      "name": "Terra Metals",
+      "title": "Terra Metals Limited Market Cap \u2013 ASX:TM1",
+      "link": "https://www.marketindex.com.au/asx/tm1/announcements",
+      "date": "22 Dec 2026"
+    },
+    {
       "code": "FRS",
       "name": "Forrestania Resources",
       "title": "Forrestania Resources Limited Market Cap \u2013 ASX:FRS",
@@ -1554,16 +1560,9 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "22 Dec 2026"
     },
     {
-      "code": "MM8",
-      "name": "Medallion Metals",
-      "title": "ASX 100's Medallion Metals (ASX:MM8) Starts Underground Mining at Kundip",
-      "link": "https://www.marketindex.com.au/asx/mm8/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
       "code": "WTM",
       "name": "Waratah Minerals Ltd",
-      "title": "Waratah Minerals Limited (WTM.AX) latest stock news and headlines",
+      "title": "Waratah Minerals Limited Market Cap \u2013 ASX:WTM",
       "link": "https://www.marketindex.com.au/asx/wtm/announcements",
       "date": "22 Dec 2026"
     },
@@ -1603,6 +1602,13 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "22 Dec 2026"
     },
     {
+      "code": "DVP",
+      "name": "Develop Global",
+      "title": "Develop Global Limited Market Cap \u2013 ASX:DVP",
+      "link": "https://www.marketindex.com.au/asx/dvp/announcements",
+      "date": "22 Dec 2026"
+    },
+    {
       "code": "CYL",
       "name": "Catalyst Metals",
       "title": "Catalyst Metals Limited (ASX:CYL): Plutonic Growth Plan Shifts Toward Mine Development",
@@ -1610,10 +1616,24 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "22 Dec 2026"
     },
     {
+      "code": "STN",
+      "name": "Saturn Metals Ltd",
+      "title": "Saturn Metals Ltd. Market Cap \u2013 ASX:STN",
+      "link": "https://www.marketindex.com.au/asx/stn/announcements",
+      "date": "22 Dec 2026"
+    },
+    {
       "code": "TNC",
       "name": "True North Copper",
       "title": "True North Copper (ASX:TNC) Stock Moves Up 11.29% Today: What Is the Latest?",
       "link": "https://www.marketindex.com.au/asx/tnc/announcements",
+      "date": "22 Dec 2026"
+    },
+    {
+      "code": "SKY",
+      "name": "SKY Metals Ltd",
+      "title": "Sky Metals Limited Market Cap \u2013 ASX:SKY",
+      "link": "https://www.marketindex.com.au/asx/sky/announcements",
       "date": "22 Dec 2026"
     },
     {
@@ -1628,6 +1648,13 @@ window.LIVE_COMMODITY_PRICES = {
       "name": "Lindian Resources Ltd",
       "title": "Lindian Resources Limited Market Cap \u2013 ASX:LIN",
       "link": "https://www.marketindex.com.au/asx/lin/announcements",
+      "date": "22 Dec 2026"
+    },
+    {
+      "code": "BPM",
+      "name": "BPM Minerals",
+      "title": "BPM Minerals Ltd. Market Cap \u2013 ASX:BPM",
+      "link": "https://www.marketindex.com.au/asx/bpm/announcements",
       "date": "22 Dec 2026"
     },
     {
@@ -1708,6 +1735,13 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "22 Dec 2026"
     },
     {
+      "code": "KAN",
+      "name": "Kantra Copper Ltd",
+      "title": "Kantra Copper Limited Market Cap \u2013 ASX:KAN",
+      "link": "https://www.marketindex.com.au/asx/kan/announcements",
+      "date": "22 Dec 2026"
+    },
+    {
       "code": "KRR",
       "name": "King River Resources Ltd",
       "title": "King River Resources (ASX:KRR) Plans Maiden Drilling at Serendipity",
@@ -1731,7 +1765,7 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "EMR",
       "name": "Emerald Resources NL",
-      "title": "Emerald Resources NL (ASX:EMR): How Is Okvau Funding the Next Stage of Portfolio Development?",
+      "title": "Emerald Resources NL Market Cap \u2013 ASX:EMR",
       "link": "https://www.marketindex.com.au/asx/emr/announcements",
       "date": "22 Dec 2026"
     },
@@ -1743,16 +1777,16 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "22 Dec 2026"
     }
   ],
-  "gold_change": -18.4,
-  "gold_pct": -0.51,
-  "silver_change": -0.68,
-  "silver_pct": -1.6,
-  "platinum_change": 5.6,
-  "platinum_pct": 0.43,
-  "palladium_change": -5.1,
-  "palladium_pct": -0.56,
-  "copper_change": -0.01,
-  "copper_pct": -0.25,
+  "gold_change": -22.8,
+  "gold_pct": -0.63,
+  "silver_change": -0.69,
+  "silver_pct": -1.62,
+  "platinum_change": -5.2,
+  "platinum_pct": -0.4,
+  "palladium_change": -13.1,
+  "palladium_pct": -1.43,
+  "copper_change": -0.0,
+  "copper_pct": -0.06,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -1923,8 +1957,8 @@ window.LIVE_COMMODITY_PRICES = {
       "code": "POD",
       "name": "Podium Minerals",
       "volume": 164022,
-      "avg_volume": 1008067.67,
-      "volume_surge": -83.73
+      "avg_volume": 962246.41,
+      "volume_surge": -82.95
     },
     {
       "code": "KLI",
