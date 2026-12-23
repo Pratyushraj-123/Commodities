@@ -1,9 +1,9 @@
 {
-  "gold": 3613.1,
-  "silver": 41.62,
-  "platinum": 1310.5,
-  "palladium": 901.0,
-  "copper": 5.48,
+  "gold": 3608.8,
+  "silver": 41.53,
+  "platinum": 1308.7,
+  "palladium": 902.0,
+  "copper": 5.47,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,15 +16,15 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "22 Dec 2026, 21:42",
+  "_last_updated": "23 Dec 2026, 01:49",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
       "price": 49781.23,
-      "change": -18.6,
-      "pct": -0.04,
+      "change": 206.63,
+      "pct": 0.42,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "22 Dec, 21:42",
+      "updated": "23 Dec, 01:49",
       "hist": [
         48442.41,
         48731.16,
@@ -285,23 +285,23 @@
       "change": -271.3,
       "pct": -1.08,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "22 Dec, 21:42"
+      "updated": "23 Dec, 01:49"
     },
     "asx200": {
       "name": "ASX 200",
-      "price": 8890.6,
-      "change": 102.3,
-      "pct": 1.16,
+      "price": 8962.0,
+      "change": 173.7,
+      "pct": 1.98,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "22 Dec, 21:42"
+      "updated": "23 Dec, 01:49"
     },
     "asx300": {
       "name": "ASX 300",
-      "price": 8801.9,
-      "change": 101.0,
-      "pct": 1.16,
+      "price": 8871.2,
+      "change": 170.3,
+      "pct": 1.96,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "22 Dec, 21:42"
+      "updated": "23 Dec, 01:49"
     },
     "ftse": {
       "name": "FTSE 100",
@@ -309,7 +309,7 @@
       "change": 117.52,
       "pct": 1.1,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "22 Dec, 21:42"
+      "updated": "23 Dec, 01:49"
     }
   },
   "watchlist": {
@@ -338,329 +338,329 @@
       "price": 0.14,
       "change": 0.0,
       "pct": 0.0,
-      "volume": 53801,
-      "avg_volume": 567792.59,
-      "volume_surge": -90.52,
+      "volume": 36,
+      "avg_volume": 543107.52,
+      "volume_surge": -99.99,
       "price_3d_start": 0.14,
       "price_3d_jump": -0.0,
       "vol_3d_trend": [
-        370301,
         116380,
-        53801
+        53801,
+        36
       ],
-      "vol_3d_surge": -90.52,
+      "vol_3d_surge": -99.99,
       "vol_3d_sustained": false
     },
     "FRS": {
       "name": "Forrestania Resources",
       "code": "FRS",
-      "price": 0.225,
-      "change": -0.01,
-      "pct": -4.25,
-      "volume": 4150619,
-      "avg_volume": 7913126.36,
-      "volume_surge": -47.55,
-      "price_3d_start": 0.235,
-      "price_3d_jump": -4.26,
+      "price": 0.217,
+      "change": -0.008,
+      "pct": -3.56,
+      "volume": 2850717,
+      "avg_volume": 7693021.61,
+      "volume_surge": -62.94,
+      "price_3d_start": 0.225,
+      "price_3d_jump": -3.56,
       "vol_3d_trend": [
-        18146183,
         6599076,
-        4150619
+        4150619,
+        2850717
       ],
-      "vol_3d_surge": -47.55,
+      "vol_3d_surge": -62.94,
       "vol_3d_sustained": false
     },
     "BNZ": {
       "name": "BENZ Mining Corp",
       "code": "BNZ",
-      "price": 4.09,
-      "change": -0.26,
-      "pct": -5.98,
-      "volume": 831513,
-      "avg_volume": 1033247.41,
-      "volume_surge": -19.52,
-      "price_3d_start": 4.3,
-      "price_3d_jump": -4.88,
+      "price": 4.02,
+      "change": -0.07,
+      "pct": -1.71,
+      "volume": 189024,
+      "avg_volume": 996542.04,
+      "volume_surge": -81.03,
+      "price_3d_start": 4.09,
+      "price_3d_jump": -1.71,
       "vol_3d_trend": [
-        5827981,
         610070,
-        831513
+        831513,
+        189024
       ],
-      "vol_3d_surge": -19.52,
+      "vol_3d_surge": -81.03,
       "vol_3d_sustained": false
     },
     "MM1": {
       "name": "Midas Minerals",
       "code": "MM1",
-      "price": 0.875,
-      "change": 0.005,
-      "pct": 0.57,
-      "volume": 553846,
-      "avg_volume": 1137826.09,
-      "volume_surge": -51.32,
+      "price": 0.87,
+      "change": -0.005,
+      "pct": -0.57,
+      "volume": 31901,
+      "avg_volume": 1089742.39,
+      "volume_surge": -97.07,
       "price_3d_start": 0.86,
-      "price_3d_jump": 1.74,
+      "price_3d_jump": 1.16,
       "vol_3d_trend": [
-        338381,
         723838,
-        553846
+        553846,
+        31901
       ],
-      "vol_3d_surge": -51.32,
+      "vol_3d_surge": -97.07,
       "vol_3d_sustained": false
     },
     "BCN": {
       "name": "Beacon Minerals",
       "code": "BCN",
-      "price": 2.45,
-      "change": 0.08,
-      "pct": 3.38,
-      "volume": 33566,
-      "avg_volume": 40943.36,
-      "volume_surge": -18.02,
-      "price_3d_start": 2.3,
-      "price_3d_jump": 6.52,
+      "price": 2.49,
+      "change": 0.04,
+      "pct": 1.63,
+      "volume": 12766,
+      "avg_volume": 39718.26,
+      "volume_surge": -67.86,
+      "price_3d_start": 2.37,
+      "price_3d_jump": 5.06,
       "vol_3d_trend": [
-        63976,
         29630,
-        33566
+        33566,
+        12766
       ],
-      "vol_3d_surge": -18.02,
+      "vol_3d_surge": -67.86,
       "vol_3d_sustained": false
     },
     "SLS": {
       "name": "Solstice Minerals",
       "code": "SLS",
-      "price": 1.9,
-      "change": -0.02,
-      "pct": -1.04,
-      "volume": 201109,
-      "avg_volume": 433111.68,
-      "volume_surge": -53.57,
-      "price_3d_start": 1.83,
-      "price_3d_jump": 3.83,
+      "price": 1.865,
+      "change": -0.035,
+      "pct": -1.84,
+      "volume": 20534,
+      "avg_volume": 481101.04,
+      "volume_surge": -95.73,
+      "price_3d_start": 1.9,
+      "price_3d_jump": -1.84,
       "vol_3d_trend": [
-        1641717,
         1505549,
-        201109
+        1717442,
+        20534
       ],
-      "vol_3d_surge": -53.57,
+      "vol_3d_surge": -95.73,
       "vol_3d_sustained": false
     },
     "MM8": {
       "name": "Medallion Metals",
       "code": "MM8",
       "price": 0.375,
-      "change": -0.005,
-      "pct": -1.32,
-      "volume": 297357,
-      "avg_volume": 764117.36,
-      "volume_surge": -61.08,
+      "change": 0.0,
+      "pct": 0.0,
+      "volume": 315270,
+      "avg_volume": 744602.26,
+      "volume_surge": -57.66,
       "price_3d_start": 0.37,
       "price_3d_jump": 1.35,
       "vol_3d_trend": [
-        1707230,
         247651,
-        297357
+        297357,
+        315270
       ],
-      "vol_3d_surge": -61.08,
+      "vol_3d_surge": -57.66,
       "vol_3d_sustained": false
     },
     "WTM": {
       "name": "Waratah Minerals Ltd",
       "code": "WTM",
-      "price": 0.59,
-      "change": 0.005,
-      "pct": 0.85,
-      "volume": 427164,
-      "avg_volume": 869668.95,
-      "volume_surge": -50.88,
+      "price": 0.61,
+      "change": 0.02,
+      "pct": 3.39,
+      "volume": 277298,
+      "avg_volume": 843913.7,
+      "volume_surge": -67.14,
       "price_3d_start": 0.585,
-      "price_3d_jump": 0.85,
+      "price_3d_jump": 4.27,
       "vol_3d_trend": [
-        340691,
         4145534,
-        427164
+        427164,
+        277298
       ],
-      "vol_3d_surge": -50.88,
+      "vol_3d_surge": -67.14,
       "vol_3d_sustained": false
     },
     "LRV": {
       "name": "Larvotto Resources",
       "code": "LRV",
-      "price": 0.5,
-      "change": -0.23,
-      "pct": -31.51,
-      "volume": 12409057,
-      "avg_volume": 2228192.64,
-      "volume_surge": 456.91,
-      "price_3d_start": 0.73,
-      "price_3d_jump": -31.51,
+      "price": 0.51,
+      "change": 0.01,
+      "pct": 2.0,
+      "volume": 3328028,
+      "avg_volume": 2276011.57,
+      "volume_surge": 46.22,
+      "price_3d_start": 0.5,
+      "price_3d_jump": 2.0,
       "vol_3d_trend": [
         0,
-        0,
-        12409057
+        12409057,
+        3328028
       ],
-      "vol_3d_surge": 456.91,
-      "vol_3d_sustained": true
+      "vol_3d_surge": 46.22,
+      "vol_3d_sustained": false
     },
     "TVN": {
       "name": "Tivan Ltd",
       "code": "TVN",
-      "price": 0.14,
-      "change": -0.005,
-      "pct": -3.45,
-      "volume": 1182434,
-      "avg_volume": 1249731.91,
-      "volume_surge": -5.38,
-      "price_3d_start": 0.135,
-      "price_3d_jump": 3.7,
+      "price": 0.145,
+      "change": 0.005,
+      "pct": 3.57,
+      "volume": 1080702,
+      "avg_volume": 1242382.78,
+      "volume_surge": -13.01,
+      "price_3d_start": 0.14,
+      "price_3d_jump": 3.57,
       "vol_3d_trend": [
-        1071858,
         534057,
-        1182434
+        1182434,
+        1080702
       ],
-      "vol_3d_surge": -5.38,
+      "vol_3d_surge": -13.01,
       "vol_3d_sustained": false
     },
     "TGN": {
       "name": "Tungsten Mining",
       "code": "TGN",
-      "price": 0.135,
-      "change": -0.005,
-      "pct": -3.57,
-      "volume": 1807708,
-      "avg_volume": 1818332.09,
-      "volume_surge": -0.58,
+      "price": 0.137,
+      "change": 0.002,
+      "pct": 1.48,
+      "volume": 1698158,
+      "avg_volume": 1813107.13,
+      "volume_surge": -6.34,
       "price_3d_start": 0.135,
-      "price_3d_jump": -0.0,
+      "price_3d_jump": 1.48,
       "vol_3d_trend": [
-        6957259,
         4252736,
-        1807708
+        1807708,
+        1698158
       ],
-      "vol_3d_surge": -0.58,
+      "vol_3d_surge": -6.34,
       "vol_3d_sustained": false
     },
     "EQR": {
       "name": "EQ Resources Ltd",
       "code": "EQR",
-      "price": 0.28,
-      "change": 0.01,
-      "pct": 3.7,
-      "volume": 29695026,
-      "avg_volume": 32930177.95,
-      "volume_surge": -9.82,
+      "price": 0.302,
+      "change": 0.022,
+      "pct": 7.84,
+      "volume": 12565290,
+      "avg_volume": 32044938.43,
+      "volume_surge": -60.79,
       "price_3d_start": 0.27,
-      "price_3d_jump": 3.7,
+      "price_3d_jump": 11.85,
       "vol_3d_trend": [
-        180808164,
         53310655,
-        29695026
+        29699405,
+        12565290
       ],
-      "vol_3d_surge": -9.82,
+      "vol_3d_surge": -60.79,
       "vol_3d_sustained": false
     },
     "ENR": {
       "name": "Encounter Resources",
       "code": "ENR",
-      "price": 0.215,
-      "change": 0.005,
-      "pct": 2.38,
-      "volume": 57650,
-      "avg_volume": 252127.36,
-      "volume_surge": -77.13,
+      "price": 0.212,
+      "change": -0.003,
+      "pct": -1.4,
+      "volume": 32517,
+      "avg_volume": 242579.09,
+      "volume_surge": -86.6,
       "price_3d_start": 0.21,
-      "price_3d_jump": 2.38,
+      "price_3d_jump": 0.95,
       "vol_3d_trend": [
-        53282,
         25659,
-        57650
+        57650,
+        32517
       ],
-      "vol_3d_surge": -77.13,
+      "vol_3d_surge": -86.6,
       "vol_3d_sustained": false
     },
     "MI6": {
       "name": "Minerals 260",
       "code": "MI6",
-      "price": 0.8,
-      "change": -0.02,
-      "pct": -2.44,
-      "volume": 6808095,
-      "avg_volume": 10280910.86,
-      "volume_surge": -33.78,
+      "price": 0.79,
+      "change": -0.01,
+      "pct": -1.25,
+      "volume": 2684383,
+      "avg_volume": 9950743.22,
+      "volume_surge": -73.02,
       "price_3d_start": 0.795,
-      "price_3d_jump": 0.63,
+      "price_3d_jump": -0.63,
       "vol_3d_trend": [
-        50240286,
         13356087,
-        6808095
+        6810767,
+        2684383
       ],
-      "vol_3d_surge": -33.78,
+      "vol_3d_surge": -73.02,
       "vol_3d_sustained": false
     },
     "OBM": {
       "name": "Ora Banda Mining Ltd",
       "code": "OBM",
-      "price": 1.425,
-      "change": -0.005,
-      "pct": -0.35,
-      "volume": 3969318,
-      "avg_volume": 9707426.82,
-      "volume_surge": -59.11,
-      "price_3d_start": 1.43,
-      "price_3d_jump": -0.35,
+      "price": 1.437,
+      "change": 0.012,
+      "pct": 0.84,
+      "volume": 776586,
+      "avg_volume": 9319204.22,
+      "volume_surge": -91.67,
+      "price_3d_start": 1.425,
+      "price_3d_jump": 0.84,
       "vol_3d_trend": [
-        17940499,
         5693016,
-        3969318
+        3971039,
+        776586
       ],
-      "vol_3d_surge": -59.11,
+      "vol_3d_surge": -91.67,
       "vol_3d_sustained": false
     },
     "DVP": {
       "name": "Develop Global",
       "code": "DVP",
-      "price": 2.47,
-      "change": -0.07,
-      "pct": -2.76,
-      "volume": 1540234,
-      "avg_volume": 2221894.91,
-      "volume_surge": -30.68,
-      "price_3d_start": 2.43,
-      "price_3d_jump": 1.65,
+      "price": 2.53,
+      "change": 0.06,
+      "pct": 2.43,
+      "volume": 402160,
+      "avg_volume": 2142788.87,
+      "volume_surge": -81.23,
+      "price_3d_start": 2.47,
+      "price_3d_jump": 2.43,
       "vol_3d_trend": [
-        4917063,
         2463281,
-        1540234
+        1540530,
+        402160
       ],
-      "vol_3d_surge": -30.68,
+      "vol_3d_surge": -81.23,
       "vol_3d_sustained": false
     },
     "CYL": {
       "name": "Catalyst Metals",
       "code": "CYL",
-      "price": 4.79,
-      "change": -0.01,
-      "pct": -0.21,
-      "volume": 1086580,
-      "avg_volume": 1523619.91,
-      "volume_surge": -28.68,
+      "price": 4.865,
+      "change": 0.075,
+      "pct": 1.57,
+      "volume": 293254,
+      "avg_volume": 1470138.61,
+      "volume_surge": -80.05,
       "price_3d_start": 4.73,
-      "price_3d_jump": 1.27,
+      "price_3d_jump": 2.85,
       "vol_3d_trend": [
-        1340815,
         836359,
-        1086580
+        1086876,
+        293254
       ],
-      "vol_3d_surge": -28.68,
+      "vol_3d_surge": -80.05,
       "vol_3d_sustained": false
     },
     "SPD": {
       "name": "Southern Palladium",
       "code": "SPD",
       "price": 1.5,
-      "change": -0.045,
-      "pct": -2.91,
+      "change": 0.0,
+      "pct": 0.0,
       "volume": 328,
       "avg_volume": 51805.36,
       "volume_surge": -99.37,
@@ -677,47 +677,47 @@
     "BGD": {
       "name": "Barton Gold Holdings",
       "code": "BGD",
-      "price": 0.66,
-      "change": -0.005,
-      "pct": -0.75,
-      "volume": 263421,
-      "avg_volume": 255323.05,
-      "volume_surge": 3.17,
-      "price_3d_start": 0.63,
-      "price_3d_jump": 4.76,
+      "price": 0.665,
+      "change": 0.005,
+      "pct": 0.76,
+      "volume": 290585,
+      "avg_volume": 256856.17,
+      "volume_surge": 13.13,
+      "price_3d_start": 0.64,
+      "price_3d_jump": 3.91,
       "vol_3d_trend": [
-        141283,
         279203,
-        263421
+        263421,
+        290585
       ],
-      "vol_3d_surge": 3.17,
+      "vol_3d_surge": 13.13,
       "vol_3d_sustained": false
     },
     "STN": {
       "name": "Saturn Metals Ltd",
       "code": "STN",
-      "price": 0.36,
-      "change": -0.01,
-      "pct": -2.7,
-      "volume": 725385,
-      "avg_volume": 958741.68,
-      "volume_surge": -24.34,
-      "price_3d_start": 0.345,
-      "price_3d_jump": 4.35,
+      "price": 0.355,
+      "change": -0.005,
+      "pct": -1.39,
+      "volume": 193845,
+      "avg_volume": 925607.61,
+      "volume_surge": -79.06,
+      "price_3d_start": 0.36,
+      "price_3d_jump": -1.39,
       "vol_3d_trend": [
-        850182,
         251075,
-        725385
+        728198,
+        193845
       ],
-      "vol_3d_surge": -24.34,
+      "vol_3d_surge": -79.06,
       "vol_3d_sustained": false
     },
     "MKR": {
       "name": "Manuka Resources",
       "code": "MKR",
       "price": 0.024,
-      "change": 0.001,
-      "pct": 4.35,
+      "change": 0.0,
+      "pct": 0.0,
       "volume": 4617647,
       "avg_volume": 6354373.0,
       "volume_surge": -27.33,
@@ -735,266 +735,266 @@
       "name": "Caprice Resources",
       "code": "CRS",
       "price": 0.045,
-      "change": -0.001,
-      "pct": -2.17,
-      "volume": 22510,
-      "avg_volume": 1249997.36,
-      "volume_surge": -98.2,
+      "change": 0.0,
+      "pct": 0.0,
+      "volume": 305704,
+      "avg_volume": 1208941.13,
+      "volume_surge": -74.71,
       "price_3d_start": 0.045,
-      "price_3d_jump": -1.1,
+      "price_3d_jump": -0.0,
       "vol_3d_trend": [
-        1294169,
         231005,
-        22510
+        22510,
+        305704
       ],
-      "vol_3d_surge": -98.2,
+      "vol_3d_surge": -74.71,
       "vol_3d_sustained": false
     },
     "TNC": {
       "name": "True North Copper",
       "code": "TNC",
-      "price": 0.18,
-      "change": 0.025,
-      "pct": 16.13,
-      "volume": 604052,
-      "avg_volume": 574079.95,
-      "volume_surge": 5.22,
+      "price": 0.175,
+      "change": -0.005,
+      "pct": -2.78,
+      "volume": 137668,
+      "avg_volume": 555105.52,
+      "volume_surge": -75.2,
       "price_3d_start": 0.15,
-      "price_3d_jump": 20.0,
+      "price_3d_jump": 16.67,
       "vol_3d_trend": [
-        1523552,
         363489,
-        604052
+        604052,
+        137668
       ],
-      "vol_3d_surge": 5.22,
+      "vol_3d_surge": -75.2,
       "vol_3d_sustained": false
     },
     "GML": {
       "name": "Gateway Mining Ltd",
       "code": "GML",
-      "price": 0.048,
-      "change": 0.003,
-      "pct": 6.67,
-      "volume": 2151360,
-      "avg_volume": 1316128.14,
-      "volume_surge": 63.46,
+      "price": 0.047,
+      "change": -0.001,
+      "pct": -2.08,
+      "volume": 41118,
+      "avg_volume": 1260692.91,
+      "volume_surge": -96.74,
       "price_3d_start": 0.044,
-      "price_3d_jump": 9.09,
+      "price_3d_jump": 6.82,
       "vol_3d_trend": [
-        850611,
         821809,
-        2151360
+        2151360,
+        41118
       ],
-      "vol_3d_surge": 63.46,
-      "vol_3d_sustained": true
+      "vol_3d_surge": -96.74,
+      "vol_3d_sustained": false
     },
     "SGC": {
       "name": "Sinclair Gold Ltd",
       "code": "SGC",
-      "price": 0.655,
-      "change": -0.005,
-      "pct": -0.76,
-      "volume": 938786,
-      "avg_volume": 941573.55,
-      "volume_surge": -0.3,
+      "price": 0.642,
+      "change": -0.013,
+      "pct": -1.99,
+      "volume": 67677,
+      "avg_volume": 903578.04,
+      "volume_surge": -92.51,
       "price_3d_start": 0.64,
-      "price_3d_jump": 2.34,
+      "price_3d_jump": 0.31,
       "vol_3d_trend": [
-        330474,
         265396,
-        938786
+        938786,
+        67677
       ],
-      "vol_3d_surge": -0.3,
+      "vol_3d_surge": -92.51,
       "vol_3d_sustained": false
     },
     "GA8": {
       "name": "Goldarc Resources",
       "code": "GA8",
-      "price": 0.042,
-      "change": 0.002,
-      "pct": 5.0,
-      "volume": 13033734,
-      "avg_volume": 830503.09,
-      "volume_surge": 1469.38,
+      "price": 0.043,
+      "change": 0.001,
+      "pct": 2.38,
+      "volume": 103018,
+      "avg_volume": 798873.3,
+      "volume_surge": -87.1,
       "price_3d_start": 0.04,
-      "price_3d_jump": 5.0,
+      "price_3d_jump": 7.5,
       "vol_3d_trend": [
-        183324,
         39530,
-        13033734
+        13033734,
+        103018
       ],
-      "vol_3d_surge": 1469.38,
-      "vol_3d_sustained": true
+      "vol_3d_surge": -87.1,
+      "vol_3d_sustained": false
     },
     "SKY": {
       "name": "SKY Metals Ltd",
       "code": "SKY",
       "price": 0.135,
-      "change": -0.005,
-      "pct": -3.57,
-      "volume": 308410,
-      "avg_volume": 735301.36,
-      "volume_surge": -58.06,
-      "price_3d_start": 0.13,
-      "price_3d_jump": 3.85,
+      "change": 0.0,
+      "pct": 0.0,
+      "volume": 96612,
+      "avg_volume": 707532.26,
+      "volume_surge": -86.35,
+      "price_3d_start": 0.135,
+      "price_3d_jump": -0.0,
       "vol_3d_trend": [
-        301296,
         215094,
-        308410
+        308410,
+        96612
       ],
-      "vol_3d_surge": -58.06,
+      "vol_3d_surge": -86.35,
       "vol_3d_sustained": false
     },
     "BCA": {
       "name": "Black Canyon Ltd",
       "code": "BCA",
-      "price": 0.21,
-      "change": -0.01,
-      "pct": -4.54,
-      "volume": 214218,
-      "avg_volume": 59792.82,
-      "volume_surge": 258.27,
-      "price_3d_start": 0.22,
-      "price_3d_jump": -4.55,
+      "price": 0.215,
+      "change": 0.005,
+      "pct": 2.38,
+      "volume": 11818,
+      "avg_volume": 57706.96,
+      "volume_surge": -79.52,
+      "price_3d_start": 0.21,
+      "price_3d_jump": 2.38,
       "vol_3d_trend": [
-        83697,
         31706,
-        214218
+        214218,
+        11818
       ],
-      "vol_3d_surge": 258.27,
-      "vol_3d_sustained": true
+      "vol_3d_surge": -79.52,
+      "vol_3d_sustained": false
     },
     "CBE": {
       "name": "Cobre Ltd",
       "code": "CBE",
-      "price": 0.22,
-      "change": -0.005,
-      "pct": -2.22,
-      "volume": 3446688,
-      "avg_volume": 4279816.32,
-      "volume_surge": -19.47,
-      "price_3d_start": 0.215,
-      "price_3d_jump": 2.33,
+      "price": 0.227,
+      "change": 0.007,
+      "pct": 3.18,
+      "volume": 724831,
+      "avg_volume": 4125251.74,
+      "volume_surge": -82.43,
+      "price_3d_start": 0.22,
+      "price_3d_jump": 3.18,
       "vol_3d_trend": [
-        3430451,
         2339710,
-        3446688
+        3446688,
+        724831
       ],
-      "vol_3d_surge": -19.47,
+      "vol_3d_surge": -82.43,
       "vol_3d_sustained": false
     },
     "USL": {
       "name": "Unico Silver Ltd",
       "code": "USL",
-      "price": 0.44,
-      "change": -0.02,
-      "pct": -4.35,
-      "volume": 1942703,
-      "avg_volume": 2453457.36,
-      "volume_surge": -20.82,
+      "price": 0.452,
+      "change": 0.012,
+      "pct": 2.72,
+      "volume": 782623,
+      "avg_volume": 2380812.39,
+      "volume_surge": -67.13,
       "price_3d_start": 0.44,
-      "price_3d_jump": 0.0,
+      "price_3d_jump": 2.73,
       "vol_3d_trend": [
-        4911908,
         1296987,
-        1942703
+        1942703,
+        782623
       ],
-      "vol_3d_surge": -20.82,
+      "vol_3d_surge": -67.13,
       "vol_3d_sustained": false
     },
     "BM1": {
       "name": "Ballard Mining Ltd",
       "code": "BM1",
-      "price": 0.555,
-      "change": -0.015,
-      "pct": -2.63,
-      "volume": 168430,
-      "avg_volume": 371235.32,
-      "volume_surge": -54.63,
-      "price_3d_start": 0.565,
-      "price_3d_jump": -1.77,
+      "price": 0.56,
+      "change": 0.005,
+      "pct": 0.9,
+      "volume": 16168,
+      "avg_volume": 355797.61,
+      "volume_surge": -95.46,
+      "price_3d_start": 0.555,
+      "price_3d_jump": 0.9,
       "vol_3d_trend": [
-        86700,
         28151,
-        168430
+        168430,
+        16168
       ],
-      "vol_3d_surge": -54.63,
+      "vol_3d_surge": -95.46,
       "vol_3d_sustained": false
     },
     "LIN": {
       "name": "Lindian Resources Ltd",
       "code": "LIN",
-      "price": 0.325,
-      "change": 0.01,
-      "pct": 3.17,
-      "volume": 8790434,
-      "avg_volume": 14345715.55,
-      "volume_surge": -38.72,
-      "price_3d_start": 0.31,
-      "price_3d_jump": 4.84,
+      "price": 0.355,
+      "change": 0.03,
+      "pct": 9.23,
+      "volume": 6169535,
+      "avg_volume": 14194033.78,
+      "volume_surge": -56.53,
+      "price_3d_start": 0.315,
+      "price_3d_jump": 12.7,
       "vol_3d_trend": [
-        9431438,
         12579404,
-        8790434
+        13477934,
+        6169535
       ],
-      "vol_3d_surge": -38.72,
+      "vol_3d_surge": -56.53,
       "vol_3d_sustained": false
     },
     "CYM": {
       "name": "Cyprium Metals",
       "code": "CYM",
-      "price": 0.245,
-      "change": 0.0,
-      "pct": 0.0,
-      "volume": 464026,
-      "avg_volume": 730004.95,
-      "volume_surge": -36.44,
+      "price": 0.26,
+      "change": 0.015,
+      "pct": 6.12,
+      "volume": 299791,
+      "avg_volume": 711379.7,
+      "volume_surge": -57.86,
       "price_3d_start": 0.245,
-      "price_3d_jump": -0.0,
+      "price_3d_jump": 6.12,
       "vol_3d_trend": [
-        804536,
         959374,
-        464026
+        465859,
+        299791
       ],
-      "vol_3d_surge": -36.44,
+      "vol_3d_surge": -57.86,
       "vol_3d_sustained": false
     },
     "SGQ": {
       "name": "ST George Mining",
       "code": "SGQ",
-      "price": 0.073,
+      "price": 0.072,
       "change": -0.001,
-      "pct": -1.35,
-      "volume": 7446269,
-      "avg_volume": 14037335.73,
-      "volume_surge": -46.95,
-      "price_3d_start": 0.067,
-      "price_3d_jump": 8.96,
+      "pct": -1.37,
+      "volume": 9442683,
+      "avg_volume": 13837568.22,
+      "volume_surge": -31.76,
+      "price_3d_start": 0.07,
+      "price_3d_jump": 2.86,
       "vol_3d_trend": [
-        15088995,
         39032744,
-        7446269
+        7446269,
+        9442683
       ],
-      "vol_3d_surge": -46.95,
+      "vol_3d_surge": -31.76,
       "vol_3d_sustained": false
     },
     "BPM": {
       "name": "BPM Minerals",
       "code": "BPM",
-      "price": 0.105,
-      "change": -0.01,
-      "pct": -8.7,
-      "volume": 1293783,
-      "avg_volume": 1261145.95,
-      "volume_surge": 2.59,
-      "price_3d_start": 0.115,
-      "price_3d_jump": -8.7,
+      "price": 0.13,
+      "change": 0.025,
+      "pct": 23.81,
+      "volume": 1406163,
+      "avg_volume": 1267451.04,
+      "volume_surge": 10.94,
+      "price_3d_start": 0.105,
+      "price_3d_jump": 23.81,
       "vol_3d_trend": [
-        224577,
         262429,
-        1293783
+        1293783,
+        1406163
       ],
-      "vol_3d_surge": 2.59,
+      "vol_3d_surge": 10.94,
       "vol_3d_sustained": false
     },
     "BMR": {
@@ -1019,66 +1019,66 @@
     "FML": {
       "name": "Focus Minerals",
       "code": "FML",
-      "price": 1.71,
-      "change": -0.03,
-      "pct": -1.72,
-      "volume": 138037,
-      "avg_volume": 133730.0,
-      "volume_surge": 3.22,
-      "price_3d_start": 1.725,
-      "price_3d_jump": -0.87,
+      "price": 1.675,
+      "change": -0.035,
+      "pct": -2.05,
+      "volume": 20566,
+      "avg_volume": 128837.78,
+      "volume_surge": -84.04,
+      "price_3d_start": 1.71,
+      "price_3d_jump": -2.05,
       "vol_3d_trend": [
-        187519,
         68227,
-        138037
+        138680,
+        20566
       ],
-      "vol_3d_surge": 3.22,
+      "vol_3d_surge": -84.04,
       "vol_3d_sustained": false
     },
     "TTM": {
       "name": "Titan Minerals",
       "code": "TTM",
-      "price": 0.46,
-      "change": 0.005,
-      "pct": 1.1,
-      "volume": 178543,
-      "avg_volume": 379267.05,
-      "volume_surge": -52.92,
+      "price": 0.457,
+      "change": -0.003,
+      "pct": -0.65,
+      "volume": 84210,
+      "avg_volume": 366438.48,
+      "volume_surge": -77.02,
       "price_3d_start": 0.455,
-      "price_3d_jump": 1.1,
+      "price_3d_jump": 0.44,
       "vol_3d_trend": [
-        7126889,
         41938,
-        178543
+        178543,
+        84210
       ],
-      "vol_3d_surge": -52.92,
+      "vol_3d_surge": -77.02,
       "vol_3d_sustained": false
     },
     "NMR": {
       "name": "Native Mineral Resources",
       "code": "NMR",
-      "price": 0.079,
-      "change": -0.002,
-      "pct": -2.47,
-      "volume": 3714421,
-      "avg_volume": 3055514.18,
-      "volume_surge": 21.56,
-      "price_3d_start": 0.08,
-      "price_3d_jump": -1.25,
+      "price": 0.08,
+      "change": 0.001,
+      "pct": 1.27,
+      "volume": 1115298,
+      "avg_volume": 2972473.0,
+      "volume_surge": -62.48,
+      "price_3d_start": 0.079,
+      "price_3d_jump": 1.27,
       "vol_3d_trend": [
-        7221146,
         1997077,
-        3714421
+        3744690,
+        1115298
       ],
-      "vol_3d_surge": 21.56,
+      "vol_3d_surge": -62.48,
       "vol_3d_sustained": false
     },
     "LSA": {
       "name": "Lachlan Star Ltd",
       "code": "LSA",
       "price": 0.099,
-      "change": 0.005,
-      "pct": 5.32,
+      "change": 0.0,
+      "pct": 0.0,
       "volume": 339818,
       "avg_volume": 188831.86,
       "volume_surge": 79.96,
@@ -1095,698 +1095,488 @@
     "SKS": {
       "name": "SKS Technologies Group Ltd",
       "code": "SKS",
-      "price": 7.0,
-      "change": -0.22,
-      "pct": -3.05,
-      "volume": 449067,
-      "avg_volume": 797072.18,
-      "volume_surge": -43.66,
-      "price_3d_start": 7.06,
-      "price_3d_jump": -0.85,
+      "price": 6.95,
+      "change": -0.05,
+      "pct": -0.71,
+      "volume": 127882,
+      "avg_volume": 767976.96,
+      "volume_surge": -83.35,
+      "price_3d_start": 7.0,
+      "price_3d_jump": -0.71,
       "vol_3d_trend": [
-        1258320,
         332386,
-        449067
+        449067,
+        127882
       ],
-      "vol_3d_surge": -43.66,
+      "vol_3d_surge": -83.35,
       "vol_3d_sustained": false
     },
     "MP1": {
       "name": "Megaport Ltd",
       "code": "MP1",
-      "price": 15.83,
-      "change": -0.09,
-      "pct": -0.56,
-      "volume": 961258,
-      "avg_volume": 2495919.68,
-      "volume_surge": -61.49,
-      "price_3d_start": 14.73,
-      "price_3d_jump": 7.47,
+      "price": 16.03,
+      "change": 0.2,
+      "pct": 1.26,
+      "volume": 272977,
+      "avg_volume": 2399270.0,
+      "volume_surge": -88.62,
+      "price_3d_start": 15.5,
+      "price_3d_jump": 3.42,
       "vol_3d_trend": [
-        2871601,
         1671002,
-        961258
+        961258,
+        272977
       ],
-      "vol_3d_surge": -61.49,
+      "vol_3d_surge": -88.62,
       "vol_3d_sustained": false
     },
     "EDU": {
       "name": "EDU Holdings Ltd",
       "code": "EDU",
-      "price": 0.975,
+      "price": 0.98,
       "change": 0.005,
-      "pct": 0.52,
-      "volume": 166565,
-      "avg_volume": 250362.5,
-      "volume_surge": -33.47,
+      "pct": 0.51,
+      "volume": 67759,
+      "avg_volume": 242423.22,
+      "volume_surge": -72.05,
       "price_3d_start": 0.945,
-      "price_3d_jump": 3.17,
+      "price_3d_jump": 3.7,
       "vol_3d_trend": [
-        116456,
         335847,
-        166565
+        166565,
+        67759
       ],
-      "vol_3d_surge": -33.47,
+      "vol_3d_surge": -72.05,
       "vol_3d_sustained": false
     },
     "GNP": {
       "name": "Genusplus Group Ltd",
       "code": "GNP",
-      "price": 10.75,
-      "change": -0.04,
-      "pct": -0.37,
-      "volume": 1521582,
-      "avg_volume": 645560.64,
-      "volume_surge": 135.7,
-      "price_3d_start": 9.72,
-      "price_3d_jump": 10.6,
+      "price": 10.74,
+      "change": -0.01,
+      "pct": -0.09,
+      "volume": 219898,
+      "avg_volume": 627053.57,
+      "volume_surge": -64.93,
+      "price_3d_start": 10.08,
+      "price_3d_jump": 6.55,
       "vol_3d_trend": [
-        1214219,
         954442,
-        1521582
+        1521582,
+        219898
       ],
-      "vol_3d_surge": 135.7,
-      "vol_3d_sustained": true
+      "vol_3d_surge": -64.93,
+      "vol_3d_sustained": false
     },
     "4DX": {
       "name": "4DMEDICAL Ltd",
       "code": "4DX",
-      "price": 2.15,
-      "change": -0.09,
-      "pct": -4.02,
-      "volume": 3660036,
-      "avg_volume": 3608870.86,
-      "volume_surge": 1.42,
+      "price": 2.19,
+      "change": 0.04,
+      "pct": 1.86,
+      "volume": 922226,
+      "avg_volume": 3492060.22,
+      "volume_surge": -73.59,
       "price_3d_start": 2.09,
-      "price_3d_jump": 2.87,
+      "price_3d_jump": 4.78,
       "vol_3d_trend": [
-        4894783,
         5434286,
-        3660036
+        3660036,
+        922226
       ],
-      "vol_3d_surge": 1.42,
+      "vol_3d_surge": -73.59,
       "vol_3d_sustained": false
     },
     "PME": {
       "name": "Pro Medicus Ltd",
       "code": "PME",
-      "price": 276.51,
-      "change": -5.16,
-      "pct": -1.83,
-      "volume": 931061,
-      "avg_volume": 379416.95,
-      "volume_surge": 145.39,
-      "price_3d_start": 223.9,
-      "price_3d_jump": 23.5,
+      "price": 266.16,
+      "change": -10.35,
+      "pct": -3.74,
+      "volume": 123292,
+      "avg_volume": 377145.87,
+      "volume_surge": -67.31,
+      "price_3d_start": 249.26,
+      "price_3d_jump": 6.78,
       "vol_3d_trend": [
-        648576,
         1781301,
-        931061
+        1134951,
+        123292
       ],
-      "vol_3d_surge": 145.39,
+      "vol_3d_surge": -67.31,
       "vol_3d_sustained": false
     },
     "NEU": {
       "name": "Neuren Pharmaceuticals Ltd",
       "code": "NEU",
-      "price": 22.36,
-      "change": -0.14,
-      "pct": -0.62,
-      "volume": 217962,
-      "avg_volume": 365591.36,
-      "volume_surge": -40.38,
-      "price_3d_start": 21.92,
-      "price_3d_jump": 2.01,
+      "price": 22.4,
+      "change": 0.04,
+      "pct": 0.18,
+      "volume": 60181,
+      "avg_volume": 352312.65,
+      "volume_surge": -82.92,
+      "price_3d_start": 22.36,
+      "price_3d_jump": 0.18,
       "vol_3d_trend": [
-        330258,
         173980,
-        217962
+        217962,
+        60181
       ],
-      "vol_3d_surge": -40.38,
+      "vol_3d_surge": -82.92,
       "vol_3d_sustained": false
     },
     "AYA": {
       "name": "ARTRYA Ltd",
       "code": "AYA",
-      "price": 2.14,
-      "change": -0.05,
-      "pct": -2.28,
-      "volume": 964598,
-      "avg_volume": 1284977.05,
-      "volume_surge": -24.93,
-      "price_3d_start": 1.895,
-      "price_3d_jump": 12.93,
+      "price": 2.2,
+      "change": 0.06,
+      "pct": 2.8,
+      "volume": 190974,
+      "avg_volume": 1237411.7,
+      "volume_surge": -84.57,
+      "price_3d_start": 2.03,
+      "price_3d_jump": 8.37,
       "vol_3d_trend": [
-        1026232,
         1651579,
-        964598
+        964598,
+        190974
       ],
-      "vol_3d_surge": -24.93,
+      "vol_3d_surge": -84.57,
       "vol_3d_sustained": false
     },
     "LTR": {
       "name": "Liontown Ltd",
       "code": "LTR",
-      "price": 0.595,
-      "change": 0.005,
-      "pct": 0.85,
-      "volume": 21009426,
-      "avg_volume": 35598777.73,
-      "volume_surge": -40.98,
-      "price_3d_start": 0.555,
-      "price_3d_jump": 7.21,
+      "price": 0.605,
+      "change": 0.01,
+      "pct": 1.68,
+      "volume": 12572211,
+      "avg_volume": 34597738.0,
+      "volume_surge": -63.66,
+      "price_3d_start": 0.56,
+      "price_3d_jump": 8.04,
       "vol_3d_trend": [
-        70971022,
         44902589,
-        21009426
+        21012079,
+        12572211
       ],
-      "vol_3d_surge": -40.98,
+      "vol_3d_surge": -63.66,
       "vol_3d_sustained": false
     },
     "PLS": {
       "name": "PLS Group Ltd",
       "code": "PLS",
-      "price": 2.73,
-      "change": -0.02,
-      "pct": -0.73,
-      "volume": 21856067,
-      "avg_volume": 51609684.68,
-      "volume_surge": -57.65,
-      "price_3d_start": 2.59,
-      "price_3d_jump": 5.41,
+      "price": 2.8,
+      "change": 0.07,
+      "pct": 2.56,
+      "volume": 10614439,
+      "avg_volume": 49827440.22,
+      "volume_surge": -78.7,
+      "price_3d_start": 2.68,
+      "price_3d_jump": 4.48,
       "vol_3d_trend": [
-        53285981,
         22514840,
-        21856067
+        21859690,
+        10614439
       ],
-      "vol_3d_surge": -57.65,
+      "vol_3d_surge": -78.7,
       "vol_3d_sustained": false
     },
     "WC8": {
       "name": "Wildcat Resources Ltd",
       "code": "WC8",
-      "price": 0.205,
-      "change": 0.0,
-      "pct": 0.0,
-      "volume": 1133844,
-      "avg_volume": 3715391.14,
-      "volume_surge": -69.48,
-      "price_3d_start": 0.2,
-      "price_3d_jump": 2.5,
+      "price": 0.215,
+      "change": 0.01,
+      "pct": 4.88,
+      "volume": 1418845,
+      "avg_volume": 3615541.3,
+      "volume_surge": -60.76,
+      "price_3d_start": 0.205,
+      "price_3d_jump": 4.88,
       "vol_3d_trend": [
-        13446525,
         1523596,
-        1133844
+        1133844,
+        1418845
       ],
-      "vol_3d_surge": -69.48,
+      "vol_3d_surge": -60.76,
       "vol_3d_sustained": false
     },
     "POD": {
       "name": "Podium Minerals",
       "code": "POD",
-      "price": 0.018,
-      "change": 0.0,
-      "pct": 0.0,
-      "volume": 164022,
-      "avg_volume": 962246.41,
-      "volume_surge": -82.95,
+      "price": 0.017,
+      "change": -0.001,
+      "pct": -5.56,
+      "volume": 24936,
+      "avg_volume": 921493.78,
+      "volume_surge": -97.29,
       "price_3d_start": 0.018,
-      "price_3d_jump": 2.86,
+      "price_3d_jump": -2.86,
       "vol_3d_trend": [
-        247728,
         164022,
-        0
+        0,
+        24936
       ],
-      "vol_3d_surge": -100.0,
+      "vol_3d_surge": -97.29,
       "vol_3d_sustained": false
     },
     "KLI": {
       "name": "Killi Resources Ltd",
       "code": "KLI",
-      "price": 0.185,
-      "change": -0.005,
-      "pct": -2.63,
-      "volume": 105136,
-      "avg_volume": 597261.0,
-      "volume_surge": -82.4,
-      "price_3d_start": 0.19,
-      "price_3d_jump": -2.63,
+      "price": 0.19,
+      "change": 0.005,
+      "pct": 2.7,
+      "volume": 90174,
+      "avg_volume": 575213.74,
+      "volume_surge": -84.32,
+      "price_3d_start": 0.185,
+      "price_3d_jump": 2.7,
       "vol_3d_trend": [
-        238813,
         142849,
-        105136
+        105136,
+        90174
       ],
-      "vol_3d_surge": -82.4,
+      "vol_3d_surge": -84.32,
       "vol_3d_sustained": false
     },
     "OMA": {
       "name": "Omega Oil & Gas Ltd",
       "code": "OMA",
-      "price": 0.745,
-      "change": 0.015,
-      "pct": 2.06,
-      "volume": 393806,
-      "avg_volume": 870787.27,
-      "volume_surge": -54.78,
-      "price_3d_start": 0.705,
-      "price_3d_jump": 5.67,
+      "price": 0.75,
+      "change": 0.005,
+      "pct": 0.67,
+      "volume": 228801,
+      "avg_volume": 842874.83,
+      "volume_surge": -72.85,
+      "price_3d_start": 0.73,
+      "price_3d_jump": 2.74,
       "vol_3d_trend": [
-        521721,
         278317,
-        393806
+        393806,
+        228801
       ],
-      "vol_3d_surge": -54.78,
+      "vol_3d_surge": -72.85,
       "vol_3d_sustained": false
     },
     "AAR": {
       "name": "Astral Resources NL",
       "code": "AAR",
       "price": 0.145,
-      "change": -0.005,
-      "pct": -3.33,
-      "volume": 147210,
-      "avg_volume": 2409277.91,
-      "volume_surge": -93.89,
+      "change": 0.0,
+      "pct": 0.0,
+      "volume": 320182,
+      "avg_volume": 2321295.04,
+      "volume_surge": -86.21,
       "price_3d_start": 0.145,
       "price_3d_jump": 0.0,
       "vol_3d_trend": [
-        1377197,
         3533931,
-        147210
+        212700,
+        320182
       ],
-      "vol_3d_surge": -93.89,
+      "vol_3d_surge": -86.21,
       "vol_3d_sustained": false
     },
     "KAN": {
       "name": "Kantra Copper Ltd",
       "code": "KAN",
-      "price": 0.845,
-      "change": 0.035,
-      "pct": 4.32,
-      "volume": 533712,
-      "avg_volume": 595268.41,
-      "volume_surge": -10.34,
+      "price": 0.837,
+      "change": -0.008,
+      "pct": -0.95,
+      "volume": 34840,
+      "avg_volume": 570901.96,
+      "volume_surge": -93.9,
       "price_3d_start": 0.81,
-      "price_3d_jump": 4.32,
+      "price_3d_jump": 3.33,
       "vol_3d_trend": [
-        533508,
         1690486,
-        533712
+        533712,
+        34840
       ],
-      "vol_3d_surge": -10.34,
+      "vol_3d_surge": -93.9,
       "vol_3d_sustained": false
     },
     "KRR": {
       "name": "King River Resources Ltd",
       "code": "KRR",
-      "price": 0.043,
-      "change": -0.002,
-      "pct": -4.44,
-      "volume": 362636,
-      "avg_volume": 191045.64,
-      "volume_surge": 89.82,
-      "price_3d_start": 0.045,
-      "price_3d_jump": -4.44,
+      "price": 0.042,
+      "change": -0.001,
+      "pct": -2.33,
+      "volume": 18000,
+      "avg_volume": 183521.91,
+      "volume_surge": -90.19,
+      "price_3d_start": 0.043,
+      "price_3d_jump": -2.33,
       "vol_3d_trend": [
-        24043,
         3548,
-        362636
+        362636,
+        18000
       ],
-      "vol_3d_surge": 89.82,
-      "vol_3d_sustained": true
+      "vol_3d_surge": -90.19,
+      "vol_3d_sustained": false
     },
     "BTR": {
       "name": "Brightstar Resources Ltd",
       "code": "BTR",
-      "price": 0.625,
-      "change": -0.005,
-      "pct": -0.79,
-      "volume": 4252781,
-      "avg_volume": 7314674.86,
-      "volume_surge": -41.86,
-      "price_3d_start": 0.63,
-      "price_3d_jump": -0.79,
+      "price": 0.65,
+      "change": 0.025,
+      "pct": 4.0,
+      "volume": 5722783,
+      "avg_volume": 7245462.17,
+      "volume_surge": -21.02,
+      "price_3d_start": 0.625,
+      "price_3d_jump": 4.0,
       "vol_3d_trend": [
-        8296298,
         5476750,
-        4252781
+        4252781,
+        5722783
       ],
-      "vol_3d_surge": -41.86,
+      "vol_3d_surge": -21.02,
       "vol_3d_sustained": false
     },
     "MLX": {
       "name": "Metals X Ltd",
       "code": "MLX",
-      "price": 1.615,
+      "price": 1.61,
       "change": -0.005,
       "pct": -0.31,
-      "volume": 952768,
-      "avg_volume": 2611350.95,
-      "volume_surge": -63.51,
-      "price_3d_start": 1.575,
-      "price_3d_jump": 2.54,
+      "volume": 147473,
+      "avg_volume": 2504225.83,
+      "volume_surge": -94.11,
+      "price_3d_start": 1.595,
+      "price_3d_jump": 0.94,
       "vol_3d_trend": [
-        3143268,
         1675494,
-        952768
+        952768,
+        147473
       ],
-      "vol_3d_surge": -63.51,
+      "vol_3d_surge": -94.11,
       "vol_3d_sustained": false
     },
     "EMR": {
       "name": "Emerald Resources NL",
       "code": "EMR",
-      "price": 7.08,
-      "change": 0.01,
-      "pct": 0.14,
-      "volume": 1299595,
-      "avg_volume": 1926555.45,
-      "volume_surge": -32.54,
+      "price": 7.15,
+      "change": 0.07,
+      "pct": 0.99,
+      "volume": 246718,
+      "avg_volume": 1853547.57,
+      "volume_surge": -86.69,
       "price_3d_start": 7.03,
-      "price_3d_jump": 0.71,
+      "price_3d_jump": 1.71,
       "vol_3d_trend": [
-        3593575,
         915303,
-        1299595
+        1300251,
+        246718
       ],
-      "vol_3d_surge": -32.54,
+      "vol_3d_surge": -86.69,
       "vol_3d_sustained": false
     },
     "SRL": {
       "name": "Sunrise Energy Metals Ltd",
       "code": "SRL",
-      "price": 15.87,
-      "change": -0.36,
-      "pct": -2.22,
-      "volume": 605493,
-      "avg_volume": 1340733.45,
-      "volume_surge": -54.84,
-      "price_3d_start": 16.23,
-      "price_3d_jump": -2.22,
+      "price": 17.32,
+      "change": 1.45,
+      "pct": 9.14,
+      "volume": 444299,
+      "avg_volume": 1301763.43,
+      "volume_surge": -65.87,
+      "price_3d_start": 15.87,
+      "price_3d_jump": 9.14,
       "vol_3d_trend": [
-        4741559,
         1381650,
-        605493
+        605617,
+        444299
       ],
-      "vol_3d_surge": -54.84,
+      "vol_3d_surge": -65.87,
       "vol_3d_sustained": false
     },
     "MEK": {
       "name": "Meeka Metals Ltd",
       "code": "MEK",
-      "price": 0.093,
-      "change": 0.002,
-      "pct": 2.2,
-      "volume": 6292321,
-      "avg_volume": 8984171.86,
-      "volume_surge": -29.96,
-      "price_3d_start": 0.085,
-      "price_3d_jump": 9.41,
+      "price": 0.092,
+      "change": -0.001,
+      "pct": -1.07,
+      "volume": 2657171,
+      "avg_volume": 8709084.87,
+      "volume_surge": -69.49,
+      "price_3d_start": 0.091,
+      "price_3d_jump": 1.1,
       "vol_3d_trend": [
-        20279100,
         7519727,
-        6292321
+        6292321,
+        2657171
       ],
-      "vol_3d_surge": -29.96,
+      "vol_3d_surge": -69.49,
       "vol_3d_sustained": false
     },
     "GHM": {
       "name": "Golden Horse Minerals Ltd",
       "code": "GHM",
-      "price": 0.53,
-      "change": -0.01,
-      "pct": -1.85,
-      "volume": 124089,
-      "avg_volume": 248332.82,
-      "volume_surge": -50.03,
-      "price_3d_start": 0.535,
-      "price_3d_jump": -0.93,
+      "price": 0.535,
+      "change": 0.005,
+      "pct": 0.94,
+      "volume": 21026,
+      "avg_volume": 238449.91,
+      "volume_surge": -91.18,
+      "price_3d_start": 0.53,
+      "price_3d_jump": 0.94,
       "vol_3d_trend": [
-        80078,
         122283,
-        124089
+        124089,
+        21026
       ],
-      "vol_3d_surge": -50.03,
+      "vol_3d_surge": -91.18,
       "vol_3d_sustained": false
     }
   },
   "announcements": [
     {
-      "code": "TM1",
-      "name": "Terra Metals",
-      "title": "Terra Metals Limited Market Cap \u2013 ASX:TM1",
-      "link": "https://www.marketindex.com.au/asx/tm1/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "FRS",
-      "name": "Forrestania Resources",
-      "title": "Forrestania Resources Limited Market Cap \u2013 ASX:FRS",
-      "link": "https://www.marketindex.com.au/asx/frs/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
       "code": "BNZ",
       "name": "BENZ Mining Corp",
-      "title": "Benz Mining Corp. (ASX:BNZ): Balter Acquisition Adds a New Exploration Workstream",
+      "title": "BNZ Stock Price and Chart \u2014 ASX:BNZ",
       "link": "https://www.marketindex.com.au/asx/bnz/announcements",
-      "date": "22 Dec 2026"
+      "date": "23 Dec 2026"
     },
     {
-      "code": "BCN",
-      "name": "Beacon Minerals",
-      "title": "ASX:BCN Insiders: Returns on Their Buys",
-      "link": "https://www.marketindex.com.au/asx/bcn/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "WTM",
-      "name": "Waratah Minerals Ltd",
-      "title": "Waratah Minerals Limited Market Cap \u2013 ASX:WTM",
-      "link": "https://www.marketindex.com.au/asx/wtm/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "title": "Larvotto Resources (ASX:LRV) Proposes 77.5 mn Share Issue",
-      "link": "https://www.marketindex.com.au/asx/lrv/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "TVN",
-      "name": "Tivan Ltd",
-      "title": "Tivan (ASX:TVN) Signs Molyhil MoU with Anglo American",
-      "link": "https://www.marketindex.com.au/asx/tvn/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "EQR",
-      "name": "EQ Resources Ltd",
-      "title": "EQ Resources Limited (ASX:EQR): Tungsten Expansion Meets a Broader Capital-Markets Strategy",
-      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "MI6",
-      "name": "Minerals 260",
-      "title": "Minerals 260 Limited (ASX:MI6): Bullabulling Work Program Shapes the Next Phase",
-      "link": "https://www.marketindex.com.au/asx/mi6/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "OBM",
-      "name": "Ora Banda Mining Ltd",
-      "title": "Ora Banda Mining Ltd (ASX:OBM): How Does Little Gem Fit Into Its Underground Growth Pipeline?",
-      "link": "https://www.marketindex.com.au/asx/obm/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "DVP",
-      "name": "Develop Global",
-      "title": "Develop Global Limited Market Cap \u2013 ASX:DVP",
-      "link": "https://www.marketindex.com.au/asx/dvp/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "CYL",
-      "name": "Catalyst Metals",
-      "title": "Catalyst Metals Limited (ASX:CYL): Plutonic Growth Plan Shifts Toward Mine Development",
-      "link": "https://www.marketindex.com.au/asx/cyl/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "STN",
-      "name": "Saturn Metals Ltd",
-      "title": "Saturn Metals Ltd. Market Cap \u2013 ASX:STN",
-      "link": "https://www.marketindex.com.au/asx/stn/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "TNC",
-      "name": "True North Copper",
-      "title": "True North Copper (ASX:TNC) Stock Moves Up 11.29% Today: What Is the Latest?",
-      "link": "https://www.marketindex.com.au/asx/tnc/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "SKY",
-      "name": "SKY Metals Ltd",
-      "title": "Sky Metals Limited Market Cap \u2013 ASX:SKY",
-      "link": "https://www.marketindex.com.au/asx/sky/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "BCA",
-      "name": "Black Canyon Ltd",
-      "title": "Black Canyon Limited Market Cap \u2013 ASX:BCA",
-      "link": "https://www.marketindex.com.au/asx/bca/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "LIN",
-      "name": "Lindian Resources Ltd",
-      "title": "Lindian Resources Limited Market Cap \u2013 ASX:LIN",
-      "link": "https://www.marketindex.com.au/asx/lin/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "BPM",
-      "name": "BPM Minerals",
-      "title": "BPM Minerals Ltd. Market Cap \u2013 ASX:BPM",
-      "link": "https://www.marketindex.com.au/asx/bpm/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "MP1",
-      "name": "Megaport Ltd",
-      "title": "Which ASX Companies Have Reported Cyber Incidents This Month? A Running List With Dates (ASX:WOW, ASX:REG, ASX:MP1)",
-      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "EDU",
-      "name": "EDU Holdings Ltd",
-      "title": "EDU Holdings (ASX:EDU) Brings Enrolment Growth And Capital Returns Into Focus",
-      "link": "https://www.marketindex.com.au/asx/edu/announcements",
-      "date": "22 Dec 2026"
+      "code": "NMR",
+      "name": "Native Mineral Resources",
+      "title": "How Much Gold Did Native Mineral Resources (ASX:NMR) Pour in Its Largest December Smelt?",
+      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
+      "date": "23 Dec 2026"
     },
     {
       "code": "GNP",
       "name": "Genusplus Group Ltd",
-      "title": "GenusPlus (ASX:GNP): ASX Listed Infrastructure Contractor Lands an Arrow Framework",
+      "title": "GenusPlus Group (ASX:GNP) - Stock Analysis",
       "link": "https://www.marketindex.com.au/asx/gnp/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "4DX",
-      "name": "4DMEDICAL Ltd",
-      "title": "What Does 4DMedical's (ASX:4DX) Growing Scan Volume Mean for Its Commercial Rollout?",
-      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "title": "Pro Medicus (ASX:PME) Keeps Winning US Contracts: How Long Can Imaging Growth Run?",
-      "link": "https://www.marketindex.com.au/asx/pme/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "NEU",
-      "name": "Neuren Pharmaceuticals Ltd",
-      "title": "Neuren Pharmaceuticals Leans on its DAYBUE Royalty Stream (ASX:NEU)",
-      "link": "https://www.marketindex.com.au/asx/neu/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "AYA",
-      "name": "ARTRYA Ltd",
-      "title": "What Does the Huntsville Agreement Mean for Artrya's (ASX:AYA) AI Heart Platform?",
-      "link": "https://www.marketindex.com.au/asx/aya/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "title": "Liontown Limited (ASX:LTR): Kathleen Valley Ramp-Up Sets the Operating Agenda",
-      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "PLS",
-      "name": "PLS Group Ltd",
-      "title": "PLS Group Ltd (ASX:PLS): What Could the December Quarter Show About Pilgangoora?",
-      "link": "https://www.marketindex.com.au/asx/pls/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "POD",
-      "name": "Podium Minerals",
-      "title": "Podium Minerals Limited Market Cap \u2013 ASX:POD",
-      "link": "https://www.marketindex.com.au/asx/pod/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "OMA",
-      "name": "Omega Oil & Gas Ltd",
-      "title": "Omega Oil & Gas (ASX:OMA): How far does the Canyon play extend?",
-      "link": "https://www.marketindex.com.au/asx/oma/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "KAN",
-      "name": "Kantra Copper Ltd",
-      "title": "Kantra Copper Limited Market Cap \u2013 ASX:KAN",
-      "link": "https://www.marketindex.com.au/asx/kan/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "KRR",
-      "name": "King River Resources Ltd",
-      "title": "King River Resources (ASX:KRR) Plans Maiden Drilling at Serendipity",
-      "link": "https://www.marketindex.com.au/asx/krr/announcements",
-      "date": "22 Dec 2026"
+      "date": "23 Dec 2026"
     },
     {
       "code": "BTR",
       "name": "Brightstar Resources Ltd",
-      "title": "Brightstar Resources (ASX:BTR): ASX Listed Gold Developer Reshapes Around Sandstone",
+      "title": "What Does the First Blast at Lord Byron Show About Brightstar Resources (ASX:BTR) Mining Timeline?",
       "link": "https://www.marketindex.com.au/asx/btr/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "MLX",
-      "name": "Metals X Ltd",
-      "title": "Metals X Limited (ASX:MLX): Renison Reserves and First Tin Offer Shape the Current Story",
-      "link": "https://www.marketindex.com.au/asx/mlx/announcements",
-      "date": "22 Dec 2026"
+      "date": "23 Dec 2026"
     },
     {
       "code": "EMR",
       "name": "Emerald Resources NL",
-      "title": "Emerald Resources NL Market Cap \u2013 ASX:EMR",
+      "title": "Emerald Resources (ASX:EMR): ASX 200 Gold Producer Readies Dingo Range",
       "link": "https://www.marketindex.com.au/asx/emr/announcements",
-      "date": "22 Dec 2026"
-    },
-    {
-      "code": "SRL",
-      "name": "Sunrise Energy Metals Ltd",
-      "title": "Sunrise Energy Metals Ltd (ASX:SRL): How Are Redomicile Plans Intersecting With Syerston Development?",
-      "link": "https://www.marketindex.com.au/asx/srl/announcements",
-      "date": "22 Dec 2026"
+      "date": "23 Dec 2026"
     }
   ],
-  "gold_change": -22.8,
-  "gold_pct": -0.63,
-  "silver_change": -0.69,
-  "silver_pct": -1.62,
-  "platinum_change": -5.2,
-  "platinum_pct": -0.4,
-  "palladium_change": -13.1,
-  "palladium_pct": -1.43,
-  "copper_change": -0.0,
-  "copper_pct": -0.06,
+  "gold_change": 1.5,
+  "gold_pct": 0.04,
+  "silver_change": 0.19,
+  "silver_pct": 0.45,
+  "platinum_change": 5.2,
+  "platinum_pct": 0.4,
+  "palladium_change": 6.0,
+  "palladium_pct": 0.67,
+  "copper_change": 0.02,
+  "copper_pct": 0.33,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -1803,121 +1593,30 @@
   "titanium_pct": 0.0,
   "volume_alerts": [
     {
-      "code": "GA8",
-      "name": "Goldarc Resources",
-      "volume": 13033734,
-      "avg_volume": 830503.09,
-      "volume_surge": 1469.38
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "volume": 12409057,
-      "avg_volume": 2228192.64,
-      "volume_surge": 456.91
-    },
-    {
-      "code": "BCA",
-      "name": "Black Canyon Ltd",
-      "volume": 214218,
-      "avg_volume": 59792.82,
-      "volume_surge": 258.27
-    },
-    {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "volume": 931061,
-      "avg_volume": 379416.95,
-      "volume_surge": 145.39
-    },
-    {
-      "code": "GNP",
-      "name": "Genusplus Group Ltd",
-      "volume": 1521582,
-      "avg_volume": 645560.64,
-      "volume_surge": 135.7
-    },
-    {
-      "code": "KRR",
-      "name": "King River Resources Ltd",
-      "volume": 362636,
-      "avg_volume": 191045.64,
-      "volume_surge": 89.82
-    },
-    {
       "code": "LSA",
       "name": "Lachlan Star Ltd",
       "volume": 339818,
       "avg_volume": 188831.86,
       "volume_surge": 79.96
-    },
-    {
-      "code": "GML",
-      "name": "Gateway Mining Ltd",
-      "volume": 2151360,
-      "avg_volume": 1316128.14,
-      "volume_surge": 63.46
     }
   ],
   "volume_surges": [
     {
-      "code": "GA8",
-      "name": "Goldarc Resources",
-      "volume": 13033734,
-      "avg_volume": 830503.09,
-      "volume_surge": 1469.38
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "volume": 12409057,
-      "avg_volume": 2228192.64,
-      "volume_surge": 456.91
-    },
-    {
-      "code": "BCA",
-      "name": "Black Canyon Ltd",
-      "volume": 214218,
-      "avg_volume": 59792.82,
-      "volume_surge": 258.27
-    },
-    {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "volume": 931061,
-      "avg_volume": 379416.95,
-      "volume_surge": 145.39
-    },
-    {
-      "code": "GNP",
-      "name": "Genusplus Group Ltd",
-      "volume": 1521582,
-      "avg_volume": 645560.64,
-      "volume_surge": 135.7
-    },
-    {
-      "code": "KRR",
-      "name": "King River Resources Ltd",
-      "volume": 362636,
-      "avg_volume": 191045.64,
-      "volume_surge": 89.82
-    },
-    {
       "code": "LSA",
       "name": "Lachlan Star Ltd",
       "volume": 339818,
       "avg_volume": 188831.86,
       "volume_surge": 79.96
-    },
-    {
-      "code": "GML",
-      "name": "Gateway Mining Ltd",
-      "volume": 2151360,
-      "avg_volume": 1316128.14,
-      "volume_surge": 63.46
     }
   ],
   "volume_drops": [
+    {
+      "code": "TM1",
+      "name": "Terra Metals",
+      "volume": 36,
+      "avg_volume": 543107.52,
+      "volume_surge": -99.99
+    },
     {
       "code": "SPD",
       "name": "Southern Palladium",
@@ -1933,235 +1632,368 @@
       "volume_surge": -98.52
     },
     {
-      "code": "CRS",
-      "name": "Caprice Resources",
-      "volume": 22510,
-      "avg_volume": 1249997.36,
-      "volume_surge": -98.2
-    },
-    {
-      "code": "AAR",
-      "name": "Astral Resources NL",
-      "volume": 147210,
-      "avg_volume": 2409277.91,
-      "volume_surge": -93.89
-    },
-    {
-      "code": "TM1",
-      "name": "Terra Metals",
-      "volume": 53801,
-      "avg_volume": 567792.59,
-      "volume_surge": -90.52
-    },
-    {
       "code": "POD",
       "name": "Podium Minerals",
-      "volume": 164022,
-      "avg_volume": 962246.41,
-      "volume_surge": -82.95
-    },
-    {
-      "code": "KLI",
-      "name": "Killi Resources Ltd",
-      "volume": 105136,
-      "avg_volume": 597261.0,
-      "volume_surge": -82.4
-    },
-    {
-      "code": "ENR",
-      "name": "Encounter Resources",
-      "volume": 57650,
-      "avg_volume": 252127.36,
-      "volume_surge": -77.13
-    },
-    {
-      "code": "WC8",
-      "name": "Wildcat Resources Ltd",
-      "volume": 1133844,
-      "avg_volume": 3715391.14,
-      "volume_surge": -69.48
-    },
-    {
-      "code": "MLX",
-      "name": "Metals X Ltd",
-      "volume": 952768,
-      "avg_volume": 2611350.95,
-      "volume_surge": -63.51
-    },
-    {
-      "code": "MP1",
-      "name": "Megaport Ltd",
-      "volume": 961258,
-      "avg_volume": 2495919.68,
-      "volume_surge": -61.49
-    },
-    {
-      "code": "MM8",
-      "name": "Medallion Metals",
-      "volume": 297357,
-      "avg_volume": 764117.36,
-      "volume_surge": -61.08
-    },
-    {
-      "code": "OBM",
-      "name": "Ora Banda Mining Ltd",
-      "volume": 3969318,
-      "avg_volume": 9707426.82,
-      "volume_surge": -59.11
-    },
-    {
-      "code": "SKY",
-      "name": "SKY Metals Ltd",
-      "volume": 308410,
-      "avg_volume": 735301.36,
-      "volume_surge": -58.06
-    },
-    {
-      "code": "PLS",
-      "name": "PLS Group Ltd",
-      "volume": 21856067,
-      "avg_volume": 51609684.68,
-      "volume_surge": -57.65
-    },
-    {
-      "code": "SRL",
-      "name": "Sunrise Energy Metals Ltd",
-      "volume": 605493,
-      "avg_volume": 1340733.45,
-      "volume_surge": -54.84
-    },
-    {
-      "code": "OMA",
-      "name": "Omega Oil & Gas Ltd",
-      "volume": 393806,
-      "avg_volume": 870787.27,
-      "volume_surge": -54.78
-    },
-    {
-      "code": "BM1",
-      "name": "Ballard Mining Ltd",
-      "volume": 168430,
-      "avg_volume": 371235.32,
-      "volume_surge": -54.63
-    },
-    {
-      "code": "SLS",
-      "name": "Solstice Minerals",
-      "volume": 201109,
-      "avg_volume": 433111.68,
-      "volume_surge": -53.57
-    },
-    {
-      "code": "TTM",
-      "name": "Titan Minerals",
-      "volume": 178543,
-      "avg_volume": 379267.05,
-      "volume_surge": -52.92
+      "volume": 24936,
+      "avg_volume": 921493.78,
+      "volume_surge": -97.29
     },
     {
       "code": "MM1",
       "name": "Midas Minerals",
-      "volume": 553846,
-      "avg_volume": 1137826.09,
-      "volume_surge": -51.32
+      "volume": 31901,
+      "avg_volume": 1089742.39,
+      "volume_surge": -97.07
     },
     {
-      "code": "WTM",
-      "name": "Waratah Minerals Ltd",
-      "volume": 427164,
-      "avg_volume": 869668.95,
-      "volume_surge": -50.88
+      "code": "GML",
+      "name": "Gateway Mining Ltd",
+      "volume": 41118,
+      "avg_volume": 1260692.91,
+      "volume_surge": -96.74
+    },
+    {
+      "code": "SLS",
+      "name": "Solstice Minerals",
+      "volume": 20534,
+      "avg_volume": 481101.04,
+      "volume_surge": -95.73
+    },
+    {
+      "code": "BM1",
+      "name": "Ballard Mining Ltd",
+      "volume": 16168,
+      "avg_volume": 355797.61,
+      "volume_surge": -95.46
+    },
+    {
+      "code": "MLX",
+      "name": "Metals X Ltd",
+      "volume": 147473,
+      "avg_volume": 2504225.83,
+      "volume_surge": -94.11
+    },
+    {
+      "code": "KAN",
+      "name": "Kantra Copper Ltd",
+      "volume": 34840,
+      "avg_volume": 570901.96,
+      "volume_surge": -93.9
+    },
+    {
+      "code": "SGC",
+      "name": "Sinclair Gold Ltd",
+      "volume": 67677,
+      "avg_volume": 903578.04,
+      "volume_surge": -92.51
+    },
+    {
+      "code": "OBM",
+      "name": "Ora Banda Mining Ltd",
+      "volume": 776586,
+      "avg_volume": 9319204.22,
+      "volume_surge": -91.67
     },
     {
       "code": "GHM",
       "name": "Golden Horse Minerals Ltd",
-      "volume": 124089,
-      "avg_volume": 248332.82,
-      "volume_surge": -50.03
+      "volume": 21026,
+      "avg_volume": 238449.91,
+      "volume_surge": -91.18
     },
     {
-      "code": "FRS",
-      "name": "Forrestania Resources",
-      "volume": 4150619,
-      "avg_volume": 7913126.36,
-      "volume_surge": -47.55
+      "code": "KRR",
+      "name": "King River Resources Ltd",
+      "volume": 18000,
+      "avg_volume": 183521.91,
+      "volume_surge": -90.19
     },
     {
-      "code": "SGQ",
-      "name": "ST George Mining",
-      "volume": 7446269,
-      "avg_volume": 14037335.73,
-      "volume_surge": -46.95
+      "code": "MP1",
+      "name": "Megaport Ltd",
+      "volume": 272977,
+      "avg_volume": 2399270.0,
+      "volume_surge": -88.62
     },
     {
-      "code": "SKS",
-      "name": "SKS Technologies Group Ltd",
-      "volume": 449067,
-      "avg_volume": 797072.18,
-      "volume_surge": -43.66
-    },
-    {
-      "code": "BTR",
-      "name": "Brightstar Resources Ltd",
-      "volume": 4252781,
-      "avg_volume": 7314674.86,
-      "volume_surge": -41.86
-    },
-    {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "volume": 21009426,
-      "avg_volume": 35598777.73,
-      "volume_surge": -40.98
-    },
-    {
-      "code": "NEU",
-      "name": "Neuren Pharmaceuticals Ltd",
-      "volume": 217962,
-      "avg_volume": 365591.36,
-      "volume_surge": -40.38
-    },
-    {
-      "code": "LIN",
-      "name": "Lindian Resources Ltd",
-      "volume": 8790434,
-      "avg_volume": 14345715.55,
-      "volume_surge": -38.72
-    },
-    {
-      "code": "CYM",
-      "name": "Cyprium Metals",
-      "volume": 464026,
-      "avg_volume": 730004.95,
-      "volume_surge": -36.44
-    },
-    {
-      "code": "MI6",
-      "name": "Minerals 260",
-      "volume": 6808095,
-      "avg_volume": 10280910.86,
-      "volume_surge": -33.78
-    },
-    {
-      "code": "EDU",
-      "name": "EDU Holdings Ltd",
-      "volume": 166565,
-      "avg_volume": 250362.5,
-      "volume_surge": -33.47
+      "code": "GA8",
+      "name": "Goldarc Resources",
+      "volume": 103018,
+      "avg_volume": 798873.3,
+      "volume_surge": -87.1
     },
     {
       "code": "EMR",
       "name": "Emerald Resources NL",
-      "volume": 1299595,
-      "avg_volume": 1926555.45,
-      "volume_surge": -32.54
+      "volume": 246718,
+      "avg_volume": 1853547.57,
+      "volume_surge": -86.69
+    },
+    {
+      "code": "ENR",
+      "name": "Encounter Resources",
+      "volume": 32517,
+      "avg_volume": 242579.09,
+      "volume_surge": -86.6
+    },
+    {
+      "code": "SKY",
+      "name": "SKY Metals Ltd",
+      "volume": 96612,
+      "avg_volume": 707532.26,
+      "volume_surge": -86.35
+    },
+    {
+      "code": "AAR",
+      "name": "Astral Resources NL",
+      "volume": 320182,
+      "avg_volume": 2321295.04,
+      "volume_surge": -86.21
+    },
+    {
+      "code": "AYA",
+      "name": "ARTRYA Ltd",
+      "volume": 190974,
+      "avg_volume": 1237411.7,
+      "volume_surge": -84.57
+    },
+    {
+      "code": "KLI",
+      "name": "Killi Resources Ltd",
+      "volume": 90174,
+      "avg_volume": 575213.74,
+      "volume_surge": -84.32
+    },
+    {
+      "code": "FML",
+      "name": "Focus Minerals",
+      "volume": 20566,
+      "avg_volume": 128837.78,
+      "volume_surge": -84.04
+    },
+    {
+      "code": "SKS",
+      "name": "SKS Technologies Group Ltd",
+      "volume": 127882,
+      "avg_volume": 767976.96,
+      "volume_surge": -83.35
+    },
+    {
+      "code": "NEU",
+      "name": "Neuren Pharmaceuticals Ltd",
+      "volume": 60181,
+      "avg_volume": 352312.65,
+      "volume_surge": -82.92
+    },
+    {
+      "code": "CBE",
+      "name": "Cobre Ltd",
+      "volume": 724831,
+      "avg_volume": 4125251.74,
+      "volume_surge": -82.43
     },
     {
       "code": "DVP",
       "name": "Develop Global",
-      "volume": 1540234,
-      "avg_volume": 2221894.91,
-      "volume_surge": -30.68
+      "volume": 402160,
+      "avg_volume": 2142788.87,
+      "volume_surge": -81.23
+    },
+    {
+      "code": "BNZ",
+      "name": "BENZ Mining Corp",
+      "volume": 189024,
+      "avg_volume": 996542.04,
+      "volume_surge": -81.03
+    },
+    {
+      "code": "CYL",
+      "name": "Catalyst Metals",
+      "volume": 293254,
+      "avg_volume": 1470138.61,
+      "volume_surge": -80.05
+    },
+    {
+      "code": "BCA",
+      "name": "Black Canyon Ltd",
+      "volume": 11818,
+      "avg_volume": 57706.96,
+      "volume_surge": -79.52
+    },
+    {
+      "code": "STN",
+      "name": "Saturn Metals Ltd",
+      "volume": 193845,
+      "avg_volume": 925607.61,
+      "volume_surge": -79.06
+    },
+    {
+      "code": "PLS",
+      "name": "PLS Group Ltd",
+      "volume": 10614439,
+      "avg_volume": 49827440.22,
+      "volume_surge": -78.7
+    },
+    {
+      "code": "TTM",
+      "name": "Titan Minerals",
+      "volume": 84210,
+      "avg_volume": 366438.48,
+      "volume_surge": -77.02
+    },
+    {
+      "code": "TNC",
+      "name": "True North Copper",
+      "volume": 137668,
+      "avg_volume": 555105.52,
+      "volume_surge": -75.2
+    },
+    {
+      "code": "CRS",
+      "name": "Caprice Resources",
+      "volume": 305704,
+      "avg_volume": 1208941.13,
+      "volume_surge": -74.71
+    },
+    {
+      "code": "4DX",
+      "name": "4DMEDICAL Ltd",
+      "volume": 922226,
+      "avg_volume": 3492060.22,
+      "volume_surge": -73.59
+    },
+    {
+      "code": "MI6",
+      "name": "Minerals 260",
+      "volume": 2684383,
+      "avg_volume": 9950743.22,
+      "volume_surge": -73.02
+    },
+    {
+      "code": "OMA",
+      "name": "Omega Oil & Gas Ltd",
+      "volume": 228801,
+      "avg_volume": 842874.83,
+      "volume_surge": -72.85
+    },
+    {
+      "code": "EDU",
+      "name": "EDU Holdings Ltd",
+      "volume": 67759,
+      "avg_volume": 242423.22,
+      "volume_surge": -72.05
+    },
+    {
+      "code": "MEK",
+      "name": "Meeka Metals Ltd",
+      "volume": 2657171,
+      "avg_volume": 8709084.87,
+      "volume_surge": -69.49
+    },
+    {
+      "code": "BCN",
+      "name": "Beacon Minerals",
+      "volume": 12766,
+      "avg_volume": 39718.26,
+      "volume_surge": -67.86
+    },
+    {
+      "code": "PME",
+      "name": "Pro Medicus Ltd",
+      "volume": 123292,
+      "avg_volume": 377145.87,
+      "volume_surge": -67.31
+    },
+    {
+      "code": "WTM",
+      "name": "Waratah Minerals Ltd",
+      "volume": 277298,
+      "avg_volume": 843913.7,
+      "volume_surge": -67.14
+    },
+    {
+      "code": "USL",
+      "name": "Unico Silver Ltd",
+      "volume": 782623,
+      "avg_volume": 2380812.39,
+      "volume_surge": -67.13
+    },
+    {
+      "code": "SRL",
+      "name": "Sunrise Energy Metals Ltd",
+      "volume": 444299,
+      "avg_volume": 1301763.43,
+      "volume_surge": -65.87
+    },
+    {
+      "code": "GNP",
+      "name": "Genusplus Group Ltd",
+      "volume": 219898,
+      "avg_volume": 627053.57,
+      "volume_surge": -64.93
+    },
+    {
+      "code": "LTR",
+      "name": "Liontown Ltd",
+      "volume": 12572211,
+      "avg_volume": 34597738.0,
+      "volume_surge": -63.66
+    },
+    {
+      "code": "FRS",
+      "name": "Forrestania Resources",
+      "volume": 2850717,
+      "avg_volume": 7693021.61,
+      "volume_surge": -62.94
+    },
+    {
+      "code": "NMR",
+      "name": "Native Mineral Resources",
+      "volume": 1115298,
+      "avg_volume": 2972473.0,
+      "volume_surge": -62.48
+    },
+    {
+      "code": "EQR",
+      "name": "EQ Resources Ltd",
+      "volume": 12565290,
+      "avg_volume": 32044938.43,
+      "volume_surge": -60.79
+    },
+    {
+      "code": "WC8",
+      "name": "Wildcat Resources Ltd",
+      "volume": 1418845,
+      "avg_volume": 3615541.3,
+      "volume_surge": -60.76
+    },
+    {
+      "code": "CYM",
+      "name": "Cyprium Metals",
+      "volume": 299791,
+      "avg_volume": 711379.7,
+      "volume_surge": -57.86
+    },
+    {
+      "code": "MM8",
+      "name": "Medallion Metals",
+      "volume": 315270,
+      "avg_volume": 744602.26,
+      "volume_surge": -57.66
+    },
+    {
+      "code": "LIN",
+      "name": "Lindian Resources Ltd",
+      "volume": 6169535,
+      "avg_volume": 14194033.78,
+      "volume_surge": -56.53
+    },
+    {
+      "code": "SGQ",
+      "name": "ST George Mining",
+      "volume": 9442683,
+      "avg_volume": 13837568.22,
+      "volume_surge": -31.76
     }
   ],
   "price_jump_alerts": [
@@ -2173,18 +2005,18 @@
       "jump_pct": 39.78
     },
     {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "start_price": 223.9,
-      "current_price": 276.51,
-      "jump_pct": 23.5
+      "code": "BPM",
+      "name": "BPM Minerals",
+      "start_price": 0.105,
+      "current_price": 0.13,
+      "jump_pct": 23.81
     },
     {
       "code": "TNC",
       "name": "True North Copper",
       "start_price": 0.15,
-      "current_price": 0.18,
-      "jump_pct": 20.0
+      "current_price": 0.175,
+      "jump_pct": 16.67
     },
     {
       "code": "LSA",
@@ -2196,61 +2028,6 @@
   ],
   "volume_growth_alerts": [
     {
-      "code": "GA8",
-      "name": "Goldarc Resources",
-      "vol_trend": [
-        183324,
-        39530,
-        13033734
-      ],
-      "avg_volume": 830503.09,
-      "surge_pct": 1469.38
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "vol_trend": [
-        0,
-        0,
-        12409057
-      ],
-      "avg_volume": 2228192.64,
-      "surge_pct": 456.91
-    },
-    {
-      "code": "BCA",
-      "name": "Black Canyon Ltd",
-      "vol_trend": [
-        83697,
-        31706,
-        214218
-      ],
-      "avg_volume": 59792.82,
-      "surge_pct": 258.27
-    },
-    {
-      "code": "GNP",
-      "name": "Genusplus Group Ltd",
-      "vol_trend": [
-        1214219,
-        954442,
-        1521582
-      ],
-      "avg_volume": 645560.64,
-      "surge_pct": 135.7
-    },
-    {
-      "code": "KRR",
-      "name": "King River Resources Ltd",
-      "vol_trend": [
-        24043,
-        3548,
-        362636
-      ],
-      "avg_volume": 191045.64,
-      "surge_pct": 89.82
-    },
-    {
       "code": "LSA",
       "name": "Lachlan Star Ltd",
       "vol_trend": [
@@ -2260,17 +2037,6 @@
       ],
       "avg_volume": 188831.86,
       "surge_pct": 79.96
-    },
-    {
-      "code": "GML",
-      "name": "Gateway Mining Ltd",
-      "vol_trend": [
-        850611,
-        821809,
-        2151360
-      ],
-      "avg_volume": 1316128.14,
-      "surge_pct": 63.46
     }
   ],
   "watchlist_b": {
@@ -2296,58 +2062,58 @@
     "TCG": {
       "name": "Turaco Gold Ltd",
       "code": "TCG",
-      "price": 0.84,
-      "change": 0.01,
-      "pct": 1.21,
-      "volume": 2552065,
-      "avg_volume": 3463293.91,
-      "volume_surge": -26.31,
+      "price": 0.81,
+      "change": -0.03,
+      "pct": -3.57,
+      "volume": 599318,
+      "avg_volume": 3338773.22,
+      "volume_surge": -82.05,
       "price_3d_start": 0.83,
-      "price_3d_jump": 1.2,
+      "price_3d_jump": -2.41,
       "vol_3d_trend": [
-        23469213,
         2861127,
-        2552065
+        2552065,
+        599318
       ],
-      "vol_3d_surge": -26.31,
+      "vol_3d_surge": -82.05,
       "vol_3d_sustained": false
     },
     "GG8": {
       "name": "Gorilla Gold Mines Ltd",
       "code": "GG8",
-      "price": 0.52,
-      "change": 0.0,
-      "pct": 0.0,
-      "volume": 740113,
-      "avg_volume": 1941088.95,
-      "volume_surge": -61.87,
+      "price": 0.51,
+      "change": -0.01,
+      "pct": -1.92,
+      "volume": 730528,
+      "avg_volume": 1888455.87,
+      "volume_surge": -61.32,
       "price_3d_start": 0.52,
-      "price_3d_jump": 0.0,
+      "price_3d_jump": -1.92,
       "vol_3d_trend": [
-        882251,
         273322,
-        740113
+        740113,
+        730528
       ],
-      "vol_3d_surge": -61.87,
+      "vol_3d_surge": -61.32,
       "vol_3d_sustained": false
     },
     "SMI": {
       "name": "Santana Minerals Ltd",
       "code": "SMI",
-      "price": 0.96,
-      "change": -0.015,
-      "pct": -1.54,
-      "volume": 2999353,
-      "avg_volume": 3498405.0,
-      "volume_surge": -14.27,
-      "price_3d_start": 0.975,
-      "price_3d_jump": -1.54,
+      "price": 0.935,
+      "change": -0.025,
+      "pct": -2.6,
+      "volume": 614791,
+      "avg_volume": 3379575.26,
+      "volume_surge": -81.81,
+      "price_3d_start": 0.96,
+      "price_3d_jump": -2.6,
       "vol_3d_trend": [
-        5966111,
         5786464,
-        2999353
+        3149883,
+        614791
       ],
-      "vol_3d_surge": -14.27,
+      "vol_3d_surge": -81.81,
       "vol_3d_sustained": false
     }
   },
