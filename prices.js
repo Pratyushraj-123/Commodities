@@ -1,9 +1,9 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3655.9,
-  "silver": 42.82,
-  "platinum": 1385.4,
-  "palladium": 930.5,
-  "copper": 5.53,
+  "gold": 3646.7,
+  "silver": 42.75,
+  "platinum": 1378.4,
+  "palladium": 929.6,
+  "copper": 5.51,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,17 +16,16 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "24 Dec 2026, 15:09",
+  "_last_updated": "24 Dec 2026, 20:54",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 50433.21,
-      "change": 326.75,
-      "pct": 0.65,
+      "price": 50539.15,
+      "change": 432.69,
+      "pct": 0.86,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "24 Dec, 15:09",
+      "updated": "24 Dec, 20:54",
       "hist": [
-        48731.16,
         48710.97,
         48461.93,
         48367.06,
@@ -277,16 +276,16 @@ window.LIVE_COMMODITY_PRICES = {
         49799.83,
         49781.23,
         50106.46,
-        50434.52
+        50539.15
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 25222.61,
-      "change": 193.65,
-      "pct": 0.77,
+      "price": 25187.15,
+      "change": 158.19,
+      "pct": 0.63,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "24 Dec, 15:09"
+      "updated": "24 Dec, 20:54"
     },
     "asx200": {
       "name": "ASX 200",
@@ -294,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 151.6,
       "pct": 1.71,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "24 Dec, 15:09"
+      "updated": "24 Dec, 20:54"
     },
     "asx300": {
       "name": "ASX 300",
@@ -302,15 +301,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 133.3,
       "pct": 1.51,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "24 Dec, 15:09"
+      "updated": "24 Dec, 20:54"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10946.32,
-      "change": 38.9,
-      "pct": 0.36,
+      "price": 10938.0,
+      "change": 30.58,
+      "pct": 0.28,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "24 Dec, 15:09"
+      "updated": "24 Dec, 20:54"
     }
   },
   "watchlist": {
@@ -720,13 +719,13 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 0.0,
       "pct": 0.0,
       "volume": 4617647,
-      "avg_volume": 5888245.82,
-      "volume_surge": -21.58,
+      "avg_volume": 5632235.13,
+      "volume_surge": -18.01,
       "price_3d_start": 0.023,
       "price_3d_jump": 4.35,
       "vol_3d_trend": [
-        4713524,
         4617647,
+        0,
         0
       ],
       "vol_3d_surge": -100.0,
@@ -815,16 +814,16 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 0.0,
       "pct": 0.0,
       "volume": 261898,
-      "avg_volume": 833423.86,
-      "volume_surge": -68.58,
+      "avg_volume": 797188.04,
+      "volume_surge": -67.15,
       "price_3d_start": 0.04,
       "price_3d_jump": 0.0,
       "vol_3d_trend": [
-        39530,
         13033734,
-        261898
+        261898,
+        0
       ],
-      "vol_3d_surge": -68.58,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "SKY": {
@@ -1328,16 +1327,16 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 0.0,
       "pct": 0.0,
       "volume": 93540,
-      "avg_volume": 594009.0,
-      "volume_surge": -84.25,
+      "avg_volume": 568182.52,
+      "volume_surge": -83.54,
       "price_3d_start": 0.185,
       "price_3d_jump": 5.41,
       "vol_3d_trend": [
-        142849,
         105136,
-        93540
+        93540,
+        0
       ],
-      "vol_3d_surge": -84.25,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "OMA": {
@@ -1547,6 +1546,20 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "24 Dec 2026"
     },
     {
+      "code": "EQR",
+      "name": "EQ Resources Ltd",
+      "title": "EQ Resources Limited Market Cap \u2013 ASX:EQR",
+      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
+      "date": "24 Dec 2026"
+    },
+    {
+      "code": "ENR",
+      "name": "Encounter Resources",
+      "title": "Encounter Resources Limited Market Cap \u2013 ASX:ENR",
+      "link": "https://www.marketindex.com.au/asx/enr/announcements",
+      "date": "24 Dec 2026"
+    },
+    {
       "code": "MI6",
       "name": "Minerals 260",
       "title": "What Is Minerals 260 (ASX:MI6) Doing to Advance the Bullabulling Gold Project?",
@@ -1687,16 +1700,16 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "24 Dec 2026"
     }
   ],
-  "gold_change": 37.3,
-  "gold_pct": 1.03,
-  "silver_change": 1.01,
-  "silver_pct": 2.42,
-  "platinum_change": 42.0,
-  "platinum_pct": 3.13,
-  "palladium_change": 12.9,
-  "palladium_pct": 1.41,
-  "copper_change": 0.06,
-  "copper_pct": 1.14,
+  "gold_change": 28.1,
+  "gold_pct": 0.78,
+  "silver_change": 0.95,
+  "silver_pct": 2.26,
+  "platinum_change": 35.0,
+  "platinum_pct": 2.61,
+  "palladium_change": 12.0,
+  "palladium_pct": 1.31,
+  "copper_change": 0.04,
+  "copper_pct": 0.77,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -1808,18 +1821,18 @@ window.LIVE_COMMODITY_PRICES = {
       "volume_surge": -85.54
     },
     {
-      "code": "KLI",
-      "name": "Killi Resources Ltd",
-      "volume": 93540,
-      "avg_volume": 594009.0,
-      "volume_surge": -84.25
-    },
-    {
       "code": "STN",
       "name": "Saturn Metals Ltd",
       "volume": 136922,
       "avg_volume": 854421.74,
       "volume_surge": -83.97
+    },
+    {
+      "code": "KLI",
+      "name": "Killi Resources Ltd",
+      "volume": 93540,
+      "avg_volume": 568182.52,
+      "volume_surge": -83.54
     },
     {
       "code": "SLS",
@@ -1941,13 +1954,6 @@ window.LIVE_COMMODITY_PRICES = {
       "volume_surge": -69.37
     },
     {
-      "code": "GA8",
-      "name": "Goldarc Resources",
-      "volume": 261898,
-      "avg_volume": 833423.86,
-      "volume_surge": -68.58
-    },
-    {
       "code": "4DX",
       "name": "4DMEDICAL Ltd",
       "volume": 1075746,
@@ -1960,6 +1966,13 @@ window.LIVE_COMMODITY_PRICES = {
       "volume": 3190425,
       "avg_volume": 9920436.74,
       "volume_surge": -67.84
+    },
+    {
+      "code": "GA8",
+      "name": "Goldarc Resources",
+      "volume": 261898,
+      "avg_volume": 797188.04,
+      "volume_surge": -67.15
     },
     {
       "code": "SGC",
