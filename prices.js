@@ -16,15 +16,15 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "25 Dec 2026, 00:55",
+  "_last_updated": "25 Dec 2026, 07:08",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
       "price": 50539.15,
-      "change": 432.69,
+      "change": 432.65,
       "pct": 0.86,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "25 Dec, 00:55",
+      "updated": "25 Dec, 07:08",
       "hist": [
         48710.97,
         48461.93,
@@ -285,7 +285,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 158.19,
       "pct": 0.63,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "25 Dec, 00:55"
+      "updated": "25 Dec, 07:08"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 58.4,
       "pct": 0.65,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "25 Dec, 00:55"
+      "updated": "25 Dec, 07:08"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,15 +301,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 133.3,
       "pct": 1.51,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "25 Dec, 00:55"
+      "updated": "25 Dec, 07:08"
     },
     "ftse": {
       "name": "FTSE 100",
       "price": 10938.0,
-      "change": 30.58,
+      "change": 30.6,
       "pct": 0.28,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "25 Dec, 00:55"
+      "updated": "25 Dec, 07:08"
     }
   },
   "watchlist": {
@@ -1532,10 +1532,38 @@ window.LIVE_COMMODITY_PRICES = {
   },
   "announcements": [
     {
+      "code": "SLS",
+      "name": "Solstice Minerals",
+      "title": "Solstice Minerals Limited Market Cap \u2013 ASX:SLS",
+      "link": "https://www.marketindex.com.au/asx/sls/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "MM8",
+      "name": "Medallion Metals",
+      "title": "Medallion Metal Ltd Market Cap \u2013 ASX:MM8",
+      "link": "https://www.marketindex.com.au/asx/mm8/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
       "code": "MKR",
       "name": "Manuka Resources",
       "title": "Manuka Resources Limited (MKR.AX) stock price, news, quote and history",
       "link": "https://www.marketindex.com.au/asx/mkr/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "NMR",
+      "name": "Native Mineral Resources",
+      "title": "Native Mineral Resources Holdings Ltd (ASX:NMR) Share Price, Forecast & Analysis",
+      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "MP1",
+      "name": "Megaport Ltd",
+      "title": "Megaport (ASX:MP1) Shares Could Be 44% Undervalued Following Aryaka Acquisition",
+      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
       "date": "25 Dec 2026"
     }
   ],
