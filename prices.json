@@ -16,7 +16,7 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "25 Dec 2026, 07:08",
+  "_last_updated": "25 Dec 2026, 15:16",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
@@ -24,7 +24,7 @@
       "change": 432.65,
       "pct": 0.86,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "25 Dec, 07:08",
+      "updated": "25 Dec, 15:16",
       "hist": [
         48710.97,
         48461.93,
@@ -285,7 +285,7 @@
       "change": 158.19,
       "pct": 0.63,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "25 Dec, 07:08"
+      "updated": "25 Dec, 15:16"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@
       "change": 58.4,
       "pct": 0.65,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "25 Dec, 07:08"
+      "updated": "25 Dec, 15:16"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,15 +301,15 @@
       "change": 133.3,
       "pct": 1.51,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "25 Dec, 07:08"
+      "updated": "25 Dec, 15:16"
     },
     "ftse": {
       "name": "FTSE 100",
       "price": 10938.0,
-      "change": 30.6,
+      "change": 30.58,
       "pct": 0.28,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "25 Dec, 07:08"
+      "updated": "25 Dec, 15:16"
     }
   },
   "watchlist": {
@@ -1546,24 +1546,31 @@
       "date": "25 Dec 2026"
     },
     {
-      "code": "MKR",
-      "name": "Manuka Resources",
-      "title": "Manuka Resources Limited (MKR.AX) stock price, news, quote and history",
-      "link": "https://www.marketindex.com.au/asx/mkr/announcements",
-      "date": "25 Dec 2026"
-    },
-    {
-      "code": "NMR",
-      "name": "Native Mineral Resources",
-      "title": "Native Mineral Resources Holdings Ltd (ASX:NMR) Share Price, Forecast & Analysis",
-      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
-      "date": "25 Dec 2026"
-    },
-    {
       "code": "MP1",
       "name": "Megaport Ltd",
       "title": "Megaport (ASX:MP1) Shares Could Be 44% Undervalued Following Aryaka Acquisition",
       "link": "https://www.marketindex.com.au/asx/mp1/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "PME",
+      "name": "Pro Medicus Ltd",
+      "title": "Pro Medicus Limited (PME.AX) Stock Price, News, Quote & History",
+      "link": "https://www.marketindex.com.au/asx/pme/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "OMA",
+      "name": "Omega Oil & Gas Ltd",
+      "title": "Omega Oil & Gas Limited Market Cap \u2013 ASX:OMA",
+      "link": "https://www.marketindex.com.au/asx/oma/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "BTR",
+      "name": "Brightstar Resources Ltd",
+      "title": "Brightstar Resources (ASX:BTR) Defines a Long-Term Gold Development Plan at Sandstone",
+      "link": "https://www.marketindex.com.au/asx/btr/announcements",
       "date": "25 Dec 2026"
     }
   ],
