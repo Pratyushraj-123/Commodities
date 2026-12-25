@@ -16,7 +16,7 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "25 Dec 2026, 15:16",
+  "_last_updated": "25 Dec 2026, 20:56",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
@@ -24,7 +24,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 432.65,
       "pct": 0.86,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "25 Dec, 15:16",
+      "updated": "25 Dec, 20:56",
       "hist": [
         48710.97,
         48461.93,
@@ -285,7 +285,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 158.19,
       "pct": 0.63,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "25 Dec, 15:16"
+      "updated": "25 Dec, 20:56"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 58.4,
       "pct": 0.65,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "25 Dec, 15:16"
+      "updated": "25 Dec, 20:56"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,7 +301,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 133.3,
       "pct": 1.51,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "25 Dec, 15:16"
+      "updated": "25 Dec, 20:56"
     },
     "ftse": {
       "name": "FTSE 100",
@@ -309,7 +309,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 30.58,
       "pct": 0.28,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "25 Dec, 15:16"
+      "updated": "25 Dec, 20:56"
     }
   },
   "watchlist": {
@@ -1546,6 +1546,34 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "25 Dec 2026"
     },
     {
+      "code": "OBM",
+      "name": "Ora Banda Mining Ltd",
+      "title": "Ora Banda Mining (ASX:OBM) Shares Trade At A Discount As Its Five Year Run Continues",
+      "link": "https://www.marketindex.com.au/asx/obm/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "MKR",
+      "name": "Manuka Resources",
+      "title": "Manuka Resources Ltd Market Cap \u2013 ASX:MKR",
+      "link": "https://www.marketindex.com.au/asx/mkr/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "CBE",
+      "name": "Cobre Ltd",
+      "title": "Cobre Limited Market Cap \u2013 ASX:CBE",
+      "link": "https://www.marketindex.com.au/asx/cbe/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "BPM",
+      "name": "BPM Minerals",
+      "title": "Bpm Minerals Ltd (ASX:BPM) Share Price, Forecast & Analysis",
+      "link": "https://www.marketindex.com.au/asx/bpm/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
       "code": "MP1",
       "name": "Megaport Ltd",
       "title": "Megaport (ASX:MP1) Shares Could Be 44% Undervalued Following Aryaka Acquisition",
@@ -1560,10 +1588,24 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "25 Dec 2026"
     },
     {
+      "code": "PLS",
+      "name": "PLS Group Ltd",
+      "title": "Learn Why The Bull Case For PLS Group (ASX:PLS) Could Change Following Pilgangoora Expansion Approval",
+      "link": "https://www.marketindex.com.au/asx/pls/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
       "code": "OMA",
       "name": "Omega Oil & Gas Ltd",
       "title": "Omega Oil & Gas Limited Market Cap \u2013 ASX:OMA",
       "link": "https://www.marketindex.com.au/asx/oma/announcements",
+      "date": "25 Dec 2026"
+    },
+    {
+      "code": "AAR",
+      "name": "Astral Resources NL",
+      "title": "Astral Resources NL Market Cap \u2013 ASX:AAR",
+      "link": "https://www.marketindex.com.au/asx/aar/announcements",
       "date": "25 Dec 2026"
     },
     {
