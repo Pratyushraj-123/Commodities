@@ -16,7 +16,7 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "24 Dec 2026, 20:54",
+  "_last_updated": "25 Dec 2026, 00:55",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
@@ -24,7 +24,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 432.69,
       "pct": 0.86,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "24 Dec, 20:54",
+      "updated": "25 Dec, 00:55",
       "hist": [
         48710.97,
         48461.93,
@@ -285,15 +285,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 158.19,
       "pct": 0.63,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "24 Dec, 20:54"
+      "updated": "25 Dec, 00:55"
     },
     "asx200": {
       "name": "ASX 200",
       "price": 9026.9,
-      "change": 151.6,
-      "pct": 1.71,
+      "change": 58.4,
+      "pct": 0.65,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "24 Dec, 20:54"
+      "updated": "25 Dec, 00:55"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,7 +301,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 133.3,
       "pct": 1.51,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "24 Dec, 20:54"
+      "updated": "25 Dec, 00:55"
     },
     "ftse": {
       "name": "FTSE 100",
@@ -309,7 +309,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 30.58,
       "pct": 0.28,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "24 Dec, 20:54"
+      "updated": "25 Dec, 00:55"
     }
   },
   "watchlist": {
@@ -1532,184 +1532,23 @@ window.LIVE_COMMODITY_PRICES = {
   },
   "announcements": [
     {
-      "code": "FRS",
-      "name": "Forrestania Resources",
-      "title": "Forrestania Resources (ASX:FRS) Pours First Gold at Edna May",
-      "link": "https://www.marketindex.com.au/asx/frs/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "LRV",
-      "name": "Larvotto Resources",
-      "title": "Larvotto Resources (ASX:LRV) Opens AUD 5 mn Share Purchase Plan",
-      "link": "https://www.marketindex.com.au/asx/lrv/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "EQR",
-      "name": "EQ Resources Ltd",
-      "title": "EQ Resources Limited Market Cap \u2013 ASX:EQR",
-      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "ENR",
-      "name": "Encounter Resources",
-      "title": "Encounter Resources Limited Market Cap \u2013 ASX:ENR",
-      "link": "https://www.marketindex.com.au/asx/enr/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "MI6",
-      "name": "Minerals 260",
-      "title": "What Is Minerals 260 (ASX:MI6) Doing to Advance the Bullabulling Gold Project?",
-      "link": "https://www.marketindex.com.au/asx/mi6/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "OBM",
-      "name": "Ora Banda Mining Ltd",
-      "title": "Ora Banda Mining (ASX:OBM): Record FY26 and a Larger Davyhurst Build",
-      "link": "https://www.marketindex.com.au/asx/obm/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "CYL",
-      "name": "Catalyst Metals",
-      "title": "Catalyst Metals (ASX:CYL): FY26 Gold Output and the Plutonic Belt Growth Plan",
-      "link": "https://www.marketindex.com.au/asx/cyl/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "BM1",
-      "name": "Ballard Mining Ltd",
-      "title": "Ballard progressing Mt Ida towards production",
-      "link": "https://www.marketindex.com.au/asx/bm1/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "LIN",
-      "name": "Lindian Resources Ltd",
-      "title": "Lindian Turns Producer as All Ordinaries Miner Opens Malawi Rare Earths Mine (ASX:LIN)",
-      "link": "https://www.marketindex.com.au/asx/lin/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "SGQ",
-      "name": "ST George Mining",
-      "title": "St George Mining (ASX:SGQ): ASX Listed Niobium Explorer Signs With a US Processor",
-      "link": "https://www.marketindex.com.au/asx/sgq/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "BMR",
-      "name": "Ballymore Resources",
-      "title": "Ballymore Resources Limited Market Cap \u2013 ASX:BMR",
-      "link": "https://www.marketindex.com.au/asx/bmr/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "TTM",
-      "name": "Titan Minerals",
-      "title": "Titan Minerals Ltd Market Cap \u2013 ASX:TTM",
-      "link": "https://www.marketindex.com.au/asx/ttm/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "NMR",
-      "name": "Native Mineral Resources",
-      "title": "Native Mineral Resources (ASX:NMR), an ASX 200 Stock, Pours Its Biggest December Smelt",
-      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "MP1",
-      "name": "Megaport Ltd",
-      "title": "What Does the Aryaka Deal Add to Megaport (ASX:MP1) After a Cyber Incident?",
-      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "EDU",
-      "name": "EDU Holdings Ltd",
-      "title": "How Is EDU Holdings Limited (ASX:EDU) Translating Higher Student Enrolments Into FY26 Earnings Growth?",
-      "link": "https://www.marketindex.com.au/asx/edu/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "4DX",
-      "name": "4DMEDICAL Ltd",
-      "title": "How Is 4DMedical (ASX:4DX) Expanding Its Lung Imaging Customer Base?",
-      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "title": "Pro Medicus Limited (PME.AX) stock price, news, quote and history",
-      "link": "https://www.marketindex.com.au/asx/pme/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "NEU",
-      "name": "Neuren Pharmaceuticals Ltd",
-      "title": "Neuren Pharmaceuticals (ASX:NEU): How Did Trofinetide Expand in 2026?",
-      "link": "https://www.marketindex.com.au/asx/neu/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "AYA",
-      "name": "ARTRYA Ltd",
-      "title": "What Does the US Salix Rollout Mean for Artrya (ASX:AYA)?",
-      "link": "https://www.marketindex.com.au/asx/aya/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "title": "How Will Liontown (ASX:LTR) Expand Its Kathleen Valley Lithium Operation?",
-      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "PLS",
-      "name": "PLS Group Ltd",
-      "title": "What Will the P2000 Project Do for PLS (ASX:PLS) Lithium Output?",
-      "link": "https://www.marketindex.com.au/asx/pls/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "WC8",
-      "name": "Wildcat Resources Ltd",
-      "title": "Wildcat Resources Wins Major Project Status (ASX:WC8)",
-      "link": "https://www.marketindex.com.au/asx/wc8/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "EMR",
-      "name": "Emerald Resources NL",
-      "title": "How Did Emerald Resources (ASX:EMR) Perform at Okvau in the September Quarter?",
-      "link": "https://www.marketindex.com.au/asx/emr/announcements",
-      "date": "24 Dec 2026"
-    },
-    {
-      "code": "SRL",
-      "name": "Sunrise Energy Metals Ltd",
-      "title": "Sunrise Energy Metals (ASX:SRL): Syerston Moves Into Construction",
-      "link": "https://www.marketindex.com.au/asx/srl/announcements",
-      "date": "24 Dec 2026"
+      "code": "MKR",
+      "name": "Manuka Resources",
+      "title": "Manuka Resources Limited (MKR.AX) stock price, news, quote and history",
+      "link": "https://www.marketindex.com.au/asx/mkr/announcements",
+      "date": "25 Dec 2026"
     }
   ],
-  "gold_change": 28.1,
-  "gold_pct": 0.78,
-  "silver_change": 0.95,
-  "silver_pct": 2.26,
-  "platinum_change": 35.0,
-  "platinum_pct": 2.61,
-  "palladium_change": 12.0,
-  "palladium_pct": 1.31,
-  "copper_change": 0.04,
-  "copper_pct": 0.77,
+  "gold_change": 0.0,
+  "gold_pct": 0.0,
+  "silver_change": 0.0,
+  "silver_pct": 0.0,
+  "platinum_change": 0.0,
+  "platinum_pct": 0.0,
+  "palladium_change": 0.0,
+  "palladium_pct": 0.0,
+  "copper_change": 0.0,
+  "copper_pct": 0.0,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
