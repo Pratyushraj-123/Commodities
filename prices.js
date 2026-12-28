@@ -1,8 +1,8 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3605.4,
-  "silver": 41.98,
-  "platinum": 1371.1,
-  "palladium": 924.5,
+  "gold": 3609.4,
+  "silver": 41.93,
+  "platinum": 1365.2,
+  "palladium": 919.5,
   "copper": 5.47,
   "nickel": 15347.0,
   "zinc": 4050.0,
@@ -16,7 +16,7 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "28 Dec 2026, 03:28",
+  "_last_updated": "28 Dec 2026, 12:33",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
@@ -24,7 +24,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 432.65,
       "pct": 0.86,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "28 Dec, 03:28",
+      "updated": "28 Dec, 12:33",
       "hist": [
         48710.97,
         48461.93,
@@ -285,7 +285,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 158.15,
       "pct": 0.63,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "28 Dec, 03:28"
+      "updated": "28 Dec, 12:33"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 58.4,
       "pct": 0.65,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "28 Dec, 03:28"
+      "updated": "28 Dec, 12:33"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,7 +301,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 57.6,
       "pct": 0.65,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "28 Dec, 03:28"
+      "updated": "28 Dec, 12:33"
     },
     "ftse": {
       "name": "FTSE 100",
@@ -309,7 +309,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 30.6,
       "pct": 0.28,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "28 Dec, 03:28"
+      "updated": "28 Dec, 12:33"
     }
   },
   "watchlist": {
@@ -1546,23 +1546,51 @@ window.LIVE_COMMODITY_PRICES = {
       "date": "28 Dec 2026"
     },
     {
+      "code": "EQR",
+      "name": "EQ Resources Ltd",
+      "title": "How EQ Resources (ASX:EQR) Turns Tungsten Into Products",
+      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
+      "date": "28 Dec 2026"
+    },
+    {
       "code": "BM1",
       "name": "Ballard Mining Ltd",
       "title": "Technical Analysis of Ballard Mining Limited (ASX:BM1)",
       "link": "https://www.marketindex.com.au/asx/bm1/announcements",
       "date": "28 Dec 2026"
+    },
+    {
+      "code": "SKS",
+      "name": "SKS Technologies Group Ltd",
+      "title": "How SKS Technologies (ASX:SKS) Delivers Technology Projects",
+      "link": "https://www.marketindex.com.au/asx/sks/announcements",
+      "date": "28 Dec 2026"
+    },
+    {
+      "code": "MP1",
+      "name": "Megaport Ltd",
+      "title": "How Megaport (ASX:MP1) Connects Clouds And Data Centres",
+      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
+      "date": "28 Dec 2026"
+    },
+    {
+      "code": "SRL",
+      "name": "Sunrise Energy Metals Ltd",
+      "title": "Sunrise Energy Metals (ASX:SRL) Shares Look Expensive Against Book Value",
+      "link": "https://www.marketindex.com.au/asx/srl/announcements",
+      "date": "28 Dec 2026"
     }
   ],
-  "gold_change": -41.3,
-  "gold_pct": -1.13,
-  "silver_change": -0.77,
-  "silver_pct": -1.81,
-  "platinum_change": -7.3,
-  "platinum_pct": -0.53,
-  "palladium_change": -5.1,
-  "palladium_pct": -0.55,
+  "gold_change": -37.3,
+  "gold_pct": -1.02,
+  "silver_change": -0.82,
+  "silver_pct": -1.93,
+  "platinum_change": -18.1,
+  "platinum_pct": -1.31,
+  "palladium_change": -10.1,
+  "palladium_pct": -1.09,
   "copper_change": -0.04,
-  "copper_pct": -0.7,
+  "copper_pct": -0.72,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
