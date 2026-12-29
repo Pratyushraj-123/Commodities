@@ -1,9 +1,9 @@
 {
-  "gold": 3604.9,
-  "silver": 42.5,
-  "platinum": 1418.8,
-  "palladium": 938.0,
-  "copper": 5.48,
+  "gold": 3553.7,
+  "silver": 41.32,
+  "platinum": 1381.8,
+  "palladium": 919.5,
+  "copper": 5.43,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,17 +16,16 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "29 Dec 2026, 14:01",
+  "_last_updated": "29 Dec 2026, 21:37",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 50481.92,
-      "change": -57.23,
-      "pct": -0.11,
+      "price": 50455.94,
+      "change": -25.98,
+      "pct": -0.05,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "29 Dec, 14:01",
+      "updated": "29 Dec, 21:37",
       "hist": [
-        48461.93,
         48367.06,
         48063.29,
         48382.39,
@@ -276,16 +275,17 @@
         49781.23,
         50106.46,
         50539.15,
-        50481.92
+        50481.92,
+        50455.94
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 25090.63,
-      "change": -96.52,
-      "pct": -0.38,
+      "price": 24936.33,
+      "change": -154.3,
+      "pct": -0.61,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "29 Dec, 14:01"
+      "updated": "29 Dec, 21:37"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@
       "change": 51.1,
       "pct": 0.57,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "29 Dec, 14:01"
+      "updated": "29 Dec, 21:37"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,15 +301,15 @@
       "change": 51.0,
       "pct": 0.57,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "29 Dec, 14:01"
+      "updated": "29 Dec, 21:37"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10933.81,
-      "change": -4.19,
-      "pct": -0.04,
+      "price": 10945.47,
+      "change": 7.47,
+      "pct": 0.07,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "29 Dec, 14:01"
+      "updated": "29 Dec, 21:37"
     }
   },
   "watchlist": {
@@ -719,12 +719,12 @@
       "change": 0.0,
       "pct": 0.0,
       "volume": 4617647,
-      "avg_volume": 6015789.37,
-      "volume_surge": -23.24,
-      "price_3d_start": 0.023,
-      "price_3d_jump": 4.35,
+      "avg_volume": 5714999.9,
+      "volume_surge": -19.2,
+      "price_3d_start": 0.024,
+      "price_3d_jump": -0.0,
       "vol_3d_trend": [
-        4617647,
+        0,
         0,
         0
       ],
@@ -814,16 +814,16 @@
       "change": 0.003,
       "pct": 7.5,
       "volume": 52389,
-      "avg_volume": 949028.89,
-      "volume_surge": -94.48,
+      "avg_volume": 904196.9,
+      "volume_surge": -94.21,
       "price_3d_start": 0.04,
       "price_3d_jump": 7.5,
       "vol_3d_trend": [
-        13033734,
         261898,
-        0
+        0,
+        52389
       ],
-      "vol_3d_surge": -100.0,
+      "vol_3d_surge": -94.21,
       "vol_3d_sustained": false
     },
     "SKY": {
@@ -852,16 +852,16 @@
       "change": 0.0,
       "pct": 0.0,
       "volume": 30504,
-      "avg_volume": 67424.21,
-      "volume_surge": -54.76,
+      "avg_volume": 64053.0,
+      "volume_surge": -52.38,
       "price_3d_start": 0.21,
       "price_3d_jump": 4.76,
       "vol_3d_trend": [
-        214218,
         11818,
-        30504
+        30504,
+        0
       ],
-      "vol_3d_surge": -54.76,
+      "vol_3d_surge": -100.0,
       "vol_3d_sustained": false
     },
     "CBE": {
@@ -1006,8 +1006,8 @@
       "volume": 3000,
       "avg_volume": 213597.15,
       "volume_surge": -98.6,
-      "price_3d_start": 0.13,
-      "price_3d_jump": -15.38,
+      "price_3d_start": 0.11,
+      "price_3d_jump": 0.0,
       "vol_3d_trend": [
         0,
         11286,
@@ -1553,6 +1553,27 @@
       "date": "29 Dec 2026"
     },
     {
+      "code": "EQR",
+      "name": "EQ Resources Ltd",
+      "title": "EQ Resources (ASX:EQR): ASX 200 Tungsten Group Draws Market Attention",
+      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "MI6",
+      "name": "Minerals 260",
+      "title": "How will Bullabulling be powered, and what is Minerals 260 (ASX:MI6) selling?",
+      "link": "https://www.marketindex.com.au/asx/mi6/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "OBM",
+      "name": "Ora Banda Mining Ltd",
+      "title": "Ora Banda Mining (ASX:OBM): ASX 200 Gold Producer Builds a Base After Little Gem",
+      "link": "https://www.marketindex.com.au/asx/obm/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
       "code": "CYL",
       "name": "Catalyst Metals",
       "title": "Why ASX:CYL sank on the S&P/ASX 200: weaker gold weighed on producers",
@@ -1590,7 +1611,7 @@
     {
       "code": "CYM",
       "name": "Cyprium Metals",
-      "title": "Cyprium (ASX:CYM), an ASX 100 Stock, Draws More Debt to Restart Nifty Copper",
+      "title": "Cyprium Metals (ASX:CYM) Advances Nifty Copper Restart in Paterson",
       "link": "https://www.marketindex.com.au/asx/cym/announcements",
       "date": "29 Dec 2026"
     },
@@ -1602,10 +1623,59 @@
       "date": "29 Dec 2026"
     },
     {
+      "code": "NMR",
+      "name": "Native Mineral Resources",
+      "title": "Native Mineral Resources (ASX:NMR): ASX Listed Gold Group Puts Its Pour Into Chart Context",
+      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "LSA",
+      "name": "Lachlan Star Ltd",
+      "title": "Lachlan Star Ltd (ASX: LSA)",
+      "link": "https://www.marketindex.com.au/asx/lsa/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
       "code": "SKS",
       "name": "SKS Technologies Group Ltd",
-      "title": "SKS Technologies (ASX:SKS): ASX Listed Electrical Contractor Keeps Winning Data Centre Work",
+      "title": "Why does the MEL03C contract matter to the work pipeline at SKS (ASX:SKS)?",
       "link": "https://www.marketindex.com.au/asx/sks/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "MP1",
+      "name": "Megaport Ltd",
+      "title": "What has changed at Megaport (ASX:MP1) after a cyber incident and the Aryaka deal?",
+      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "EDU",
+      "name": "EDU Holdings Ltd",
+      "title": "EDU Holdings (ASX:EDU): Student Enrolments and FY26 Profit Guidance",
+      "link": "https://www.marketindex.com.au/asx/edu/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "4DX",
+      "name": "4DMEDICAL Ltd",
+      "title": "How Is 4DMedical (ASX:4DX) Progressing With Its Commercial Rollout and Scan Volumes?",
+      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "PME",
+      "name": "Pro Medicus Ltd",
+      "title": "Which New Hospital Contracts Has Pro Medicus (ASX:PME) Signed?",
+      "link": "https://www.marketindex.com.au/asx/pme/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "NEU",
+      "name": "Neuren Pharmaceuticals Ltd",
+      "title": "Neuren (ASX:NEU), an ASX 200 Stock, Cashes In as Trofinetide Lands in Europe",
+      "link": "https://www.marketindex.com.au/asx/neu/announcements",
       "date": "29 Dec 2026"
     },
     {
@@ -1618,8 +1688,22 @@
     {
       "code": "LTR",
       "name": "Liontown Ltd",
-      "title": "How Does Liontown\u2019s (ASX:LTR) Kathleen Valley Expansion Change Its Operating Priorities?",
+      "title": "What Does Liontown's (ASX:LTR) Kathleen Valley Expansion Plan Include?",
       "link": "https://www.marketindex.com.au/asx/ltr/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "PLS",
+      "name": "PLS Group Ltd",
+      "title": "Is PLS Group (ASX:PLS) Reasonable After Its A$1.9B Expansion Push?",
+      "link": "https://www.marketindex.com.au/asx/pls/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "WC8",
+      "name": "Wildcat Resources Ltd",
+      "title": "Wildcat Resources (ASX:WC8): ASX Listed Lithium Developer Secures Major Project Status",
+      "link": "https://www.marketindex.com.au/asx/wc8/announcements",
       "date": "29 Dec 2026"
     },
     {
@@ -1630,10 +1714,31 @@
       "date": "29 Dec 2026"
     },
     {
+      "code": "OMA",
+      "name": "Omega Oil & Gas Ltd",
+      "title": "Omega Oil & Gas (ASX:OMA) Shares Climb 10% Today: What\u2019s in Focus?",
+      "link": "https://www.marketindex.com.au/asx/oma/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
       "code": "KAN",
       "name": "Kantra Copper Ltd",
       "title": "Can Kantra Copper (ASX:KAN) still meet guidance after its crusher breakdown?",
       "link": "https://www.marketindex.com.au/asx/kan/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "BTR",
+      "name": "Brightstar Resources Ltd",
+      "title": "Can Brightstar (ASX:BTR) move from first blast to first gold by June 2027?",
+      "link": "https://www.marketindex.com.au/asx/btr/announcements",
+      "date": "29 Dec 2026"
+    },
+    {
+      "code": "EMR",
+      "name": "Emerald Resources NL",
+      "title": "What is Emerald Resources (ASX:EMR) building beyond its Okvau gold mine?",
+      "link": "https://www.marketindex.com.au/asx/emr/announcements",
       "date": "29 Dec 2026"
     },
     {
@@ -1644,16 +1749,16 @@
       "date": "29 Dec 2026"
     }
   ],
-  "gold_change": 1.8,
-  "gold_pct": 0.05,
-  "silver_change": 0.61,
-  "silver_pct": 1.45,
-  "platinum_change": 53.9,
-  "platinum_pct": 3.95,
-  "palladium_change": 18.5,
-  "palladium_pct": 2.01,
-  "copper_change": 0.03,
-  "copper_pct": 0.49,
+  "gold_change": -49.4,
+  "gold_pct": -1.37,
+  "silver_change": -0.57,
+  "silver_pct": -1.37,
+  "platinum_change": 16.9,
+  "platinum_pct": 1.24,
+  "palladium_change": 0.0,
+  "palladium_pct": 0.0,
+  "copper_change": -0.02,
+  "copper_pct": -0.39,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -1733,8 +1838,8 @@
       "code": "GA8",
       "name": "Goldarc Resources",
       "volume": 52389,
-      "avg_volume": 949028.89,
-      "volume_surge": -94.48
+      "avg_volume": 904196.9,
+      "volume_surge": -94.21
     },
     {
       "code": "BM1",
@@ -1891,13 +1996,6 @@
       "volume_surge": -55.06
     },
     {
-      "code": "BCA",
-      "name": "Black Canyon Ltd",
-      "volume": 30504,
-      "avg_volume": 67424.21,
-      "volume_surge": -54.76
-    },
-    {
       "code": "EQR",
       "name": "EQ Resources Ltd",
       "volume": 15465521,
@@ -1910,6 +2008,13 @@
       "volume": 644892,
       "avg_volume": 1397128.0,
       "volume_surge": -53.84
+    },
+    {
+      "code": "BCA",
+      "name": "Black Canyon Ltd",
+      "volume": 30504,
+      "avg_volume": 64053.0,
+      "volume_surge": -52.38
     },
     {
       "code": "SKS",
