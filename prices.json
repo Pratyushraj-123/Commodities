@@ -1,9 +1,9 @@
 {
-  "gold": 3559.0,
-  "silver": 41.26,
-  "platinum": 1378.5,
-  "palladium": 901.5,
-  "copper": 5.52,
+  "gold": 3529.5,
+  "silver": 40.56,
+  "platinum": 1367.9,
+  "palladium": 892.5,
+  "copper": 5.48,
   "nickel": 15347.0,
   "zinc": 4050.0,
   "lithium": 102150.0,
@@ -16,15 +16,15 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "30 Dec 2026, 09:59",
+  "_last_updated": "30 Dec 2026, 17:26",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 50455.94,
-      "change": -25.96,
-      "pct": -0.05,
+      "price": 50094.54,
+      "change": -361.4,
+      "pct": -0.72,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "30 Dec, 09:59",
+      "updated": "30 Dec, 17:26",
       "hist": [
         48367.06,
         48063.29,
@@ -276,16 +276,17 @@
         50106.46,
         50539.15,
         50481.92,
-        50455.94
+        50455.94,
+        50094.54
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 24936.33,
-      "change": -154.3,
-      "pct": -0.61,
+      "price": 24772.72,
+      "change": -163.61,
+      "pct": -0.66,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "30 Dec, 09:59"
+      "updated": "30 Dec, 17:26"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +294,7 @@
       "change": -20.7,
       "pct": -0.23,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "30 Dec, 09:59"
+      "updated": "30 Dec, 17:26"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,15 +302,15 @@
       "change": -21.5,
       "pct": -0.24,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "30 Dec, 09:59"
+      "updated": "30 Dec, 17:26"
     },
     "ftse": {
       "name": "FTSE 100",
-      "price": 10980.13,
-      "change": 34.66,
-      "pct": 0.32,
+      "price": 10948.63,
+      "change": 3.16,
+      "pct": 0.03,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "30 Dec, 09:59"
+      "updated": "30 Dec, 17:26"
     }
   },
   "watchlist": {
@@ -1304,14 +1305,14 @@
     "POD": {
       "name": "Podium Minerals",
       "code": "POD",
-      "price": 0.017,
-      "change": -0.001,
-      "pct": -5.56,
+      "price": 0.018,
+      "change": 0.0,
+      "pct": -2.78,
       "volume": 604454,
       "avg_volume": 1057027.19,
       "volume_surge": -42.82,
       "price_3d_start": 0.017,
-      "price_3d_jump": -0.0,
+      "price_3d_jump": 5.88,
       "vol_3d_trend": [
         95067,
         2841253,
@@ -1532,6 +1533,13 @@
   },
   "announcements": [
     {
+      "code": "FRS",
+      "name": "Forrestania Resources",
+      "title": "Forrestania Resources (ASX:FRS) Enters Gold Production With Edna May Restart",
+      "link": "https://www.marketindex.com.au/asx/frs/announcements",
+      "date": "30 Dec 2026"
+    },
+    {
       "code": "EQR",
       "name": "EQ Resources Ltd",
       "title": "What Stands Out as EQ Resources (ASX:EQR) Shares Slip 8% Today?",
@@ -1548,7 +1556,7 @@
     {
       "code": "OBM",
       "name": "Ora Banda Mining Ltd",
-      "title": "Ora Banda Mining Ltd (ASX: OBM) - Related Research",
+      "title": "How Will Waihi Underground Fit into Ora Banda Mining\u2019s Davyhurst Plan (ASX:OBM)?",
       "link": "https://www.marketindex.com.au/asx/obm/announcements",
       "date": "30 Dec 2026"
     },
@@ -1569,7 +1577,7 @@
     {
       "code": "LIN",
       "name": "Lindian Resources Ltd",
-      "title": "Lindian Resources (ASX:LIN): When Will Kangankunde Ship Its First Rare Earths Concentrate?",
+      "title": "Lindian Resources (ASX:LIN) Enters Rare Earth Production Ahead of Commercial Exports",
       "link": "https://www.marketindex.com.au/asx/lin/announcements",
       "date": "30 Dec 2026"
     },
@@ -1630,6 +1638,13 @@
       "date": "30 Dec 2026"
     },
     {
+      "code": "GNP",
+      "name": "Genusplus Group Ltd",
+      "title": "How Big Could GenusPlus Group's (ASX:GNP) Surat Basin Framework Become?",
+      "link": "https://www.marketindex.com.au/asx/gnp/announcements",
+      "date": "30 Dec 2026"
+    },
+    {
       "code": "PME",
       "name": "Pro Medicus Ltd",
       "title": "Pro Medicus (ASX:PME) Jumps 66% in Three Months: What Might New Contracts Mean for 2027?",
@@ -1653,7 +1668,7 @@
     {
       "code": "LTR",
       "name": "Liontown Ltd",
-      "title": "How Is Liontown (ASX:LTR) Advancing the Kathleen Valley Expansion?",
+      "title": "Liontown Limited (LTR.AX) Stock Price, News, Quote & History",
       "link": "https://www.marketindex.com.au/asx/ltr/announcements",
       "date": "30 Dec 2026"
     },
@@ -1693,16 +1708,16 @@
       "date": "30 Dec 2026"
     }
   ],
-  "gold_change": -5.2,
-  "gold_pct": -0.15,
-  "silver_change": -0.21,
-  "silver_pct": -0.51,
-  "platinum_change": -10.1,
-  "platinum_pct": -0.73,
-  "palladium_change": -21.4,
-  "palladium_pct": -2.32,
-  "copper_change": 0.09,
-  "copper_pct": 1.61,
+  "gold_change": -34.7,
+  "gold_pct": -0.97,
+  "silver_change": -0.91,
+  "silver_pct": -2.2,
+  "platinum_change": -20.7,
+  "platinum_pct": -1.49,
+  "palladium_change": -30.4,
+  "palladium_pct": -3.29,
+  "copper_change": 0.04,
+  "copper_pct": 0.74,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
