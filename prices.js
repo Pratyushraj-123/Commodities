@@ -16,15 +16,15 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "01 Jan 2027, 00:58",
+  "_last_updated": "01 Jan 2027, 07:50",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
       "price": 49520.78,
-      "change": -441.73,
+      "change": -441.72,
       "pct": -0.88,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "01 Jan, 00:58",
+      "updated": "01 Jan, 07:50",
       "hist": [
         48382.39,
         48977.18,
@@ -285,7 +285,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": -236.65,
       "pct": -0.96,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "01 Jan, 00:58"
+      "updated": "01 Jan, 07:50"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": -81.3,
       "pct": -0.9,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "01 Jan, 00:58"
+      "updated": "01 Jan, 07:50"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,15 +301,15 @@ window.LIVE_COMMODITY_PRICES = {
       "change": -79.0,
       "pct": -0.88,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "01 Jan, 00:58"
+      "updated": "01 Jan, 07:50"
     },
     "ftse": {
       "name": "FTSE 100",
       "price": 10960.29,
-      "change": 11.66,
+      "change": 11.69,
       "pct": 0.11,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "01 Jan, 00:58"
+      "updated": "01 Jan, 07:50"
     }
   },
   "watchlist": {
@@ -1532,6 +1532,13 @@ window.LIVE_COMMODITY_PRICES = {
   },
   "announcements": [
     {
+      "code": "TM1",
+      "name": "Terra Metals",
+      "title": "Terra Metals Ltd (ASX:TM1) Share Price, Forecast & Analysis",
+      "link": "https://www.marketindex.com.au/asx/tm1/announcements",
+      "date": "01 Jan 2027"
+    },
+    {
       "code": "BNZ",
       "name": "BENZ Mining Corp",
       "title": "Benz Mining Corp (ASX: BNZ) - Share Price",
@@ -1550,6 +1557,20 @@ window.LIVE_COMMODITY_PRICES = {
       "name": "SKY Metals Ltd",
       "title": "Sky Metals Limited Trade Ideas \u2014 ASX:SKY",
       "link": "https://www.marketindex.com.au/asx/sky/announcements",
+      "date": "01 Jan 2027"
+    },
+    {
+      "code": "SKS",
+      "name": "SKS Technologies Group Ltd",
+      "title": "SKS Stock Price and Chart \u2014 ASX:SKS",
+      "link": "https://www.marketindex.com.au/asx/sks/announcements",
+      "date": "01 Jan 2027"
+    },
+    {
+      "code": "MEK",
+      "name": "Meeka Metals Ltd",
+      "title": "Meeka Metals (ASX:MEK) Shares May Look Reasonable Against Earnings Questions",
+      "link": "https://www.marketindex.com.au/asx/mek/announcements",
       "date": "01 Jan 2027"
     }
   ],
