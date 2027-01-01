@@ -1,8 +1,8 @@
 window.LIVE_COMMODITY_PRICES = {
-  "gold": 3590.8,
-  "silver": 42.59,
-  "platinum": 1458.6,
-  "palladium": 952.5,
+  "gold": 3588.9,
+  "silver": 42.54,
+  "platinum": 1450.9,
+  "palladium": 951.5,
   "copper": 6.03,
   "nickel": 15347.0,
   "zinc": 4050.0,
@@ -16,17 +16,16 @@ window.LIVE_COMMODITY_PRICES = {
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "31 Dec 2026, 19:06",
+  "_last_updated": "01 Jan 2027, 00:58",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
-      "price": 49398.02,
-      "change": -564.49,
-      "pct": -1.13,
+      "price": 49520.78,
+      "change": -441.73,
+      "pct": -0.88,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "31 Dec, 19:06",
+      "updated": "01 Jan, 00:58",
       "hist": [
-        48063.29,
         48382.39,
         48977.18,
         49462.08,
@@ -277,32 +276,32 @@ window.LIVE_COMMODITY_PRICES = {
         50481.92,
         50455.94,
         49962.51,
-        49398.45
+        49520.78
       ]
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "price": 24389.11,
-      "change": -340.7,
-      "pct": -1.38,
+      "price": 24493.17,
+      "change": -236.65,
+      "pct": -0.96,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "31 Dec, 19:06"
+      "updated": "01 Jan, 00:58"
     },
     "asx200": {
       "name": "ASX 200",
       "price": 8994.5,
-      "change": -83.5,
-      "pct": -0.92,
+      "change": -81.3,
+      "pct": -0.9,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "31 Dec, 19:06"
+      "updated": "01 Jan, 00:58"
     },
     "asx300": {
       "name": "ASX 300",
       "price": 8903.0,
-      "change": -83.2,
-      "pct": -0.93,
+      "change": -79.0,
+      "pct": -0.88,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "31 Dec, 19:06"
+      "updated": "01 Jan, 00:58"
     },
     "ftse": {
       "name": "FTSE 100",
@@ -310,7 +309,7 @@ window.LIVE_COMMODITY_PRICES = {
       "change": 11.66,
       "pct": 0.11,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "31 Dec, 19:06"
+      "updated": "01 Jan, 00:58"
     }
   },
   "watchlist": {
@@ -320,17 +319,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.75,
       "change": 0.005,
       "pct": 0.67,
-      "volume": 1285903,
-      "avg_volume": 163468.41,
-      "volume_surge": 686.64,
+      "volume": 1291093,
+      "avg_volume": 163704.32,
+      "volume_surge": 688.67,
       "price_3d_start": 0.725,
       "price_3d_jump": 3.45,
       "vol_3d_trend": [
         17161,
         100848,
-        1285903
+        1291093
       ],
-      "vol_3d_surge": 686.64,
+      "vol_3d_surge": 688.67,
       "vol_3d_sustained": true
     },
     "TM1": {
@@ -339,17 +338,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.135,
       "change": 0.01,
       "pct": 8.0,
-      "volume": 950969,
-      "avg_volume": 566760.36,
-      "volume_surge": 67.79,
+      "volume": 942795,
+      "avg_volume": 566388.82,
+      "volume_surge": 66.46,
       "price_3d_start": 0.125,
       "price_3d_jump": 8.0,
       "vol_3d_trend": [
         642557,
         560353,
-        950969
+        942795
       ],
-      "vol_3d_surge": 67.79,
+      "vol_3d_surge": 66.46,
       "vol_3d_sustained": true
     },
     "FRS": {
@@ -358,17 +357,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.24,
       "change": 0.0,
       "pct": 0.0,
-      "volume": 2359163,
-      "avg_volume": 8353117.77,
-      "volume_surge": -71.76,
+      "volume": 2348948,
+      "avg_volume": 8352653.45,
+      "volume_surge": -71.88,
       "price_3d_start": 0.24,
       "price_3d_jump": 0.0,
       "vol_3d_trend": [
         6217907,
         5463734,
-        2359163
+        2348948
       ],
-      "vol_3d_surge": -71.76,
+      "vol_3d_surge": -71.88,
       "vol_3d_sustained": false
     },
     "BNZ": {
@@ -377,17 +376,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 4.17,
       "change": 0.1,
       "pct": 2.46,
-      "volume": 107483,
-      "avg_volume": 996420.95,
-      "volume_surge": -89.21,
+      "volume": 109753,
+      "avg_volume": 996524.14,
+      "volume_surge": -88.99,
       "price_3d_start": 4.06,
       "price_3d_jump": 2.71,
       "vol_3d_trend": [
         231697,
         159120,
-        107483
+        109753
       ],
-      "vol_3d_surge": -89.21,
+      "vol_3d_surge": -88.99,
       "vol_3d_sustained": false
     },
     "MM1": {
@@ -415,17 +414,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 2.35,
       "change": -0.12,
       "pct": -4.86,
-      "volume": 5256,
-      "avg_volume": 30105.73,
-      "volume_surge": -82.54,
+      "volume": 5109,
+      "avg_volume": 30099.05,
+      "volume_surge": -83.03,
       "price_3d_start": 2.31,
       "price_3d_jump": 1.73,
       "vol_3d_trend": [
         20580,
         13060,
-        5256
+        5109
       ],
-      "vol_3d_surge": -82.54,
+      "vol_3d_surge": -83.03,
       "vol_3d_sustained": false
     },
     "SLS": {
@@ -510,17 +509,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.15,
       "change": 0.005,
       "pct": 3.45,
-      "volume": 684432,
-      "avg_volume": 1172512.14,
-      "volume_surge": -41.63,
+      "volume": 657639,
+      "avg_volume": 1171294.27,
+      "volume_surge": -43.85,
       "price_3d_start": 0.14,
       "price_3d_jump": 7.14,
       "vol_3d_trend": [
         1422890,
         801548,
-        684432
+        657639
       ],
-      "vol_3d_surge": -41.63,
+      "vol_3d_surge": -43.85,
       "vol_3d_sustained": false
     },
     "TGN": {
@@ -643,17 +642,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 4.78,
       "change": 0.02,
       "pct": 0.42,
-      "volume": 554512,
-      "avg_volume": 1315514.05,
-      "volume_surge": -57.85,
+      "volume": 565174,
+      "avg_volume": 1315998.68,
+      "volume_surge": -57.05,
       "price_3d_start": 4.76,
       "price_3d_jump": 0.42,
       "vol_3d_trend": [
         649695,
         439434,
-        554512
+        565174
       ],
-      "vol_3d_surge": -57.85,
+      "vol_3d_surge": -57.05,
       "vol_3d_sustained": false
     },
     "SPD": {
@@ -681,17 +680,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.645,
       "change": -0.005,
       "pct": -0.77,
-      "volume": 136032,
-      "avg_volume": 261349.09,
-      "volume_surge": -47.95,
+      "volume": 138509,
+      "avg_volume": 261461.68,
+      "volume_surge": -47.03,
       "price_3d_start": 0.65,
       "price_3d_jump": -0.77,
       "vol_3d_trend": [
         242484,
         154180,
-        136032
+        138509
       ],
-      "vol_3d_surge": -47.95,
+      "vol_3d_surge": -47.03,
       "vol_3d_sustained": false
     },
     "STN": {
@@ -871,17 +870,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.25,
       "change": 0.03,
       "pct": 13.64,
-      "volume": 2828304,
-      "avg_volume": 3742227.18,
-      "volume_surge": -24.42,
+      "volume": 2836498,
+      "avg_volume": 3742599.64,
+      "volume_surge": -24.21,
       "price_3d_start": 0.22,
       "price_3d_jump": 13.64,
       "vol_3d_trend": [
         1160100,
         2522430,
-        2828304
+        2836498
       ],
-      "vol_3d_surge": -24.42,
+      "vol_3d_surge": -24.21,
       "vol_3d_sustained": false
     },
     "USL": {
@@ -1156,17 +1155,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 11.15,
       "change": -0.05,
       "pct": -0.45,
-      "volume": 246178,
-      "avg_volume": 630256.73,
-      "volume_surge": -60.94,
+      "volume": 247926,
+      "avg_volume": 630336.18,
+      "volume_surge": -60.67,
       "price_3d_start": 10.87,
       "price_3d_jump": 2.58,
       "vol_3d_trend": [
         633897,
         442539,
-        246178
+        247926
       ],
-      "vol_3d_surge": -60.94,
+      "vol_3d_surge": -60.67,
       "vol_3d_sustained": false
     },
     "4DX": {
@@ -1213,17 +1212,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 21.89,
       "change": -0.31,
       "pct": -1.4,
-      "volume": 86784,
-      "avg_volume": 312740.73,
-      "volume_surge": -72.25,
+      "volume": 83940,
+      "avg_volume": 312611.45,
+      "volume_surge": -73.15,
       "price_3d_start": 22.2,
       "price_3d_jump": -1.4,
       "vol_3d_trend": [
         114892,
         119173,
-        86784
+        83940
       ],
-      "vol_3d_surge": -72.25,
+      "vol_3d_surge": -73.15,
       "vol_3d_sustained": false
     },
     "AYA": {
@@ -1365,17 +1364,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.14,
       "change": 0.0,
       "pct": 0.0,
-      "volume": 490730,
-      "avg_volume": 2041577.73,
-      "volume_surge": -75.96,
+      "volume": 501323,
+      "avg_volume": 2042059.23,
+      "volume_surge": -75.45,
       "price_3d_start": 0.14,
       "price_3d_jump": -0.0,
       "vol_3d_trend": [
         389649,
         702899,
-        490730
+        501323
       ],
-      "vol_3d_surge": -75.96,
+      "vol_3d_surge": -75.45,
       "vol_3d_sustained": false
     },
     "KAN": {
@@ -1441,17 +1440,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 1.665,
       "change": 0.055,
       "pct": 3.42,
-      "volume": 1313580,
-      "avg_volume": 2353960.05,
-      "volume_surge": -44.2,
+      "volume": 1357439,
+      "avg_volume": 2355953.64,
+      "volume_surge": -42.38,
       "price_3d_start": 1.61,
       "price_3d_jump": 3.42,
       "vol_3d_trend": [
         1045009,
         886969,
-        1313580
+        1357439
       ],
-      "vol_3d_surge": -44.2,
+      "vol_3d_surge": -42.38,
       "vol_3d_sustained": false
     },
     "EMR": {
@@ -1535,154 +1534,35 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "BNZ",
       "name": "BENZ Mining Corp",
-      "title": "Benz Mining Corp (ASX:BNZ)",
+      "title": "Benz Mining Corp (ASX: BNZ) - Share Price",
       "link": "https://www.marketindex.com.au/asx/bnz/announcements",
-      "date": "31 Dec 2026"
+      "date": "01 Jan 2027"
     },
     {
-      "code": "EQR",
-      "name": "EQ Resources Ltd",
-      "title": "EQ Resources Limited (EQR.AX) stock price, news, quote and history",
-      "link": "https://www.marketindex.com.au/asx/eqr/announcements",
-      "date": "31 Dec 2026"
+      "code": "BGD",
+      "name": "Barton Gold Holdings",
+      "title": "Barton Gold Holdings Limited (BGD.AX) stock price, news, quote and history",
+      "link": "https://www.marketindex.com.au/asx/bgd/announcements",
+      "date": "01 Jan 2027"
     },
     {
-      "code": "OBM",
-      "name": "Ora Banda Mining Ltd",
-      "title": "Ora Banda (ASX:OBM) Eases Back but Stays in Its Upper Range",
-      "link": "https://www.marketindex.com.au/asx/obm/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "CYL",
-      "name": "Catalyst Metals",
-      "title": "Catalyst Metals (ASX:CYL) Extends Its Slide as Thin Trading Weighs Into Year End",
-      "link": "https://www.marketindex.com.au/asx/cyl/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "SPD",
-      "name": "Southern Palladium",
-      "title": "Southern Palladium (ASX:SPD) Shares Retreat 7%: What Should Investors Keep an Eye On?",
-      "link": "https://www.marketindex.com.au/asx/spd/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "CBE",
-      "name": "Cobre Ltd",
-      "title": "What's on the Radar as Cobre (ASX:CBE) Shares Gain Nearly 5% on Thursday?",
-      "link": "https://www.marketindex.com.au/asx/cbe/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "LIN",
-      "name": "Lindian Resources Ltd",
-      "title": "Lindian Resources (ASX:LIN): ASX 300 Rare Earths Developer Produces Maiden Concentrate",
-      "link": "https://www.marketindex.com.au/asx/lin/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "BPM",
-      "name": "BPM Minerals",
-      "title": "Technical Analysis of BPM Minerals Ltd. (ASX:BPM)",
-      "link": "https://www.marketindex.com.au/asx/bpm/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "NMR",
-      "name": "Native Mineral Resources",
-      "title": "Native Mineral Resources (ASX:NMR): ASX Listed Gold Group Pours at Blackjack",
-      "link": "https://www.marketindex.com.au/asx/nmr/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "SKS",
-      "name": "SKS Technologies Group Ltd",
-      "title": "SKS Technologies (ASX:SKS): ASX Listed Electrical Tech Group Wins Melbourne Data Hub Work",
-      "link": "https://www.marketindex.com.au/asx/sks/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "MP1",
-      "name": "Megaport Ltd",
-      "title": "Megaport (ASX:MP1): Aryaka Acquisition Opens New Frontiers in Enterprise Networking and Cybersecurity",
-      "link": "https://www.marketindex.com.au/asx/mp1/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "EDU",
-      "name": "EDU Holdings Ltd",
-      "title": "EDU Holdings Limited (ASX:EDU): Higher-education enrolments and course mix",
-      "link": "https://www.marketindex.com.au/asx/edu/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "GNP",
-      "name": "Genusplus Group Ltd",
-      "title": "GenusPlus (ASX:GNP) Raises FY27 EBITDA Guidance After Acquisitions",
-      "link": "https://www.marketindex.com.au/asx/gnp/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "4DX",
-      "name": "4DMEDICAL Ltd",
-      "title": "4DMedical (ASX:4DX): Scan Volumes Climb as CT:VQ Spreads Through United States Sites",
-      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "PME",
-      "name": "Pro Medicus Ltd",
-      "title": "Pro Medicus (ASX:PME) Stacks Up Three United States Health System Contracts in December",
-      "link": "https://www.marketindex.com.au/asx/pme/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "NEU",
-      "name": "Neuren Pharmaceuticals Ltd",
-      "title": "Neuren Pharmaceuticals (ASX:NEU) Banks a European Milestone as Its Second Drug Advances",
-      "link": "https://www.marketindex.com.au/asx/neu/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "AYA",
-      "name": "ARTRYA Ltd",
-      "title": "Artrya (ASX:AYA): Five United States Health Systems Signed for AI Heart Scan Analysis",
-      "link": "https://www.marketindex.com.au/asx/aya/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "LTR",
-      "name": "Liontown Ltd",
-      "title": "Liontown Resources (ASX:LTR) Ends the Year Far Below Its High as Lithium Cools",
-      "link": "https://www.marketindex.com.au/asx/ltr/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "PLS",
-      "name": "PLS Group Ltd",
-      "title": "PLS Group (ASX:PLS): Pilgangoora Reserve Expansion Extends Development Choices",
-      "link": "https://www.marketindex.com.au/asx/pls/announcements",
-      "date": "31 Dec 2026"
-    },
-    {
-      "code": "OMA",
-      "name": "Omega Oil & Gas Ltd",
-      "title": "What's Worth Noting as Omega Oil & Gas (ASX:OMA) Shares Gain 10% on Thursday?",
-      "link": "https://www.marketindex.com.au/asx/oma/announcements",
-      "date": "31 Dec 2026"
+      "code": "SKY",
+      "name": "SKY Metals Ltd",
+      "title": "Sky Metals Limited Trade Ideas \u2014 ASX:SKY",
+      "link": "https://www.marketindex.com.au/asx/sky/announcements",
+      "date": "01 Jan 2027"
     }
   ],
-  "gold_change": 57.2,
-  "gold_pct": 1.62,
-  "silver_change": 2.02,
-  "silver_pct": 4.97,
-  "platinum_change": 88.5,
-  "platinum_pct": 6.46,
-  "palladium_change": 60.0,
-  "palladium_pct": 6.72,
+  "gold_change": 55.3,
+  "gold_pct": 1.56,
+  "silver_change": 1.97,
+  "silver_pct": 4.86,
+  "platinum_change": 80.8,
+  "platinum_pct": 5.9,
+  "palladium_change": 59.0,
+  "palladium_pct": 6.61,
   "copper_change": 0.55,
-  "copper_pct": 10.04,
+  "copper_pct": 9.97,
   "nickel_change": 97.0,
   "nickel_pct": 0.63,
   "zinc_change": -143.5,
@@ -1701,9 +1581,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "PC2",
       "name": "PC Gold",
-      "volume": 1285903,
-      "avg_volume": 163468.41,
-      "volume_surge": 686.64
+      "volume": 1291093,
+      "avg_volume": 163704.32,
+      "volume_surge": 688.67
     },
     {
       "code": "OMA",
@@ -1715,18 +1595,18 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "TM1",
       "name": "Terra Metals",
-      "volume": 950969,
-      "avg_volume": 566760.36,
-      "volume_surge": 67.79
+      "volume": 942795,
+      "avg_volume": 566388.82,
+      "volume_surge": 66.46
     }
   ],
   "volume_surges": [
     {
       "code": "PC2",
       "name": "PC Gold",
-      "volume": 1285903,
-      "avg_volume": 163468.41,
-      "volume_surge": 686.64
+      "volume": 1291093,
+      "avg_volume": 163704.32,
+      "volume_surge": 688.67
     },
     {
       "code": "OMA",
@@ -1738,9 +1618,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "TM1",
       "name": "Terra Metals",
-      "volume": 950969,
-      "avg_volume": 566760.36,
-      "volume_surge": 67.79
+      "volume": 942795,
+      "avg_volume": 566388.82,
+      "volume_surge": 66.46
     }
   ],
   "volume_drops": [
@@ -1789,9 +1669,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "BNZ",
       "name": "BENZ Mining Corp",
-      "volume": 107483,
-      "avg_volume": 996420.95,
-      "volume_surge": -89.21
+      "volume": 109753,
+      "avg_volume": 996524.14,
+      "volume_surge": -88.99
     },
     {
       "code": "CRS",
@@ -1803,9 +1683,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "BCN",
       "name": "Beacon Minerals",
-      "volume": 5256,
-      "avg_volume": 30105.73,
-      "volume_surge": -82.54
+      "volume": 5109,
+      "avg_volume": 30099.05,
+      "volume_surge": -83.03
     },
     {
       "code": "SGC",
@@ -1829,17 +1709,17 @@ window.LIVE_COMMODITY_PRICES = {
       "volume_surge": -76.0
     },
     {
-      "code": "AAR",
-      "name": "Astral Resources NL",
-      "volume": 490730,
-      "avg_volume": 2041577.73,
-      "volume_surge": -75.96
-    },
-    {
       "code": "NMR",
       "name": "Native Mineral Resources",
       "volume": 579405,
       "avg_volume": 2360027.64,
+      "volume_surge": -75.45
+    },
+    {
+      "code": "AAR",
+      "name": "Astral Resources NL",
+      "volume": 501323,
+      "avg_volume": 2042059.23,
       "volume_surge": -75.45
     },
     {
@@ -1852,16 +1732,16 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "NEU",
       "name": "Neuren Pharmaceuticals Ltd",
-      "volume": 86784,
-      "avg_volume": 312740.73,
-      "volume_surge": -72.25
+      "volume": 83940,
+      "avg_volume": 312611.45,
+      "volume_surge": -73.15
     },
     {
       "code": "FRS",
       "name": "Forrestania Resources",
-      "volume": 2359163,
-      "avg_volume": 8353117.77,
-      "volume_surge": -71.76
+      "volume": 2348948,
+      "avg_volume": 8352653.45,
+      "volume_surge": -71.88
     },
     {
       "code": "SLS",
@@ -1929,9 +1809,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "GNP",
       "name": "Genusplus Group Ltd",
-      "volume": 246178,
-      "avg_volume": 630256.73,
-      "volume_surge": -60.94
+      "volume": 247926,
+      "avg_volume": 630336.18,
+      "volume_surge": -60.67
     },
     {
       "code": "OBM",
@@ -1957,9 +1837,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "CYL",
       "name": "Catalyst Metals",
-      "volume": 554512,
-      "avg_volume": 1315514.05,
-      "volume_surge": -57.85
+      "volume": 565174,
+      "avg_volume": 1315998.68,
+      "volume_surge": -57.05
     },
     {
       "code": "PLS",
@@ -1992,9 +1872,9 @@ window.LIVE_COMMODITY_PRICES = {
     {
       "code": "BGD",
       "name": "Barton Gold Holdings",
-      "volume": 136032,
-      "avg_volume": 261349.09,
-      "volume_surge": -47.95
+      "volume": 138509,
+      "avg_volume": 261461.68,
+      "volume_surge": -47.03
     },
     {
       "code": "EQR",
@@ -2018,18 +1898,18 @@ window.LIVE_COMMODITY_PRICES = {
       "volume_surge": -44.9
     },
     {
-      "code": "MLX",
-      "name": "Metals X Ltd",
-      "volume": 1313580,
-      "avg_volume": 2353960.05,
-      "volume_surge": -44.2
-    },
-    {
       "code": "TVN",
       "name": "Tivan Ltd",
-      "volume": 684432,
-      "avg_volume": 1172512.14,
-      "volume_surge": -41.63
+      "volume": 657639,
+      "avg_volume": 1171294.27,
+      "volume_surge": -43.85
+    },
+    {
+      "code": "MLX",
+      "name": "Metals X Ltd",
+      "volume": 1357439,
+      "avg_volume": 2355953.64,
+      "volume_surge": -42.38
     },
     {
       "code": "LIN",
@@ -2104,10 +1984,10 @@ window.LIVE_COMMODITY_PRICES = {
       "vol_trend": [
         17161,
         100848,
-        1285903
+        1291093
       ],
-      "avg_volume": 163468.41,
-      "surge_pct": 686.64
+      "avg_volume": 163704.32,
+      "surge_pct": 688.67
     },
     {
       "code": "OMA",
@@ -2126,10 +2006,10 @@ window.LIVE_COMMODITY_PRICES = {
       "vol_trend": [
         642557,
         560353,
-        950969
+        942795
       ],
-      "avg_volume": 566760.36,
-      "surge_pct": 67.79
+      "avg_volume": 566388.82,
+      "surge_pct": 66.46
     }
   ],
   "watchlist_b": {
@@ -2177,17 +2057,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.515,
       "change": 0.01,
       "pct": 1.98,
-      "volume": 466254,
-      "avg_volume": 1748413.18,
-      "volume_surge": -73.33,
+      "volume": 467425,
+      "avg_volume": 1748466.41,
+      "volume_surge": -73.27,
       "price_3d_start": 0.505,
       "price_3d_jump": 1.98,
       "vol_3d_trend": [
         353050,
         494387,
-        466254
+        467425
       ],
-      "vol_3d_surge": -73.33,
+      "vol_3d_surge": -73.27,
       "vol_3d_sustained": false
     },
     "SMI": {
@@ -2196,17 +2076,17 @@ window.LIVE_COMMODITY_PRICES = {
       "price": 0.965,
       "change": 0.005,
       "pct": 0.52,
-      "volume": 659773,
-      "avg_volume": 3618094.0,
-      "volume_surge": -81.76,
+      "volume": 679429,
+      "avg_volume": 3618987.45,
+      "volume_surge": -81.23,
       "price_3d_start": 0.96,
       "price_3d_jump": 0.52,
       "vol_3d_trend": [
         2056632,
         625711,
-        659773
+        679429
       ],
-      "vol_3d_surge": -81.76,
+      "vol_3d_surge": -81.23,
       "vol_3d_sustained": false
     }
   },
