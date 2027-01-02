@@ -16,7 +16,7 @@
   "niobium": 50.0,
   "titanium": 43.5,
   "fluorite": 580.0,
-  "_last_updated": "01 Jan 2027, 22:28",
+  "_last_updated": "02 Jan 2027, 02:57",
   "indexes": {
     "dow": {
       "name": "Dow Jones",
@@ -24,7 +24,7 @@
       "change": -441.72,
       "pct": -0.88,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "01 Jan, 22:28",
+      "updated": "02 Jan, 02:57",
       "hist": [
         48382.39,
         48977.18,
@@ -285,7 +285,7 @@
       "change": -236.65,
       "pct": -0.96,
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "updated": "01 Jan, 22:28"
+      "updated": "02 Jan, 02:57"
     },
     "asx200": {
       "name": "ASX 200",
@@ -293,7 +293,7 @@
       "change": -81.3,
       "pct": -0.9,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "01 Jan, 22:28"
+      "updated": "02 Jan, 02:57"
     },
     "asx300": {
       "name": "ASX 300",
@@ -301,7 +301,7 @@
       "change": -79.0,
       "pct": -0.88,
       "flag": "\ud83c\udde6\ud83c\uddfa",
-      "updated": "01 Jan, 22:28"
+      "updated": "02 Jan, 02:57"
     },
     "ftse": {
       "name": "FTSE 100",
@@ -309,7 +309,7 @@
       "change": 11.66,
       "pct": 0.11,
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "updated": "01 Jan, 22:28"
+      "updated": "02 Jan, 02:57"
     }
   },
   "watchlist": {
@@ -1532,46 +1532,32 @@
   },
   "announcements": [
     {
-      "code": "TM1",
-      "name": "Terra Metals",
-      "title": "Terra Metals Ltd (ASX:TM1) Share Price, Forecast & Analysis",
-      "link": "https://www.marketindex.com.au/asx/tm1/announcements",
-      "date": "01 Jan 2027"
+      "code": "FRS",
+      "name": "Forrestania Resources",
+      "title": "Forrestania Resources Limited (ASX:FRS)",
+      "link": "https://www.marketindex.com.au/asx/frs/announcements",
+      "date": "02 Jan 2027"
     },
     {
-      "code": "BNZ",
-      "name": "BENZ Mining Corp",
-      "title": "BNZ Stock Price and Chart \u2014 ASX:BNZ",
-      "link": "https://www.marketindex.com.au/asx/bnz/announcements",
-      "date": "01 Jan 2027"
+      "code": "CYL",
+      "name": "Catalyst Metals",
+      "title": "Catalyst Metals (ASX:CYL) Shares Look Undervalued On Current Earnings",
+      "link": "https://www.marketindex.com.au/asx/cyl/announcements",
+      "date": "02 Jan 2027"
     },
     {
-      "code": "BGD",
-      "name": "Barton Gold Holdings",
-      "title": "Barton Gold Holdings Limited (BGD.AX) stock price, news, quote and history",
-      "link": "https://www.marketindex.com.au/asx/bgd/announcements",
-      "date": "01 Jan 2027"
+      "code": "4DX",
+      "name": "4DMEDICAL Ltd",
+      "title": "What does the future hold for 4DMedical (ASX:4DX) Investors?",
+      "link": "https://www.marketindex.com.au/asx/4dx/announcements",
+      "date": "02 Jan 2027"
     },
     {
-      "code": "TNC",
-      "name": "True North Copper",
-      "title": "True North Copper Ltd (ASX:TNC) Share Price, Forecast & Analysis",
-      "link": "https://www.marketindex.com.au/asx/tnc/announcements",
-      "date": "01 Jan 2027"
-    },
-    {
-      "code": "SGC",
-      "name": "Sinclair Gold Ltd",
-      "title": "Sinclair Gold Ltd (ASX:SGC) Share Price, Forecast & Analysis",
-      "link": "https://www.marketindex.com.au/asx/sgc/announcements",
-      "date": "01 Jan 2027"
-    },
-    {
-      "code": "MEK",
-      "name": "Meeka Metals Ltd",
-      "title": "Meeka Metals (ASX:MEK) Shares May Look Reasonable Against Earnings Questions",
-      "link": "https://www.marketindex.com.au/asx/mek/announcements",
-      "date": "01 Jan 2027"
+      "code": "PLS",
+      "name": "PLS Group Ltd",
+      "title": "Can PLS Group (ASX:PLS) Expansion Plans Put It on the Radar in 2027?",
+      "link": "https://www.marketindex.com.au/asx/pls/announcements",
+      "date": "02 Jan 2027"
     }
   ],
   "gold_change": 55.3,
